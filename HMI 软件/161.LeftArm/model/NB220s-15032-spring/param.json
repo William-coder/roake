@@ -1,0 +1,169 @@
+{
+    "enable": true,
+    "joint_num": 6,
+    "state_set": {
+        "material": {
+            "ambient":[1.0, 1.0, 1.0, 1.0],
+            "diffuse":[1.0, 1.0, 1.0, 1.0],
+            "specular":[1.0, 1.0, 1.0, 1.0],
+            "shininess":30.0
+        }
+    },
+    "transform": {
+        "position": [0, 0, 0],
+        "attitude": [0, 0, 1, 0]
+    },
+    "child": {
+        "joint1": {
+            "turn": {
+                "axis": [0, 0, 1]
+            },
+            "transform": {
+                "position": [0, 0, 0]
+            },
+            "child": {
+                "link1": {
+                    "model": {
+                        "path": "./model/NB220s-15032-spring/NB220-15032-yao-A.stl"
+                    },
+                    "state_set": {
+                        "color":[1.0, 1.0, 1.0]
+                    }
+                },
+                "joint2": {
+                    "turn": {
+                        "axis": [0, 1, 0]
+                    },
+                    "transform": {
+                        "position": [330, 0, 680]
+                    },
+                    "child": {
+                        "link2": {
+                            "model": {
+                                "path": "./model/NB220s-15032-spring/NB220-15032-dabi-A.stl"
+                            },
+                            "state_set": {
+                                "color":[1.0, 1.0, 1.0]
+                            }
+                        },
+                        "joint3": {
+                            "turn": {
+                                "axis": [0, 1, 0]
+                            },
+                            "transform": {
+                                "position": [0, 0, 1400]
+                            },
+                            "child": {
+                                "link3": {
+                                    "model": {
+                                        "path": "./model/NB220s-15032-spring/NB220-22027-xiaobihou-A.stl"
+                                    },
+                                    "state_set": {
+                                        "color":[1.0, 1.0, 1.0]
+                                    }
+                                },
+                                "joint4": {
+                                    "turn": {
+                                        "axis": [1, 0, 0]
+                                    },
+                                    "transform": {
+                                        "position": [1460, 0, 220]
+                                    },
+                                    "child": {
+                                        "link4": {
+                                            "model": {
+                                                "path": "./model/NB220s-15032-spring/NB220-15032-xiaobiqian-A.stl"
+                                            },
+                                            "state_set": {
+                                                "color":[1.0, 1.0, 1.0]
+                                            }
+                                        },
+                                        "joint5": {
+                                            "turn": {
+                                                "axis": [0, 1, 0]
+                                            },
+                                            "transform": {
+                                                "position": [0, 0, 0]
+                                            },
+                                            "child": {
+                                                "link5": {
+                                                    "model": {
+                                                        "path": "./model/NB220s-15032-spring/NB220-15032-shouwan-A.stl"
+                                                    },
+                                                    "state_set": {
+                                                        "color":[1.0, 1.0, 1.0]
+                                                    }
+                                                },
+                                                "joint6": {
+                                                    "turn": {
+                                                        "axis": [1, 0, 0]
+                                                    },
+                                                    "transform": {
+                                                        "position": [225, 0, 0]
+                                                    },
+                                                    "child": {
+                                                        "link6": {
+                                                            "model": {
+                                                                "path": "./model/NB220s-15032-spring/NB220-15032-shuchu-A.stl"
+                                                            },
+                                                            "state_set": {
+                                                                "color":[1.0, 1.0, 1.0]
+                                                            }
+                                                        },
+                                                        "coord_trans": {
+                                                            "enable": true,
+                                                            "transform": {
+                                                                "attitude": [90, 0, 1, 0]
+                                                            },
+                                                            "child": {
+                                                                "coordinate": {
+                                                                    "enable": true,
+                                                                    "model": {
+                                                                        "type": "coordinate"
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "base": {
+            "transform": {
+                "position": [0, 0, 0]
+            },
+            "child": {
+                "p1": {
+                    "model": {
+                        "path": "./model/NB220s-15032-spring/NB220-22027-base-A.stl"
+                    },
+                    "state_set": {
+                        "color": [0.33, 0.33, 0.33]
+                    }
+                },
+                "coord_trans": {
+                    "enable": true,
+                    "transform": {
+                        "attitude": [0, 0, 0, 1]
+                    },
+                    "child": {
+                        "coordinate": {
+                            "enable": true,
+                            "model": {
+                                "type": "coordinate"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

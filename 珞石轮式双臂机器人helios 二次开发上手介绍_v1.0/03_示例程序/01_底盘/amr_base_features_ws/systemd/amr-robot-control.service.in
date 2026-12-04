@@ -1,0 +1,20 @@
+[Unit]
+Description=Rokae full-body joystick control
+Requires=amr-control.service
+After=amr-control.service
+PartOf=amr-base.target
+
+[Service]
+Type=simple
+User=@SERVICE_USER@
+SupplementaryGroups=input
+WorkingDirectory=@WORKSPACE@
+EnvironmentFile=-/etc/amr_base_features.env
+ExecStart=@WORKSPACE@/scripts/start_robot_control.sh
+Restart=on-failure
+RestartSec=5
+KillSignal=SIGINT
+TimeoutStopSec=30
+
+[Install]
+WantedBy=amr-base.target

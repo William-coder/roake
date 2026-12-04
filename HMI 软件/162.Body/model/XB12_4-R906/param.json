@@ -1,0 +1,133 @@
+{
+    "enable": true,
+    "joint_num": 4,
+    "state_set": {
+        "material": {
+            "ambient":[1.0, 1.0, 1.0, 1.0],
+            "diffuse":[1.0, 1.0, 1.0, 1.0],
+            "specular":[1.0, 1.0, 1.0, 1.0],
+            "shininess":30.0
+        }
+    },
+    "transform": {
+        "position": [0, 0, 0],
+        "attitude": [0, 0, 1, 0]
+    },
+    "child": {
+        "joint1": {
+            "turn": {
+                "axis": [0, 1, 0]
+            },
+            "transform": {
+                "position": [30, 0, 380]
+            },
+            "child": {
+                "link1": {
+                    "model": {
+                        "path": "./model/XB12_4-R906/XB12_4-R906-1.stl"
+                    },
+                    "state_set": {
+                        "color":[1.0, 1.0, 1.0]
+                    }
+                },
+                "joint2": {
+                    "turn": {
+                        "axis": [0, 1, 0]
+                    },
+                    "transform": {
+                        "position": [0, 0, 440]
+                    },
+                    "child": {
+                        "link2": {
+                            "model": {
+                                "path": "./model/XB12_4-R906/XB12_4-R906-2.stl"
+                            },
+                            "state_set": {
+                                "color":[1.0, 1.0, 1.0]
+                            }
+                        },
+                        "joint3": {
+                            "turn": {
+                                "axis": [0, 1, 0]
+                            },
+                            "transform": {
+                                "position": [435, 0, 35]
+                            },
+                            "child": {
+                                "link3": {
+                                    "model": {
+                                        "path": "./model/XB12_4-R906/XB12_4-R906-3.stl"
+                                    },
+                                    "state_set": {
+                                        "color":[1.0, 1.0, 1.0]
+                                    }
+                                },
+                                "joint4": {
+                                    "turn": {
+                                        "axis": [1, 0, 0]
+                                    },
+                                    "transform": {
+                                        "position": [83, 0, 0]
+                                    },
+                                    "child": {
+                                        "link4": {
+                                            "model": {
+                                                "path": "./model/XB12_4-R906/XB12_4-R906-4.stl"
+                                            },
+                                            "state_set": {
+                                                "color":[1.0, 1.0, 1.0]
+                                            }
+                                        },
+                                        "coord_trans": {
+                                            "enable": true,
+                                            "transform": {
+                                                "attitude": [90, 0, 1, 0]
+                                            },
+                                            "child": {
+                                                "coordinate": {
+                                                    "enable": true,
+                                                    "model": {
+                                                        "type": "coordinate"
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "base": {
+            "transform": {
+                "position": [0, 0, 0]
+            },
+            "child": {
+                "p1": {
+                    "model": {
+                        "path": "./model/XB12_4-R906/XB12_4-R906-base.stl"
+                    },
+                    "state_set": {
+                        "color": [0.33, 0.33, 0.33]
+                    }
+                },
+                "coord_trans": {
+                    "enable": true,
+                    "transform": {
+                        "attitude": [0, 0, 0, 1]
+                    },
+                    "child": {
+                        "coordinate": {
+                            "enable": true,
+                            "model": {
+                                "type": "coordinate"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

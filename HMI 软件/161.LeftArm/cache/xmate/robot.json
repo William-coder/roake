@@ -1,0 +1,2339 @@
+{
+    "admittance": {
+        "admittance_enable": false,
+        "admittance_param": {
+            "cur_sensor_type": "ST-6-200-10-RS",
+            "cutoff_frequency": 1,
+            "sensor_position": {
+                "ori": {
+                    "euler": {
+                        "a": 0,
+                        "b": 0,
+                        "c": 0
+                    },
+                    "quaternion": {
+                        "q1": 1,
+                        "q2": 0,
+                        "q3": 0,
+                        "q4": 0
+                    }
+                },
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            "sensor_types": [
+                "ST-6-200-10-RS",
+                "XJC-6F-D80-H25",
+                "SRI-M8126f32"
+            ],
+            "sensortype": "ST-6-200-10-RS",
+            "version": "v1.0"
+        }
+    },
+    "area": {
+        "action": 1,
+        "box": {
+            "slide": true,
+            "x_max": 1000,
+            "x_min": -1000,
+            "y_max": 50,
+            "y_min": -50,
+            "z_max": 1000,
+            "z_min": -1000
+        },
+        "enable": true,
+        "plane": null,
+        "type": 1
+    },
+    "axis": 7,
+    "body": {
+        "DH_params": [
+            0,
+            0,
+            174.5,
+            0,
+            -90,
+            0,
+            0,
+            0,
+            90,
+            0,
+            332,
+            0,
+            -90,
+            10.5,
+            0,
+            0,
+            90,
+            -10.5,
+            278,
+            0,
+            -90,
+            0,
+            0,
+            -90,
+            -90,
+            0,
+            0,
+            90,
+            90,
+            0,
+            90,
+            90
+        ],
+        "RD_params": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "[timestamp]": "2026/11/01 17:22:12",
+        "enable": false
+    },
+    "cclink": {
+        "cclink": {
+            "baud_rate": 1,
+            "occupied_station_number": 1
+        },
+        "cclink_ie": {
+            "netcard": "",
+            "occupied_station_number": 1,
+            "protol_version": 1
+        },
+        "enable": false,
+        "protol_type": "cclink_ie"
+    },
+    "collaboration": {
+        "enable": false,
+        "limit": {
+            "enable_jnt_max_speed": false,
+            "enable_jnt_max_torque": false,
+            "enable_tcp_max_speed": false,
+            "enable_total_momentum": false,
+            "enable_total_power": false,
+            "jnt_max_speed": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "jnt_max_torque": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "tcp_max_speed": 0,
+            "total_momentum": 0,
+            "total_power": 0
+        },
+        "override": 500
+    },
+    "collision": {
+        "[timestamp]": "2026/11/01 17:34:07",
+        "action": 3,
+        "coeff": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+        ],
+        "coeff_level": 0,
+        "collision_detection_parameter_identification": {
+            "identification_parameter": {
+                "delay_current_value": [
+                    4,
+                    4,
+                    4,
+                    4,
+                    4,
+                    4,
+                    4
+                ],
+                "delay_identification_value": null,
+                "last_identification_time": "",
+                "last_manually_set_time": ""
+            }
+        },
+        "compliance": 0,
+        "dynamic_thres_hold_params": {
+            "identify_switch": false,
+            "manual_value": 0,
+            "threshold_sensitivity": 100,
+            "threshold_switch": false,
+            "trigger_continuous_time": 5
+        },
+        "enable": false,
+        "fallback_distance": 0,
+        "force_limit": {
+            "elbow_force_limit": 50,
+            "enable": false,
+            "reduced_elbow_force_limit": 25,
+            "reduced_tcp_force_limit": 50,
+            "tcp_force_limit": 100
+        },
+        "max_force_limit": [
+            97,
+            97,
+            59,
+            59,
+            17,
+            17,
+            17
+        ],
+        "mode": 0,
+        "percent": 100,
+        "percent_axis": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+        ],
+        "reduced_percent": 100,
+        "reduced_percent_axis": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+        ]
+    },
+    "conveyor": {
+        "default": {
+            "calib_finish": false,
+            "conveyor_frame": {
+                "ori": {
+                    "euler": {
+                        "a": 0,
+                        "b": 0,
+                        "c": 0
+                    },
+                    "quaternion": {
+                        "q1": 1,
+                        "q2": 0,
+                        "q3": 0,
+                        "q4": 0
+                    }
+                },
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            "description": "",
+            "encoder": "",
+            "filter": 0,
+            "launch_window_offset": 0,
+            "name": "",
+            "photo_fre": 10,
+            "ratio": 0,
+            "speed_limit": 5,
+            "syncin_acc": 0,
+            "syncin_duration": 0,
+            "track_pos_compensation": 0,
+            "track_time_compensation": 0,
+            "trigger_frame": 0,
+            "trigger_signal": 0,
+            "trigger_type": 0,
+            "value": null,
+            "work_area_relax": 0,
+            "working_end_frame": 0,
+            "working_start_frame": 0
+        }
+    },
+    "cross_connection": {
+    },
+    "elecclawchuck": {
+        "JD_EPG": {
+            "force": 0,
+            "pose": 0,
+            "speed": 0
+        },
+        "JD_EVS": {
+            "maxVacuum1": 0,
+            "maxVacuum2": 0,
+            "minVacuum1": 0,
+            "minVacuum2": 0,
+            "timeout1": 0,
+            "timeout2": 0
+        },
+        "RM-C": {
+            "acceleration": 0,
+            "distance": 0,
+            "distance_range": 0,
+            "pose": 0,
+            "pose_range": 0,
+            "speed": 0,
+            "time": 0,
+            "torque": 0
+        },
+        "RM-RGM": {
+            "acceleration": 0,
+            "distance": 0,
+            "distance_range": 0,
+            "pose": 0,
+            "pose_range": 0,
+            "speed": 0,
+            "time": 0,
+            "torque": 0
+        },
+        "Robotiq_2F_85": {
+            "force": 0,
+            "pose": 0,
+            "speed": 0
+        },
+        "[timestamp]": "2026/11/01 17:22:12"
+    },
+    "encoder": {
+        "default": {
+            "channel": 0,
+            "channel_type": 0,
+            "description": "",
+            "direction": true,
+            "name": "",
+            "resolution": 1000,
+            "simulation": false,
+            "type": 0
+        }
+    },
+    "end_tool": {
+        "[timestamp]": "无更新记录",
+        "protocol": "rs485",
+        "trip1": {
+            "close_force": 50,
+            "close_position": 0,
+            "open_force": 50,
+            "open_position": 100
+        },
+        "trip2": {
+            "close_force": 50,
+            "close_position": 0,
+            "open_force": 50,
+            "open_position": 100
+        },
+        "trip_index": 0
+    },
+    "fieldbus_device": {
+    },
+    "forcecontrol": {
+        "drag_optimize": true,
+        "fc_identify_param": {
+            "centroid_X": 0,
+            "centroid_Y": 0,
+            "centroid_Z": 0,
+            "mass": 0
+        },
+        "friction_compensation": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+        ],
+        "gain": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+        ],
+        "linearity": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+        ],
+        "model": 0
+    },
+    "identify": null,
+    "io": {
+        "device_list": {
+            "MAC_GPIO_IO": {
+                "device_NO": 2,
+                "device_status": 1,
+                "device_type": 9,
+                "max_ai_port": 0,
+                "max_ao_port": 0,
+                "max_input_port": 2,
+                "max_output_port": 1
+            },
+            "ROKAE_DEFAULT_VIRTUAL_IO": {
+                "device_NO": -8,
+                "device_status": 1,
+                "device_type": 8,
+                "max_ai_port": 16,
+                "max_ao_port": 16,
+                "max_input_port": 32,
+                "max_output_port": 32
+            },
+            "ROKAE_XMATE_EOAT_IO_SLAVE": {
+                "device_NO": 1,
+                "device_status": 1,
+                "device_type": 1,
+                "max_ai_port": 0,
+                "max_ao_port": 0,
+                "max_input_port": 2,
+                "max_output_port": 2
+            },
+            "ROKAE_XMATE_IO_SLAVE": {
+                "device_NO": 0,
+                "device_status": 1,
+                "device_type": 1,
+                "max_ai_port": 0,
+                "max_ao_port": 0,
+                "max_input_port": 4,
+                "max_output_port": 4
+            }
+        },
+        "input_simu_mode": false,
+        "signal_detail": {
+            "DI0_0": {
+                "bind_by_function": false,
+                "device_NO": 0,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "DI0_1": {
+                "bind_by_function": false,
+                "device_NO": 0,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "DI0_2": {
+                "bind_by_function": false,
+                "device_NO": 0,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "DI0_3": {
+                "bind_by_function": false,
+                "device_NO": 0,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "DI1_0": {
+                "bind_by_function": false,
+                "device_NO": 1,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "DI1_1": {
+                "bind_by_function": false,
+                "device_NO": 1,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "DI2_0": {
+                "bind_by_function": false,
+                "device_NO": 2,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "DI2_1": {
+                "bind_by_function": false,
+                "device_NO": 2,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "DO0_0": {
+                "bind_by_function": false,
+                "device_NO": 0,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "DO0_1": {
+                "bind_by_function": false,
+                "device_NO": 0,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "DO0_2": {
+                "bind_by_function": false,
+                "device_NO": 0,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "DO0_3": {
+                "bind_by_function": false,
+                "device_NO": 0,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "DO1_0": {
+                "bind_by_function": false,
+                "device_NO": 1,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "DO1_1": {
+                "bind_by_function": false,
+                "device_NO": 1,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "DO2_0": {
+                "bind_by_function": false,
+                "device_NO": 2,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VAI_0": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 5
+            },
+            "VAI_1": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 5
+            },
+            "VAI_10": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 5
+            },
+            "VAI_11": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 5
+            },
+            "VAI_12": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 5
+            },
+            "VAI_13": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 5
+            },
+            "VAI_14": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 5
+            },
+            "VAI_15": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 5
+            },
+            "VAI_2": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 5
+            },
+            "VAI_3": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 5
+            },
+            "VAI_4": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 5
+            },
+            "VAI_5": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 5
+            },
+            "VAI_6": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 5
+            },
+            "VAI_7": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 5
+            },
+            "VAI_8": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 5
+            },
+            "VAI_9": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 5
+            },
+            "VAO_0": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 6
+            },
+            "VAO_1": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 6
+            },
+            "VAO_10": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 6
+            },
+            "VAO_11": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 6
+            },
+            "VAO_12": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 6
+            },
+            "VAO_13": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 6
+            },
+            "VAO_14": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 6
+            },
+            "VAO_15": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 6
+            },
+            "VAO_2": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 6
+            },
+            "VAO_3": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 6
+            },
+            "VAO_4": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 6
+            },
+            "VAO_5": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 6
+            },
+            "VAO_6": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 6
+            },
+            "VAO_7": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 6
+            },
+            "VAO_8": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 6
+            },
+            "VAO_9": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 6
+            },
+            "VDI_0": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_1": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_10": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_11": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_12": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_13": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_14": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_15": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_16": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_17": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_18": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_19": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_2": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_20": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_21": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_22": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_23": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_24": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_25": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_26": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_27": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_28": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_29": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_3": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_30": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_31": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_4": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_5": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_6": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_7": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_8": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDI_9": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 1
+            },
+            "VDO_0": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_1": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_10": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_11": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_12": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_13": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_14": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_15": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_16": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_17": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_18": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_19": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_2": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_20": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_21": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_22": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_23": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_24": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_25": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_26": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_27": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_28": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_29": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_3": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_30": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_31": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_4": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_5": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_6": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_7": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_8": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            },
+            "VDO_9": {
+                "bind_by_function": false,
+                "device_NO": -8,
+                "is_default_IO": true,
+                "signal_type": 2
+            }
+        },
+        "signal_value": {
+            "DI0_0": false,
+            "DI0_1": false,
+            "DI0_2": false,
+            "DI0_3": false,
+            "DI1_0": false,
+            "DI1_1": false,
+            "DI2_0": false,
+            "DI2_1": false,
+            "DO0_0": false,
+            "DO0_1": false,
+            "DO0_2": false,
+            "DO0_3": false,
+            "DO1_0": false,
+            "DO1_1": false,
+            "DO2_0": false,
+            "VAI_0": 0,
+            "VAI_1": 0,
+            "VAI_10": 0,
+            "VAI_11": 0,
+            "VAI_12": 0,
+            "VAI_13": 0,
+            "VAI_14": 0,
+            "VAI_15": 0,
+            "VAI_2": 0,
+            "VAI_3": 0,
+            "VAI_4": 0,
+            "VAI_5": 0,
+            "VAI_6": 0,
+            "VAI_7": 0,
+            "VAI_8": 0,
+            "VAI_9": 0,
+            "VAO_0": 0,
+            "VAO_1": 0,
+            "VAO_10": 0,
+            "VAO_11": 0,
+            "VAO_12": 0,
+            "VAO_13": 0,
+            "VAO_14": 0,
+            "VAO_15": 0,
+            "VAO_2": 0,
+            "VAO_3": 0,
+            "VAO_4": 0,
+            "VAO_5": 0,
+            "VAO_6": 0,
+            "VAO_7": 0,
+            "VAO_8": 0,
+            "VAO_9": 0,
+            "VDI_0": false,
+            "VDI_1": false,
+            "VDI_10": false,
+            "VDI_11": false,
+            "VDI_12": false,
+            "VDI_13": false,
+            "VDI_14": false,
+            "VDI_15": false,
+            "VDI_16": false,
+            "VDI_17": false,
+            "VDI_18": false,
+            "VDI_19": false,
+            "VDI_2": false,
+            "VDI_20": false,
+            "VDI_21": false,
+            "VDI_22": false,
+            "VDI_23": false,
+            "VDI_24": false,
+            "VDI_25": false,
+            "VDI_26": false,
+            "VDI_27": false,
+            "VDI_28": false,
+            "VDI_29": false,
+            "VDI_3": false,
+            "VDI_30": false,
+            "VDI_31": false,
+            "VDI_4": false,
+            "VDI_5": false,
+            "VDI_6": false,
+            "VDI_7": false,
+            "VDI_8": false,
+            "VDI_9": false,
+            "VDO_0": false,
+            "VDO_1": false,
+            "VDO_10": false,
+            "VDO_11": false,
+            "VDO_12": false,
+            "VDO_13": false,
+            "VDO_14": false,
+            "VDO_15": false,
+            "VDO_16": false,
+            "VDO_17": false,
+            "VDO_18": false,
+            "VDO_19": false,
+            "VDO_2": false,
+            "VDO_20": false,
+            "VDO_21": false,
+            "VDO_22": false,
+            "VDO_23": false,
+            "VDO_24": false,
+            "VDO_25": false,
+            "VDO_26": false,
+            "VDO_27": false,
+            "VDO_28": false,
+            "VDO_29": false,
+            "VDO_3": false,
+            "VDO_30": false,
+            "VDO_31": false,
+            "VDO_4": false,
+            "VDO_5": false,
+            "VDO_6": false,
+            "VDO_7": false,
+            "VDO_8": false,
+            "VDO_9": false
+        }
+    },
+    "io_device_cfg": {
+    },
+    "jog_speed": 1,
+    "joint_limit": {
+        "[timestamp]": "2026/11/01 17:22:12",
+        "joint_pos_enable": true,
+        "joint_pos_lower": [
+            -178,
+            -120,
+            -178,
+            -60,
+            -178,
+            -50,
+            -50
+        ],
+        "joint_pos_upper": [
+            178,
+            120,
+            178,
+            145,
+            178,
+            50,
+            50
+        ],
+        "joint_power": [
+            59,
+            59,
+            59,
+            59,
+            26.08,
+            26.08,
+            26.08
+        ],
+        "joint_power_enable": false,
+        "joint_speed": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "joint_speed_enable": false,
+        "joint_torque": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "joint_torque_enable": false,
+        "reduced_joint_pos_lower": [
+            -178,
+            -120,
+            -178,
+            -60,
+            -178,
+            -50,
+            -50
+        ],
+        "reduced_joint_pos_upper": [
+            178,
+            120,
+            178,
+            145,
+            178,
+            50,
+            50
+        ],
+        "reduced_joint_power": [
+            29.5,
+            29.5,
+            29.5,
+            29.5,
+            13.04,
+            13.04,
+            13.04
+        ],
+        "reduced_joint_speed": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "reduced_joint_torque": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    "kinematic": {
+        "MOTION": {
+            "ACC_RAMPTIME_JOG": 0.2,
+            "ACC_RAMPTIME_STOP": 0.17,
+            "DEFAULT_ACC_PARAMS": [
+                1,
+                0.1
+            ],
+            "JERK_LIMIT_CART": 1000,
+            "JERK_LIMIT_JOINT": 7000,
+            "JERK_LIMIT_ROT": 1000,
+            "JOINT_MAX_ACC": [
+                900,
+                700,
+                2000,
+                3000,
+                5000,
+                5000,
+                5000
+            ],
+            "JOINT_MAX_JERK": [
+                7000,
+                8000,
+                15000,
+                20000,
+                40000,
+                40000,
+                40000
+            ],
+            "JOINT_MAX_SPEED": [
+                175,
+                175,
+                270,
+                300,
+                240,
+                240,
+                240
+            ],
+            "MAX_ACC_PARAMS": [
+                1,
+                0.5
+            ],
+            "MIN_ACC_PARAMS": [
+                0.3,
+                0.02
+            ],
+            "TCP_MAX_ACC": 5000,
+            "TCP_MAX_JERK": 100000,
+            "TCP_MAX_SPEED": 7000,
+            "TCP_ROTATE_MAX_ACC": 600,
+            "TCP_ROTATE_MAX_JERK": 2000,
+            "TCP_ROTATE_MAX_SPEED": 500,
+            "VEL_SMOOTH_FACTOR": 1,
+            "VEL_SMOOTH_FACTOR_RANGE": [
+                1,
+                10
+            ]
+        },
+        "[timestamp]": "2026/11/01 17:34:07",
+        "is_pallet_debug_mode": false
+    },
+    "modbus": {
+        "enable_master": false,
+        "enable_slave": false,
+        "ip": "",
+        "port": 502,
+        "slave_id": 255
+    },
+    "monitor": {
+        "dual_encoder_deviation_threshold": [
+            10000,
+            1000000,
+            1000000000,
+            100000000,
+            10000000,
+            10000000,
+            1000000
+        ],
+        "enable_dual_encoder_deviation_threshold": true,
+        "enable_jnt_max_speed": true,
+        "enable_jnt_max_torque": true,
+        "enable_tcp_max_speed": true,
+        "enable_torque_sensor_dual_deviation_threshold": true,
+        "enable_total_momentum": true,
+        "enable_total_power": true,
+        "jnt_max_speed": [
+            10000,
+            1000000,
+            1000000000,
+            100000000,
+            10000000,
+            10000000,
+            1000000
+        ],
+        "jnt_max_torque": [
+            10000,
+            1000000,
+            1000000000,
+            100000000,
+            10000000,
+            10000000,
+            1000000
+        ],
+        "tcp_max_speed": 10000,
+        "torque_sensor_dual_deviation_threshold": [
+            10000,
+            1000000,
+            1000000000,
+            100000000,
+            10000000,
+            10000000,
+            1000000
+        ],
+        "total_momentum": 10000,
+        "total_power": 10000
+    },
+    "opcua": {
+        "default": {
+            "enable": false,
+            "port": 4840,
+            "safety": {
+                "allow_anonymous": false,
+                "server_cert_file": "",
+                "server_key_file": "",
+                "trust_cert_file_list": null,
+                "user_list": null
+            },
+            "var": {
+                "var_list": null
+            },
+            "version": 1
+        },
+        "settings": {
+            "enable": false,
+            "port": 4840,
+            "safety": {
+                "allow_anonymous": false,
+                "server_cert_file": "",
+                "server_key_file": "",
+                "trust_cert_file_list": null,
+                "user_list": null
+            },
+            "var": {
+                "var_list": null
+            },
+            "version": 1
+        }
+    },
+    "precision_compensation": {
+        "enable": false
+    },
+    "quickturn": {
+        "[timestamp]": "2026/11/01 17:34:07",
+        "enable_drag": false,
+        "enable_home": true,
+        "enable_transport": true,
+        "end_posture": 0,
+        "end_posture_coordinates": 0,
+        "ext_joint_drag": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "ext_joint_home": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "ext_joint_transport": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "joint_drag": [
+            0,
+            85,
+            -90,
+            0,
+            0,
+            0,
+            0
+        ],
+        "joint_home": [
+            0,
+            85,
+            -90,
+            0,
+            0,
+            0,
+            0
+        ],
+        "joint_transport": [
+            0,
+            90,
+            -90,
+            130,
+            0,
+            0,
+            0
+        ]
+    },
+    "rail_param": {
+        "enable": false,
+        "lower": 0,
+        "max_acc": 0,
+        "max_jerk": 0,
+        "max_speed": 0,
+        "motor_speed": 0,
+        "name": "",
+        "rail_frame": {
+            "ori": {
+                "euler": {
+                    "a": 0,
+                    "b": 0,
+                    "c": 0
+                },
+                "quaternion": {
+                    "q1": 1,
+                    "q2": 0,
+                    "q3": 0,
+                    "q4": 0
+                }
+            },
+            "pos": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            }
+        },
+        "recolution_ratio": 0,
+        "reduction_ratio": 0,
+        "soft_limit_lower": 0,
+        "soft_limit_upper": 0,
+        "upper": 0,
+        "zero_value": 0
+    },
+    "rci": {
+        "[timestamp]": "2026/11/01 17:34:07",
+        "enable": false,
+        "ip": "192.168.71.51",
+        "loss_rate": 60,
+        "port": "1337"
+    },
+    "register": {
+        "convert": {
+            "from": [
+                "mtcp_wo_cartpos",
+                "mtcp_wo_jntpos",
+                "mtcp_wo_cartvel",
+                "mtcp_wo_jntvel",
+                "mtcp_wo_jnttrq",
+                "mtcp_wo_motor_on_state",
+                "mtcp_wo_program_state",
+                "mtcp_wo_estop_state",
+                "mtcp_wo_fault_state",
+                "mtcp_wo_operate_mode",
+                "mtcp_wo_home_state",
+                "mtcp_wo_collision_state",
+                "mtcp_wo_alarm_state",
+                "mtcp_ro_motor_on",
+                "mtcp_ro_program",
+                "mtcp_ro_pptomain",
+                "mtcp_ro_estop_reset",
+                "mtcp_ro_alarm_clear",
+                "mtcp_ro_operation_mode",
+                "mtcp_ro_program_override",
+                "mtcp_ext_cmd_set",
+                "mtcp_ext_resp_set",
+                "mtcp_ext_error_code",
+                "mtcp_ext_reset",
+                "mtcp_ext_request_data",
+                "mtcp_ext_response_data"
+            ],
+            "to": [
+                "sta_cart_pose",
+                "sta_jnt_pose",
+                "sta_cart_vel",
+                "sta_jnt_vel",
+                "sta_jnt_trq",
+                "sta_motor",
+                "sta_program",
+                "sta_estop",
+                "sta_fault",
+                "sta_operation_mode",
+                "sta_home",
+                "sta_collision",
+                "sta_alarm",
+                "ctrl_motor_on_off",
+                "ctrl_program_start_stop",
+                "ctrl_pptomain",
+                "ctrl_estop_reset",
+                "ctrl_clear_alarm",
+                "ctrl_switch_operation_auto_manu",
+                "ctrl_set_program_speed",
+                "ext_cmd_set",
+                "ext_resp_set",
+                "ext_error_code",
+                "ext_reset",
+                "ext_request_data",
+                "ext_response_data"
+            ]
+        },
+        "cur_row": 0,
+        "default": {
+            "addr": 0,
+            "addr_1st": 0,
+            "addr_2nd": 0,
+            "bit_bias": 0,
+            "byte_bias": 0,
+            "description": "",
+            "dev_name": "modbus_1",
+            "dev_type": "MODBUS",
+            "end_addr": 0,
+            "function": "",
+            "len": 1,
+            "name": "register",
+            "retain": 0,
+            "rw": "rd",
+            "type": "int16",
+            "value": null,
+            "value_single": ""
+        },
+        "update_dev_name": null
+    },
+    "robot_limit": {
+        "[timestamp]": "2026/11/01 17:22:12",
+        "drag_limit_enable": false,
+        "elbow_angular_speed_enable": false,
+        "elbow_speed": [
+            1000,
+            100
+        ],
+        "elbow_speed_enable": false,
+        "momentum_limit": 0,
+        "momentum_limit_enable": false,
+        "overall_power": 0,
+        "overall_power_enable": false,
+        "reduced_elbow_speed": [
+            500,
+            50
+        ],
+        "reduced_jnt_speed": [
+            45,
+            37.5,
+            45,
+            45,
+            56.25,
+            56.25,
+            56.25
+        ],
+        "reduced_momentum_limit": 0,
+        "reduced_overall_power": 0,
+        "reduced_speed": 500,
+        "reduced_state_enable": false,
+        "reduced_tcp_speed": [
+            0,
+            50
+        ],
+        "tcp_angular_speed_enable": false,
+        "tcp_speed": [
+            0,
+            100
+        ],
+        "tcp_speed_enable": false
+    },
+    "safety_authority": {
+        "is_login": false
+    },
+    "safety_checksum": {
+        "check_sum": "7F2D",
+        "is_check_watch": false
+    },
+    "safety_tools": {
+        "default": {
+            "calibrated": false,
+            "description": "",
+            "frame": {
+                "ori": {
+                    "euler": {
+                        "a": 0,
+                        "b": 0,
+                        "c": 0
+                    },
+                    "quaternion": {
+                        "q1": 1,
+                        "q2": 0,
+                        "q3": 0,
+                        "q4": 0
+                    }
+                },
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            "id": 0,
+            "identified": false,
+            "load": {
+                "mass": 0,
+                "moment": [
+                    0,
+                    0,
+                    0
+                ],
+                "pose": {
+                    "ori": {
+                        "euler": {
+                            "a": 0,
+                            "b": 0,
+                            "c": 0
+                        },
+                        "quaternion": {
+                            "q1": 1,
+                            "q2": 0,
+                            "q3": 0,
+                            "q4": 0
+                        }
+                    },
+                    "pos": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    }
+                }
+            },
+            "method": 3,
+            "name": "",
+            "robhold": true
+        },
+        "s_list": null
+    },
+    "safetyarea": {
+        "default": {
+            "back_state": false,
+            "box": {
+                "Lx": 0,
+                "Ly": 0,
+                "Lz": 0,
+                "ori": {
+                    "euler": {
+                        "a": 0,
+                        "b": 0,
+                        "c": 0
+                    },
+                    "quaternion": {
+                        "q1": 1,
+                        "q2": 0,
+                        "q3": 0,
+                        "q4": 0
+                    }
+                },
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            "id": 0,
+            "name": "area",
+            "plane": {
+                "point": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "vector": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            "shape": 0,
+            "shared_bind_di": "",
+            "shared_bind_do": "",
+            "sphere": {
+                "ori": {
+                    "euler": {
+                        "a": 0,
+                        "b": 0,
+                        "c": 0
+                    },
+                    "quaternion": {
+                        "q1": 1,
+                        "q2": 0,
+                        "q3": 0,
+                        "q4": 0
+                    }
+                },
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "radius": 0
+            },
+            "state": true,
+            "trigger": 0,
+            "type": 0,
+            "vertebral": {
+                "high": 0,
+                "ori": {
+                    "euler": {
+                        "a": 0,
+                        "b": 0,
+                        "c": 0
+                    },
+                    "quaternion": {
+                        "q1": 1,
+                        "q2": 0,
+                        "q3": 0,
+                        "q4": 0
+                    }
+                },
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                },
+                "radius": 0
+            }
+        },
+        "open_restract": false
+    },
+    "safetylocation": [
+        {
+            "allowable_deviation": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "e_allowable_deviation": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "ejoint_coordinates": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "enable": false,
+            "joint_coordinates": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "allowable_deviation": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "e_allowable_deviation": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "ejoint_coordinates": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "enable": false,
+            "joint_coordinates": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "allowable_deviation": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "e_allowable_deviation": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "ejoint_coordinates": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "enable": false,
+            "joint_coordinates": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "allowable_deviation": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "e_allowable_deviation": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "ejoint_coordinates": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "enable": false,
+            "joint_coordinates": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "allowable_deviation": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "e_allowable_deviation": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "ejoint_coordinates": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "enable": false,
+            "joint_coordinates": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "allowable_deviation": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "e_allowable_deviation": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "ejoint_coordinates": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "enable": false,
+            "joint_coordinates": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "allowable_deviation": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "e_allowable_deviation": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "ejoint_coordinates": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "enable": false,
+            "joint_coordinates": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        {
+            "allowable_deviation": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "e_allowable_deviation": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "ejoint_coordinates": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "enable": false,
+            "joint_coordinates": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        "2026/11/01 17:22:12"
+    ],
+    "safetyplane": {
+    },
+    "serial": {
+        "default": {
+            "baud": "9600",
+            "databit": "8",
+            "desc": "",
+            "id": 0,
+            "name": "serial",
+            "parity": "None",
+            "port": "",
+            "stopbit": "1"
+        }
+    },
+    "socket": {
+        "[timestamp]": "2026/11/01 17:34:07",
+        "auto_connect": false,
+        "disconnection_detection_time": 1,
+        "disconnection_triggering_behavior": 0,
+        "enable": true,
+        "ip": "",
+        "name": "",
+        "port": "10004",
+        "reconnect_flag": false,
+        "suffix": "\\n",
+        "type": 1
+    },
+    "soft_limit": {
+        "enable": true,
+        "lower": [
+            -178,
+            -120,
+            -178,
+            -60,
+            -178,
+            -50,
+            -50
+        ],
+        "reduced_lower": [
+            -178,
+            -120,
+            -178,
+            -60,
+            -178,
+            -50,
+            -50
+        ],
+        "reduced_upper": [
+            178,
+            120,
+            178,
+            145,
+            178,
+            50,
+            50
+        ],
+        "upper": [
+            178,
+            120,
+            178,
+            145,
+            178,
+            50,
+            50
+        ]
+    },
+    "sync": true,
+    "system_io": {
+        "[timestamp]": "2026/11/01 17:34:07",
+        "input_system_io": null,
+        "output_system_io": null
+    },
+    "tool_set_info": {
+        "elbow_enable": 0,
+        "elbow_radius": 0,
+        "flan_enable": 1,
+        "flan_radius": 0,
+        "real_time_enable": 0,
+        "tool1_enable": 0,
+        "tool1_info": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "tool2_enable": 0,
+        "tool2_info": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "tool_attitude_data": [
+            0,
+            0
+        ],
+        "tool_attitude_enable": false,
+        "tool_attitude_type": [
+            0
+        ]
+    },
+    "user": {
+        "cmd": [
+            "system.user.query",
+            "system.user.login",
+            "system.user.modify_password"
+        ]
+    },
+    "virtual_wall": {
+        "[timestamp]": "2026/11/01 17:34:07",
+        "cuboid": {
+            "border": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "center": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            }
+        },
+        "enable": false,
+        "sphere": {
+            "border": {
+                "radius": 0
+            },
+            "center": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            }
+        },
+        "type": "cuboid"
+    },
+    "workstation_reservation": {
+        "advanced_setting": {
+            "cancel_behavior": "pause_project"
+        },
+        "default_setting": {
+            "count": 1,
+            "enable": false,
+            "name": "",
+            "register": {
+                "name": "",
+                "type": "DI"
+            },
+            "register_cancel": {
+                "name": "",
+                "type": "DI"
+            },
+            "register_status": {
+                "name": "",
+                "type": "DO"
+            }
+        },
+        "enable": false,
+        "register_enable": false,
+        "setting": null,
+        "status": null
+    },
+    "xpanel": {
+        "[timestamp]": "无更新记录",
+        "ai_mode": {
+            "ai0": "voltage",
+            "ai1": "current"
+        },
+        "ai_or_rs485_mode": "mode_ai",
+        "do_mode": {
+            "do0": "npn",
+            "do1": "pnp"
+        },
+        "point_type": "joint",
+        "power_out_mode": "off"
+    }
+}

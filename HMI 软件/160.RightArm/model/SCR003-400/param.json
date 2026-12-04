@@ -1,0 +1,141 @@
+{
+    "enable": true,
+    "joint_num": 4,
+    "state_set": {
+        "material": {
+            "ambient":[1.0, 1.0, 1.0, 1.0],
+            "diffuse":[1.0, 1.0, 1.0, 1.0],
+            "specular":[1.0, 1.0, 1.0, 1.0],
+            "shininess":30.0
+        }
+    },
+    "transform": {
+        "position": [0, 0, 0],
+        "attitude": [0, 0, 1, 0]
+    },
+    "child": {
+        "joint1": {
+            "turn": {
+                "axis": [0, 0, 1]
+            },
+            "transform": {
+                "position": [0, 0, 211]
+            },
+            "child": {
+                "link1": {
+                    "model": {
+                        "path": "./model/SCR003-400/SCR003-400-1.stl"
+                    },
+                    "state_set": {
+                        "color":[1.0, 1.0, 1.0]
+                    }
+                },
+                "joint2": {
+                    "turn": {
+                        "axis": [0, 0, 1]
+                    },
+                    "transform": {
+                        "position": [225, 0, 0]
+                    },
+                    "child": {
+                        "link2": {
+                            "model": {
+                                "path": "./model/SCR003-400/SCR003-400-2.stl"
+                            },
+                            "state_set": {
+                                "color":[1.0, 1.0, 1.0]
+                            }
+                        },
+                        "joint3": {
+                            "turn": {
+                                "axis": [0, 0, 1]
+                            },
+							"slide": {
+								"axis": [0, 0, 1]
+							},
+                            "transform": {
+                                "position": [175, 0, 268]
+                            },
+                            "child": {
+                                "link3": {
+                                    "model": {
+                                        "path": "./model/SCR003-400/SCR003-400-3.stl"
+                                    },
+                                    "state_set": {
+                                        "color":[1.0, 1.0, 1.0]
+                                    }
+                                },
+								"coord_trans": {
+									"enable": true,
+									"transform": {
+										"attitude": [0, 0, 0, 1],
+										"position": [0, 0, -350]
+									},
+									"child": {
+										"coordinate": {
+										"enable": true,
+										"model": {
+											"type": "coordinate"
+											}
+										}
+									}
+								}
+                            }
+                        }
+                    }
+                }
+            }
+        },
+		"joint4": {
+			        "sync_constraint": {
+                            "link": "joint2",
+                            "model_length": 330
+                    },
+                    "turn": {
+                        "axis": [0, 0, 1]
+                    },
+                    "transform": {
+                        "position": [-105, 0, 250]
+                    },
+                    "child": {
+                        "link4": {
+                            "model": {
+                                "path": "./model/SCR003-400/SCR003-400-4.stl"
+                            },
+                            "state_set": {
+                                "color":[1.0, 1.0, 1.0]
+                            }
+                        }
+					}
+				},
+        "base": {
+            "transform": {
+                "position": [0, 0, 0]
+            },
+            "child": {
+                "p1": {
+                    "model": {
+                        "path": "./model/SCR003-400/SCR003-400-base.stl"
+                    },
+                    "state_set": {
+                        "color": [0.33, 0.33, 0.33]
+                    }
+                },
+                "coord_trans": {
+                    "enable": true,
+                    "transform": {
+                        "attitude": [0, 0, 0, 1]
+                    },
+                    "child": {
+                        "coordinate": {
+                            "enable": true,
+                            "model": {
+                                "type": "coordinate"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

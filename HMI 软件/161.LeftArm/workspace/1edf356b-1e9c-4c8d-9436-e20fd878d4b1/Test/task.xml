@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<m>
+    <l>
+        <c name="auto_start" type="1" value="true"/>
+        <c name="autoboot_start" type="1" value="true"/>
+        <c name="check" type="1" value="true"/>
+        <c name="description" type="10" value="默认"/>
+        <c name="files">
+            <l>
+                <c name="description" type="10" value="主函数"/>
+                <c name="name" type="10" value="main"/>
+                <c name="type" type="10" value="MOD"/>
+            </l>
+        </c>
+        <c name="id" type="4" value="0"/>
+        <c name="name" type="10" value="task0"/>
+        <c name="pre_task" type="10" value=""/>
+        <c name="priority" type="2" value="2"/>
+        <c name="safety_level" type="10" value="nosafety"/>
+        <c name="type" type="10" value="motion"/>
+    </l>
+</m>

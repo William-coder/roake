@@ -1,0 +1,26 @@
+{
+    "current": "default",
+    "font_zoom": 1,
+    "mouse_cursor": true,
+    "size_zoom": 1,
+    "themes": {
+        "default": {
+            "index": 0,
+            "label_cn": "默认风格",
+            "label_en": "Default PC",
+            "label_jp": "デフォルトのスタイル",
+            "label_kr": "기본 스타일",
+            "label_ru": "По умолчанию",
+            "path": ":/xmate/render/xctheme/xmate.json"
+        },
+        "win7": {
+            "index": 2,
+            "label_cn": "win7适配",
+            "label_en": "Win7 Adaption",
+            "label_jp": "win7適応",
+            "label_kr": "win7 적합",
+            "label_ru": "Win7 адаптируется",
+            "path": ":/xmate/render/xctheme/xmate_win7.json"
+        }
+    }
+}

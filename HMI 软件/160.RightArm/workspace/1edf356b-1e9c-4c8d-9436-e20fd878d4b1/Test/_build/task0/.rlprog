@@ -1,0 +1,16 @@
+{
+    "auto_start": true,
+    "load": [
+        "predefine",
+        "point_list",
+        "tools",
+        "wobjs",
+        "path_list"
+    ],
+    "pre_task_name": "",
+    "priority": 2,
+    "project_name": "Test",
+    "safety_level": "nosafety",
+    "task_name": "task0",
+    "task_type": "motion"
+}

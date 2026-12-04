@@ -1,0 +1,19 @@
+{
+	"device_list" : 
+	[
+		{
+			"ai_num" : 0,
+			"ao_num" : 0,
+			"di_num" : 16,
+			"do_num" : 16,
+			"extend_attr" : 
+			{
+				"board_index" : "0",
+				"device_class" : "2"
+			},
+			"id" : 0,
+			"name" : "SAFE_BOARD_EXTEND_IO_0",
+			"type" : 1
+		}
+	]
+}

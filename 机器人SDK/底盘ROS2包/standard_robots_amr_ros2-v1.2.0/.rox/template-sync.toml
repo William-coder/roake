@@ -1,0 +1,2 @@
+template_url = "http://git.standard-robots.com/SROS/infra/pixi_ros2_ws_template.git"
+base_commit = "f2695af0edc698e3c326c4196af162138b0e9c84"

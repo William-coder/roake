@@ -1,0 +1,116 @@
+{
+    "enable": true,
+    "joint_num": 3,
+    "state_set": {
+        "material": {
+            "ambient":[1.0, 1.0, 1.0, 1.0],
+            "diffuse":[1.0, 1.0, 1.0, 1.0],
+            "specular":[1.0, 1.0, 1.0, 1.0],
+            "shininess":30.0
+        }
+    },
+    "transform": {
+        "position": [0, 0, 0],
+        "attitude": [0, 0, 1, 0]
+    },
+    "child": {
+        "joint1": {
+            "turn": {
+                "axis": [0, 1, 0]
+            },
+            "transform": {
+                "position": [-81.35, 0, 238.15]
+            },
+            "child": {
+                "link1": {
+                    "model": {
+                        "path": "./model/XB12s_3_R906_04F4_S1/XB12s_3_R906_04F4_S1-1.stl"
+                    },
+                    "state_set": {
+                        "color":[1.0, 1.0, 1.0]
+                    }
+                },
+                "joint2": {
+                    "turn": {
+                        "axis": [0, 1, 0]
+                    },
+                    "transform": {
+                        "position": [0, 0, 440]
+                    },
+                    "child": {
+                        "link2": {
+                            "model": {
+                                "path": "./model/XB12s_3_R906_04F4_S1/XB12s_3_R906_04F4_S1-2.stl"
+                            },
+                            "state_set": {
+                                "color":[1.0, 1.0, 1.0]
+                            }
+                        },
+                        "joint3": {
+                            "turn": {
+                                "axis": [0, 1, 0]
+                            },
+                            "transform": {
+                                "position": [435, 0, 35]
+                            },
+                            "child": {
+                                "link3": {
+                                    "model": {
+                                        "path": "./model/XB12s_3_R906_04F4_S1/XB12s_3_R906_04F4_S1-3.stl"
+                                    },
+                                    "state_set": {
+                                        "color":[1.0, 1.0, 1.0]
+                                    }
+                                },
+                                "coord_trans": {
+                                    "enable": true,
+                                    "transform": {
+                                        "position": [85, 0, 0],
+                                        "attitude": [90, 0, 1, 0]
+                                    },
+                                    "child": {
+                                        "coordinate": {
+                                            "enable": true,
+                                            "model": {
+                                                "type": "coordinate"
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "base": {
+            "transform": {
+                "position": [0, 0, 0]
+            },
+            "child": {
+                "p1": {
+                    "model": {
+                        "path": "./model/XB12s_3_R906_04F4_S1/XB12s_3_R906_04F4_S1-base.stl"
+                    },
+                    "state_set": {
+                        "color": [0.33, 0.33, 0.33]
+                    }
+                },
+                "coord_trans": {
+                    "enable": true,
+                    "transform": {
+                        "attitude": [180, 0, 0, 1]
+                    },
+                    "child": {
+                        "coordinate": {
+                            "enable": true,
+                            "model": {
+                                "type": "coordinate"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

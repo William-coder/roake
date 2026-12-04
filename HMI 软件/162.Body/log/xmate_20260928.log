@@ -1,0 +1,50 @@
+[S|09/28 11:39:59.019]------ xMate created ------ 
+[S|09/28 11:39:59.066]Failed to configure core file path. Error:error: unexpected argument '-S' found
+
+  tip: to pass '-S' as a value, use '-- -S'
+
+Usage: sudo [OPTIONS] [COMMANDLINE]... [COMMAND]
+
+For more information, try 'help'.
+
+[E|09/28 11:39:59.325] Handle::afterSetup() demo,drag,identify,virtualwall,safetymonitor,collaboration,endtool,rci,forcecontrol,xpanel,conveyor,DynamicCali,FlexStop,OneStepLoad,elbow,admittance
+[W|09/28 11:40:00.076]read ./workspace/LOCALHOST/_temp/var.json falied
+[W|09/28 11:40:00.078]read ./workspace/LOCALHOST/_temp/point.json falied
+[W|09/28 11:40:00.083]read ./workspace/LOCALHOST/_temp/tool.json falied
+[W|09/28 11:40:00.085]read ./workspace/LOCALHOST/_temp/wobj.json falied
+[W|09/28 11:40:00.087]read ./workspace/LOCALHOST/_temp/var_monitor.json falied
+[S|09/28 11:40:00.107]____________ No XDevice.SerialKey ____________
+[S|09/28 11:40:00.206]Copy default register files to LOCALHOST falied
+[W|09/28 11:40:00.209]read ./internal/LOCALHOST/settings/cross_connection.json falied
+[S|09/28 11:40:00.247]Copy default register files to LOCALHOST falied
+[S|09/28 11:40:03.962]xMate version: 5.233.13.0418
+[S|09/28 11:42:42.725][xService.connect =  true ] 
+[S|09/28 11:42:43.741][xService.connect =  false ] 
+[S|09/28 11:42:53.759]<xMate> Stop XService ReConnect Timer!
+[S|09/28 11:42:54.063][xService.connect =  true ] 
+[S|09/28 11:42:54.335][xService.connect =  false ] 
+[S|09/28 11:43:04.331]<xMate> Stop XService ReConnect Timer!
+[S|09/28 11:43:39.381][xService.connect =  true ] 
+[S|09/28 11:43:40.313]======= 0.001745 
+[W|09/28 11:43:41.103]read ./workspace/LOCALHOST/_temp/var.json falied
+[W|09/28 11:43:41.105]read ./workspace/LOCALHOST/_temp/point.json falied
+[W|09/28 11:43:41.112]read ./workspace/LOCALHOST/_temp/tool.json falied
+[W|09/28 11:43:41.118]read ./workspace/LOCALHOST/_temp/wobj.json falied
+[W|09/28 11:43:41.120]read ./workspace/LOCALHOST/_temp/var_monitor.json falied
+[E|09/28 11:43:42.036]bieming
+[E|09/28 11:43:42.037]
+[E|09/28 11:43:42.037]TaiHu
+[E|09/28 11:43:42.037]
+[E|09/28 11:43:42.037]
+[E|09/28 11:43:42.178]bieming
+[E|09/28 11:43:42.179]
+[E|09/28 11:43:42.179]TaiHu
+[E|09/28 11:43:42.180]
+[E|09/28 11:43:42.180]
+[E|09/28 11:45:03.340]queryRobotPosition:QJsonValue(object, QJsonObject({"data":{"similar_point":null},"error":-1}))
+[E|09/28 11:45:17.655]queryRobotPosition:QJsonValue(object, QJsonObject({"data":{"similar_point":null},"error":-1}))
+[E|09/28 11:45:31.264]queryRobotPosition:QJsonValue(object, QJsonObject({"data":{"similar_point":null},"error":-1}))
+[S|09/28 11:46:45.463][rcStatusChanged] recv var =  QJsonValue(object, QJsonObject({"pointers":null,"prj_name":"/home/luoshi/bin/controller/projects/"})) 
+[S|09/28 11:46:45.463]pointers :  QJsonValue(null) 
+[S|09/28 11:46:45.464]Update Pointer Info : 
+[E|09/28 11:48:44.638]queryRobotPosition:QJsonValue(object, QJsonObject({"data":{"similar_point":null},"error":-1}))

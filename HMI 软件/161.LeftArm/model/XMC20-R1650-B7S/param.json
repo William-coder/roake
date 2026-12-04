@@ -1,0 +1,169 @@
+{
+    "enable": true,
+    "joint_num": 6,
+    "state_set": {
+        "material": {
+            "ambient":[1.0, 1.0, 1.0, 1.0],
+            "diffuse":[1.0, 1.0, 1.0, 1.0],
+            "specular":[1.0, 1.0, 1.0, 1.0],
+            "shininess":30.0
+        }
+    },
+    "transform": {
+        "position": [0, 0, 0],
+        "attitude": [0, 0, 1, 0]
+    },
+    "child": {
+        "joint1": {
+            "turn": {
+                "axis": [0, 0, 1]
+            },
+            "transform": {
+                "position": [0, 0, 418]
+            },
+            "child": {
+                "link1": {
+                    "model": {
+                        "path": "./model/XMC20-R1650-B7S/XMC20-R1650-B7-1.stl"
+                    },
+                    "state_set": {
+                        "color":[1.0, 1.0, 1.0]
+                    }
+                },
+                "joint2": {
+                    "turn": {
+                        "axis": [0, 1, 0]
+                    },
+                    "transform": {
+                        "position": [0, 0, 0]
+                    },
+                    "child": {
+                        "link2": {
+                            "model": {
+                                "path": "./model/XMC20-R1650-B7S/XMC20-R1650-B7-2.stl"
+                            },
+                            "state_set": {
+                                "color":[1.0, 1.0, 1.0]
+                            }
+                        },
+                        "joint3": {
+                            "turn": {
+                                "axis": [0, -1, 0]
+                            },
+                            "transform": {
+                                "position": [0, 0, 900]
+                            },
+                            "child": {
+                                "link3": {
+                                    "model": {
+                                        "path": "./model/XMC20-R1650-B7S/XMC20-R1650-B7-3.stl"
+                                    },
+                                    "state_set": {
+                                        "color":[1.0, 1.0, 1.0]
+                                    }
+                                },
+                                "joint4": {
+                                    "turn": {
+                                        "axis": [0, 0, 1]
+                                    },
+                                    "transform": {
+                                        "position": [0, 0, 750]
+                                    },
+                                    "child": {
+                                        "link4": {
+                                            "model": {
+                                                "path": "./model/XMC20-R1650-B7S/XMC20-R1650-B7-4.stl"
+                                            },
+                                            "state_set": {
+                                                "color":[1.0, 1.0, 1.0]
+                                            }
+                                        },
+                                        "joint5": {
+                                            "turn": {
+                                                "axis": [0, -1, 0]
+                                            },
+                                            "transform": {
+                                                "position": [0, 170, 0]
+                                            },
+                                            "child": {
+                                                "link5": {
+                                                    "model": {
+                                                        "path": "./model/XMC20-R1650-B7S/XMC20-R1650-B7-5.stl"
+                                                    },
+                                                    "state_set": {
+                                                        "color":[1.0, 1.0, 1.0]
+                                                    }
+                                                },
+                                                "joint6": {
+                                                    "turn": {
+                                                        "axis": [0, 0, 1]
+                                                    },
+                                                    "transform": {
+                                                        "position": [0, 0, 140]
+                                                    },
+                                                    "child": {
+                                                        "link6": {
+                                                            "model": {
+                                                                "path": "./model/XMC20-R1650-B7S/XMC20-R1650-B7-6.stl"
+                                                            },
+                                                            "state_set": {
+                                                                "color":[1.0, 1.0, 1.0]
+                                                            }
+                                                        },
+                                                        "coord_trans": {
+                                                            "enable": true,
+                                                            "transform": {
+                                                                "attitude": [0, 0, 0, 1]
+                                                            },
+                                                            "child": {
+                                                                "coordinate": {
+                                                                    "enable": true,
+                                                                    "model": {
+                                                                        "type": "coordinate"
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "base": {
+            "transform": {
+                "position": [0, 0, 0]
+            },
+            "child": {
+                "p1": {
+                    "model": {
+                        "path": "./model/XMC20-R1650-B7S/XMC20-R1650-B7-base.stl"
+                    },
+                    "state_set": {
+                        "color": [0.33, 0.33, 0.33]
+                    }
+                },
+                "coord_trans": {
+                    "enable": true,
+                    "transform": {
+                        "attitude": [0, 0, 0, 1]
+                    },
+                    "child": {
+                        "coordinate": {
+                            "enable": true,
+                            "model": {
+                                "type": "coordinate"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

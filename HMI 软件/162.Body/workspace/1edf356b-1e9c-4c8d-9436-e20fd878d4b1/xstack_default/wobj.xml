@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<m>
+    <l>
+        <c name="calibrated" type="1" value="false"/>
+        <c name="description" type="10" value=""/>
+        <c name="frame">
+            <c name="ori">
+                <c name="euler">
+                    <c name="a" type="4" value="0"/>
+                    <c name="b" type="4" value="0"/>
+                    <c name="c" type="4" value="0"/>
+                </c>
+                <c name="quaternion">
+                    <c name="q1" type="4" value="1"/>
+                    <c name="q2" type="4" value="0"/>
+                    <c name="q3" type="4" value="0"/>
+                    <c name="q4" type="4" value="0"/>
+                </c>
+            </c>
+            <c name="pos">
+                <c name="x" type="4" value="0"/>
+                <c name="y" type="4" value="0"/>
+                <c name="z" type="4" value="0"/>
+            </c>
+        </c>
+        <c name="id" type="4" value="0"/>
+        <c name="identified" type="1" value="false"/>
+        <c name="load">
+            <c name="mass" type="4" value="0"/>
+            <c name="moment">
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+            </c>
+            <c name="pose">
+                <c name="ori">
+                    <c name="euler">
+                        <c name="a" type="4" value="0"/>
+                        <c name="b" type="4" value="0"/>
+                        <c name="c" type="4" value="0"/>
+                    </c>
+                    <c name="quaternion">
+                        <c name="q1" type="4" value="1"/>
+                        <c name="q2" type="4" value="0"/>
+                        <c name="q3" type="4" value="0"/>
+                        <c name="q4" type="4" value="0"/>
+                    </c>
+                </c>
+                <c name="pos">
+                    <c name="x" type="4" value="0"/>
+                    <c name="y" type="4" value="0"/>
+                    <c name="z" type="4" value="0"/>
+                </c>
+            </c>
+        </c>
+        <c name="mechanic" type="10" value="robot"/>
+        <c name="method" type="4" value="3"/>
+        <c name="movable" type="1" value="true"/>
+        <c name="name" type="10" value="PalletWobj1"/>
+        <c name="pers" type="1" value="false"/>
+        <c name="related_frame" type="10" value="-"/>
+        <c name="robhold" type="1" value="false"/>
+        <c name="uf_id" type="4" value="0"/>
+        <c name="calibrate">
+            <c name="p1"/>
+            <c name="p2"/>
+            <c name="p3"/>
+            <c name="wobj_x"/>
+            <c name="wobj_y"/>
+        </c>
+        <c name="towards" type="2" value="1"/>
+        <c name="left_origin_point"/>
+        <c name="calibration_method" type="2" value="1"/>
+    </l>
+    <l>
+        <c name="calibrated" type="1" value="false"/>
+        <c name="description" type="10" value=""/>
+        <c name="frame">
+            <c name="ori">
+                <c name="euler">
+                    <c name="a" type="4" value="0"/>
+                    <c name="b" type="4" value="0"/>
+                    <c name="c" type="4" value="0"/>
+                </c>
+                <c name="quaternion">
+                    <c name="q1" type="4" value="1"/>
+                    <c name="q2" type="4" value="0"/>
+                    <c name="q3" type="4" value="0"/>
+                    <c name="q4" type="4" value="0"/>
+                </c>
+            </c>
+            <c name="pos">
+                <c name="x" type="4" value="0"/>
+                <c name="y" type="4" value="0"/>
+                <c name="z" type="4" value="0"/>
+            </c>
+        </c>
+        <c name="id" type="4" value="0"/>
+        <c name="identified" type="1" value="false"/>
+        <c name="load">
+            <c name="mass" type="4" value="0"/>
+            <c name="moment">
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+            </c>
+            <c name="pose">
+                <c name="ori">
+                    <c name="euler">
+                        <c name="a" type="4" value="0"/>
+                        <c name="b" type="4" value="0"/>
+                        <c name="c" type="4" value="0"/>
+                    </c>
+                    <c name="quaternion">
+                        <c name="q1" type="4" value="1"/>
+                        <c name="q2" type="4" value="0"/>
+                        <c name="q3" type="4" value="0"/>
+                        <c name="q4" type="4" value="0"/>
+                    </c>
+                </c>
+                <c name="pos">
+                    <c name="x" type="4" value="0"/>
+                    <c name="y" type="4" value="0"/>
+                    <c name="z" type="4" value="0"/>
+                </c>
+            </c>
+        </c>
+        <c name="mechanic" type="10" value="robot"/>
+        <c name="method" type="4" value="3"/>
+        <c name="movable" type="1" value="true"/>
+        <c name="name" type="10" value="PalletWobj2"/>
+        <c name="pers" type="1" value="false"/>
+        <c name="related_frame" type="10" value="-"/>
+        <c name="robhold" type="1" value="false"/>
+        <c name="uf_id" type="4" value="0"/>
+        <c name="calibrate">
+            <c name="p1"/>
+            <c name="p2"/>
+            <c name="p3"/>
+            <c name="wobj_x"/>
+            <c name="wobj_y"/>
+        </c>
+        <c name="towards" type="2" value="1"/>
+        <c name="right_origin_point"/>
+        <c name="calibration_method" type="2" value="1"/>
+    </l>
+</m>

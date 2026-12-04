@@ -1,0 +1,40 @@
+[S|10/22 16:48:22.701]------ xMate created ------ 
+[S|10/22 16:48:22.745]Failed to configure core file path. Error:error: unexpected argument '-S' found
+
+  tip: to pass '-S' as a value, use '-- -S'
+
+Usage: sudo [OPTIONS] [COMMANDLINE]... [COMMAND]
+
+For more information, try 'help'.
+
+[E|10/22 16:48:22.905] Handle::afterSetup() identify,nameplate,coup,admittance,endtool,xpanel
+[W|10/22 16:48:23.997]read ./workspace/LOCALHOST/_temp/var.json falied
+[W|10/22 16:48:24.000]read ./workspace/LOCALHOST/_temp/point.json falied
+[W|10/22 16:48:24.005]read ./workspace/LOCALHOST/_temp/tool.json falied
+[W|10/22 16:48:24.007]read ./workspace/LOCALHOST/_temp/wobj.json falied
+[W|10/22 16:48:24.009]read ./workspace/LOCALHOST/_temp/var_monitor.json falied
+[S|10/22 16:48:24.028]____________ No XDevice.SerialKey ____________
+[E|10/22 16:48:24.138]robotName : AR5-5_0.8R-W4C1C5
+[S|10/22 16:48:24.148]Copy default register files to LOCALHOST falied
+[W|10/22 16:48:24.150]read ./internal/LOCALHOST/settings/cross_connection.json falied
+[S|10/22 16:48:24.189]Copy default register files to LOCALHOST falied
+[S|10/22 16:48:27.951]xMate version: 5.233.13.0418
+[S|10/22 16:48:34.147][xService.connect =  true ] 
+[S|10/22 16:48:35.990]======= 0.001745 
+[W|10/22 16:48:36.854]read ./workspace/LOCALHOST/_temp/var.json falied
+[W|10/22 16:48:36.856]read ./workspace/LOCALHOST/_temp/point.json falied
+[W|10/22 16:48:36.859]read ./workspace/LOCALHOST/_temp/tool.json falied
+[W|10/22 16:48:36.860]read ./workspace/LOCALHOST/_temp/wobj.json falied
+[W|10/22 16:48:36.861]read ./workspace/LOCALHOST/_temp/var_monitor.json falied
+[E|10/22 16:48:38.126]bieming
+[E|10/22 16:48:38.126]
+[E|10/22 16:48:38.126]AR5-5_0.8R-W4C1C5
+[E|10/22 16:48:38.127]
+[E|10/22 16:48:38.127]
+[E|10/22 16:48:38.279]bieming
+[E|10/22 16:48:38.280]
+[E|10/22 16:48:38.280]AR5-5_0.8R-W4C1C5
+[E|10/22 16:48:38.280]
+[E|10/22 16:48:38.281]
+[E|10/22 16:48:52.814]queryRobotPosition:QJsonValue(object, QJsonObject({"data":{"similar_point":null},"error":-1}))
+[E|10/22 16:49:04.625]queryRobotPosition:QJsonValue(object, QJsonObject({"data":{"similar_point":null},"error":-1}))

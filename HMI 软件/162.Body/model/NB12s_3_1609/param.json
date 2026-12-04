@@ -1,0 +1,146 @@
+{
+    "enable": true,
+    "joint_num": 3,
+    "state_set": {
+        "material": {
+            "ambient":[1.0, 1.0, 1.0, 1.0],
+            "diffuse":[1.0, 1.0, 1.0, 1.0],
+            "specular":[1.0, 1.0, 1.0, 1.0],
+            "shininess":30.0
+        }
+    },
+    "transform": {
+        "position": [0, 0, 0],
+        "attitude": [0, 0, 1, 0]
+    },
+    "child": {
+        "joint1": {
+            "turn": {
+                "axis": [0, 1, 0]
+            },
+            "transform": {
+                "position": [0, 0, 225]
+            },
+            "child": {
+                "link1": {
+                    "model": {
+                        "path": "./model/NB12s_3_1609/NB12-joint-1.stl"
+                    },
+                    "state_set": {
+                        "color":[1.0, 1.0, 1.0]
+                    }
+                },
+                "joint2": {
+                    "turn": {
+                        "axis": [0, 1, 0]
+                    },
+                    "transform": {
+                        "position": [0, 0, 500]
+                    },
+                    "child": {
+                        "link2" : {
+                            "model": {
+                                "path": "./model/NB12s_3_1609/NB12-joint-2-hou.stl"
+                            },
+                            "state_set": {
+                                "color":[1.0, 1.0, 1.0]
+                            }
+                        },
+                        "link2-qian" : {
+                            "transform": {
+                                "position": [450, 0, 50]
+                            },
+                            "child" : {
+                                "link2-qian-link" : {
+                                    "model": {
+                                        "path": "./model/NB12s_3_1609/NB12-joint-2-qian.stl"
+                                    },
+                                    "state_set": {
+                                        "color":[1.0, 1.0, 1.0]
+                                    }
+                                }
+                            }
+                        },
+                        "joint3": {
+                            "turn": {
+                                "axis": [0, 1, 0]
+                            },
+                            "transform": {
+                                "position": [450, 0, 50]
+                            },
+                            "child": {
+                                "link3-sw" :{
+                                    "model": {
+                                        "path": "./model/NB12s_3_1609/NB12-joint-3.stl"
+                                    },
+                                    "state_set": {
+                                        "color":[1.0, 1.0, 1.0]
+                                    }
+                                },
+                                "link3-sc" : {
+                                    "transform" :{
+                                        "position" : [98, 0, 0]
+                                    },
+                                    "child" : {
+                                        "link3-sc-link": {
+                                            "model": {
+                                                "path": "./model/NB12s_3_1609/NB12-joint-4.stl"
+                                            },
+                                            "state_set": {
+                                                "color":[1.0, 1.0, 1.0]
+                                            }
+                                        }
+                                    }
+                                },
+                                "coord_trans": {
+                                    "enable": true,
+                                    "transform": {
+                                        "position": [98, 0, 0],
+                                        "attitude": [90, 0, 1, 0]
+                                    },
+                                    "child": {
+                                        "coordinate": {
+                                            "enable": true,
+                                            "model": {
+                                                "type": "coordinate"
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "base": {
+            "transform": {
+                "position": [0, 0, 0]
+            },
+            "child": {
+                "p1": {
+                    "model": {
+                        "path": "./model/NB12s_3_1609/NB12-base.stl"
+                    },
+                    "state_set": {
+                        "color": [0.33, 0.33, 0.33]
+                    }
+                },
+                "coord_trans": {
+                    "enable": true,
+                    "transform": {
+                        "attitude": [0, 0, 0, 1]
+                    },
+                    "child": {
+                        "coordinate": {
+                            "enable": true,
+                            "model": {
+                                "type": "coordinate"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

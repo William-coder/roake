@@ -1,0 +1,108 @@
+#!/usr/bin/env bash
+set -e
+
+WORKSPACE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+LOCAL_ENV_FILE="${WORKSPACE_DIR}/config/amr.env"
+SYSTEM_ENV_FILE="${AMR_SYSTEM_ENV_FILE:-/etc/amr_base_features.env}"
+
+load_env_file() {
+  local env_file="$1"
+  if [[ -f "${env_file}" ]]; then
+    set -a
+    # shellcheck disable=SC1090
+    source "${env_file}"
+    set +a
+  fi
+}
+
+# Local defaults first; the deployment-machine configuration wins.
+load_env_file "${LOCAL_ENV_FILE}"
+load_env_file "${SYSTEM_ENV_FILE}"
+
+# ROS Humble's generated setup script may inspect unset optional variables.
+# Preserve the caller's nounset setting, but disable it while loading ROS.
+_amr_restore_nounset=false
+case "$-" in
+  *u*) _amr_restore_nounset=true; set +u ;;
+esac
+source /opt/ros/humble/setup.bash
+if [[ -f "${WORKSPACE_DIR}/install/setup.bash" ]]; then
+  source "${WORKSPACE_DIR}/install/setup.bash"
+fi
+if [[ "${_amr_restore_nounset}" == true ]]; then
+  set -u
+fi
+unset _amr_restore_nounset
+
+export AMR_IP="${AMR_IP:-192.168.71.50}"
+export AMR_CONTROL_PROFILE="${AMR_CONTROL_PROFILE:-full_joystick}"
+export AMR_ROBOT_LOCAL_IP="${AMR_ROBOT_LOCAL_IP:-192.168.71.51}"
+export AMR_ENABLE_LEFT_ARM="${AMR_ENABLE_LEFT_ARM:-true}"
+case "${AMR_CONTROL_PROFILE}" in
+  full_joystick|tcp) ;;
+  *)
+    echo "AMR_CONTROL_PROFILE must be 'full_joystick' or 'tcp'; got '${AMR_CONTROL_PROFILE}'" >&2
+    return 2 2>/dev/null || exit 2
+    ;;
+esac
+export AMR_SDK_CONNECT_PORT="${AMR_SDK_CONNECT_PORT:-5001}"
+export AMR_SDK_WAIT_CONNECT_TIMEOUT_SEC="${AMR_SDK_WAIT_CONNECT_TIMEOUT_SEC:-120}"
+export AMR_SDK_WAIT_CONNECT_POLL_SEC="${AMR_SDK_WAIT_CONNECT_POLL_SEC:-2}"
+
+export AMR_TCP_HOST="${AMR_TCP_HOST:-127.0.0.1}"
+export AMR_TCP_PORT="${AMR_TCP_PORT:-9000}"
+export AMR_TCP_ACTION_NAME="${AMR_TCP_ACTION_NAME:-/sr_amr_control/move_to_station}"
+export AMR_TCP_TOKEN="${AMR_TCP_TOKEN:-}"
+export AMR_TCP_ALLOW_UNAUTHENTICATED_REMOTE="${AMR_TCP_ALLOW_UNAUTHENTICATED_REMOTE:-false}"
+export AMR_TCP_MAX_CLIENTS="${AMR_TCP_MAX_CLIENTS:-4}"
+export AMR_TCP_MAX_RPS="${AMR_TCP_MAX_RPS:-10.0}"
+export AMR_TCP_LOG_FEEDBACK="${AMR_TCP_LOG_FEEDBACK:-true}"
+export AMR_TCP_MAX_STATE_AGE_SEC="${AMR_TCP_MAX_STATE_AGE_SEC:-5.0}"
+export AMR_TCP_KEEPALIVE="${AMR_TCP_KEEPALIVE:-true}"
+export AMR_TCP_CLIENT_IDLE_TIMEOUT_SEC="${AMR_TCP_CLIENT_IDLE_TIMEOUT_SEC:-0.0}"
+export AMR_TCP_DISCONNECT_ACTIVE_MOVE_POLICY="${AMR_TCP_DISCONNECT_ACTIVE_MOVE_POLICY:-continue}"
+export AMR_TCP_SIMPLE_ENABLED="${AMR_TCP_SIMPLE_ENABLED:-true}"
+export AMR_TCP_SIMPLE_HOST="${AMR_TCP_SIMPLE_HOST:-127.0.0.1}"
+export AMR_TCP_SIMPLE_PORT="${AMR_TCP_SIMPLE_PORT:-9001}"
+export AMR_TCP_SIMPLE_ALLOW_UNAUTHENTICATED_REMOTE="${AMR_TCP_SIMPLE_ALLOW_UNAUTHENTICATED_REMOTE:-false}"
+export AMR_TCP_WAIT_ACTION_TIMEOUT_SEC="${AMR_TCP_WAIT_ACTION_TIMEOUT_SEC:-120}"
+export AMR_TCP_WAIT_ACTION_POLL_SEC="${AMR_TCP_WAIT_ACTION_POLL_SEC:-2}"
+
+export AMR_MOVE_GOAL_RESPONSE_TIMEOUT_SEC="${AMR_MOVE_GOAL_RESPONSE_TIMEOUT_SEC:-10.0}"
+export AMR_MODBUS_TIMEOUT_SEC="${AMR_MODBUS_TIMEOUT_SEC:-3.0}"
+export AMR_MODBUS_RETRIES="${AMR_MODBUS_RETRIES:-1}"
+
+export AMR_MOCK_ARM_ENABLED="false"
+export AMR_MOCK_ARM_ACTION_DELAY_SEC="2.0"
+export AMR_MOCK_ARM_SHOULD_FAIL="false"
+export AMR_ARM_CLIENT_MODE="modbus"
+export AMR_ARM_MODBUS_ENABLED="${AMR_ARM_MODBUS_ENABLED:-true}"
+export AMR_ARM_MODBUS_HOST="${AMR_ARM_MODBUS_HOST:-192.168.71.160}"
+export AMR_ARM_MODBUS_PORT="${AMR_ARM_MODBUS_PORT:-502}"
+export AMR_ARM_MODBUS_COMMAND_MODE="${AMR_ARM_MODBUS_COMMAND_MODE:-task_number}"
+export AMR_ARM_REG_TASK_COMMAND="${AMR_ARM_REG_TASK_COMMAND:-40100}"
+export AMR_ARM_REG_TASK_COMPLETE="${AMR_ARM_REG_TASK_COMPLETE:-40101}"
+export AMR_ARM_REG_STA_HOME="${AMR_ARM_REG_STA_HOME:-40050}"
+export AMR_ARM_TASK_COMPLETION_MODE="${AMR_ARM_TASK_COMPLETION_MODE:-nonzero}"
+export AMR_ARM_AUTO_POWER_ON_STARTUP="${AMR_ARM_AUTO_POWER_ON_STARTUP:-true}"
+export AMR_ARM_AUTO_POWER_ON_TIMEOUT_SEC="${AMR_ARM_AUTO_POWER_ON_TIMEOUT_SEC:-120.0}"
+export AMR_LEFT_ARM_MODBUS_ENABLED="${AMR_LEFT_ARM_MODBUS_ENABLED:-true}"
+export AMR_LEFT_ARM_MODBUS_HOST="${AMR_LEFT_ARM_MODBUS_HOST:-192.168.71.161}"
+export AMR_LEFT_ARM_MODBUS_PORT="${AMR_LEFT_ARM_MODBUS_PORT:-502}"
+export AMR_TORSO_MODBUS_ENABLED="${AMR_TORSO_MODBUS_ENABLED:-true}"
+export AMR_TORSO_MODBUS_HOST="${AMR_TORSO_MODBUS_HOST:-192.168.71.254}"
+export AMR_TORSO_MODBUS_PORT="${AMR_TORSO_MODBUS_PORT:-502}"
+
+export AMR_BATTERY_THRESHOLD="${AMR_BATTERY_THRESHOLD:-20}"
+export AMR_BATTERY_CHECK_INTERVAL_SEC="${AMR_BATTERY_CHECK_INTERVAL_SEC:-60.0}"
+export AMR_BATTERY_APLAY_DEVICE="${AMR_BATTERY_APLAY_DEVICE:-}"
+export AMR_JOY_DEVICE_ID="${AMR_JOY_DEVICE_ID:-0}"
+export AMR_JOY_LINEAR_AXIS="${AMR_JOY_LINEAR_AXIS:-3}"
+export AMR_JOY_ANGULAR_AXIS="${AMR_JOY_ANGULAR_AXIS:-2}"
+export AMR_JOY_DEADMAN_BUTTON="${AMR_JOY_DEADMAN_BUTTON:-6}"
+export AMR_JOY_LINEAR_SCALE="${AMR_JOY_LINEAR_SCALE:-0.2}"
+export AMR_JOY_ANGULAR_SCALE="${AMR_JOY_ANGULAR_SCALE:-0.2}"
+export AMR_JOY_DEADZONE="${AMR_JOY_DEADZONE:-0.1}"
+export AMR_JOY_TIMEOUT_SEC="${AMR_JOY_TIMEOUT_SEC:-1.0}"
+export AMR_JOY_OBSTACLE_AVOIDANCE="${AMR_JOY_OBSTACLE_AVOIDANCE:-true}"
+export AMR_ROBOTCONTROL_RVIZ="${AMR_ROBOTCONTROL_RVIZ:-false}"

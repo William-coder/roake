@@ -1,0 +1,13 @@
+Robot Assist 使用了Qt LGPLv3许可证。
+
+Qt是Digia公司和/或其附属公司的商标，用于许多软件应用程序。
+
+本软件包含Qt库的一部分，Qt库是使用LGPLv3许可证发布的。这意味着本软件有权使用Qt库的源代码，但必须满足LGPLv3的规定。您可以在这里找到Qt的LGPLv3许可证：https://doc.qt.io/qt-5/lgpl.html。
+
+请注意，虽然本软件包含Qt库，但本身并不受LGPLv3许可证约束。
+
+如果您需要访问Qt库的源代码，您可以在以下网址找到它：https://www.qt.io/blog/qt-5.15.2-released。
+
+如果您有任何关于使用Qt LGPLv3许可证的问题，请联系Qt的开发团队：https://www.qt.io/faq/overview。
+
+版权所有 © 2023 珞石科技 版权所有。

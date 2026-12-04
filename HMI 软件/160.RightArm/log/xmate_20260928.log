@@ -1,0 +1,43 @@
+[S|09/28 11:42:02.069]------ xMate created ------ 
+[S|09/28 11:42:02.105]Failed to configure core file path. Error:error: unexpected argument '-S' found
+
+  tip: to pass '-S' as a value, use '-- -S'
+
+Usage: sudo [OPTIONS] [COMMANDLINE]... [COMMAND]
+
+For more information, try 'help'.
+
+[E|09/28 11:42:02.298] Handle::afterSetup() identify,nameplate,coup,admittance,endtool,xpanel
+[W|09/28 11:42:03.436]read ./workspace/LOCALHOST/_temp/var.json falied
+[W|09/28 11:42:03.438]read ./workspace/LOCALHOST/_temp/point.json falied
+[W|09/28 11:42:03.443]read ./workspace/LOCALHOST/_temp/tool.json falied
+[W|09/28 11:42:03.444]read ./workspace/LOCALHOST/_temp/wobj.json falied
+[W|09/28 11:42:03.447]read ./workspace/LOCALHOST/_temp/var_monitor.json falied
+[S|09/28 11:42:03.470]____________ No XDevice.SerialKey ____________
+[E|09/28 11:42:03.588]robotName : AR5-5_0.8R-W4C1C5
+[S|09/28 11:42:03.596]Copy default register files to LOCALHOST falied
+[W|09/28 11:42:03.599]read ./internal/LOCALHOST/settings/cross_connection.json falied
+[S|09/28 11:42:03.641]Copy default register files to LOCALHOST falied
+[S|09/28 11:42:07.880]xMate version: 5.233.13.0418
+[S|09/28 11:42:50.276][xService.connect =  true ] 
+[S|09/28 11:42:52.197]======= 0.001745 
+[W|09/28 11:42:52.988]read ./workspace/LOCALHOST/_temp/var.json falied
+[W|09/28 11:42:52.989]read ./workspace/LOCALHOST/_temp/point.json falied
+[W|09/28 11:42:52.992]read ./workspace/LOCALHOST/_temp/tool.json falied
+[W|09/28 11:42:52.993]read ./workspace/LOCALHOST/_temp/wobj.json falied
+[W|09/28 11:42:52.994]read ./workspace/LOCALHOST/_temp/var_monitor.json falied
+[E|09/28 11:42:54.428]bieming
+[E|09/28 11:42:54.428]
+[E|09/28 11:42:54.428]AR5-5_0.8R-W4C1C5
+[E|09/28 11:42:54.428]
+[E|09/28 11:42:54.429]
+[E|09/28 11:42:54.577]bieming
+[E|09/28 11:42:54.577]
+[E|09/28 11:42:54.578]AR5-5_0.8R-W4C1C5
+[E|09/28 11:42:54.578]
+[E|09/28 11:42:54.578]
+[E|09/28 11:44:22.703]queryRobotPosition:QJsonValue(object, QJsonObject({"data":{"similar_point":null},"error":-1}))
+[E|09/28 11:48:24.662]queryRobotPosition:QJsonValue(object, QJsonObject({"data":{"similar_point":null},"error":-1}))
+[S|09/28 11:49:49.593][rcStatusChanged] recv var =  QJsonValue(object, QJsonObject({"pointers":null,"prj_name":"/home/luoshi/bin/controller/projects/"})) 
+[S|09/28 11:49:49.593]pointers :  QJsonValue(null) 
+[S|09/28 11:49:49.594]Update Pointer Info : 

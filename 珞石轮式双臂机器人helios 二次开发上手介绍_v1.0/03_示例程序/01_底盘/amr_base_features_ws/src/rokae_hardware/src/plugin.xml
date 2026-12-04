@@ -1,0 +1,7 @@
+<library path="rokae_hardware">
+  <class
+    name="rokae_hardware/RokaeSystem"
+    type="rokae_hardware::RokaeSystem"
+    base_class_type="hardware_interface::SystemInterface">
+  </class>
+</library>

@@ -1,0 +1,58 @@
+[S|11/01 17:29:04.271]------ xMate created ------ 
+[S|11/01 17:29:04.320]Failed to configure core file path. Error:error: unexpected argument '-S' found
+
+  tip: to pass '-S' as a value, use '-- -S'
+
+Usage: sudo [OPTIONS] [COMMANDLINE]... [COMMAND]
+
+For more information, try 'help'.
+
+[E|11/01 17:29:04.465] Handle::afterSetup() demo,drag,identify,virtualwall,safetymonitor,collaboration,endtool,rci,forcecontrol,xpanel,conveyor,DynamicCali,FlexStop,OneStepLoad,elbow,admittance
+[W|11/01 17:29:05.231]read ./workspace/LOCALHOST/_temp/var.json falied
+[W|11/01 17:29:05.234]read ./workspace/LOCALHOST/_temp/point.json falied
+[W|11/01 17:29:05.239]read ./workspace/LOCALHOST/_temp/tool.json falied
+[W|11/01 17:29:05.246]read ./workspace/LOCALHOST/_temp/wobj.json falied
+[W|11/01 17:29:05.250]read ./workspace/LOCALHOST/_temp/var_monitor.json falied
+[S|11/01 17:29:05.268]____________ No XDevice.SerialKey ____________
+[S|11/01 17:29:05.371]Copy default register files to LOCALHOST falied
+[W|11/01 17:29:05.377]read ./internal/LOCALHOST/settings/cross_connection.json falied
+[S|11/01 17:29:05.417]Copy default register files to LOCALHOST falied
+[S|11/01 17:29:09.391]xMate version: 5.233.13.0418
+[S|11/01 17:29:14.120][xService.connect =  true ] 
+[S|11/01 17:29:16.002]======= 0.001745 
+[W|11/01 17:29:16.776]read ./workspace/LOCALHOST/_temp/var.json falied
+[W|11/01 17:29:16.777]read ./workspace/LOCALHOST/_temp/point.json falied
+[W|11/01 17:29:16.780]read ./workspace/LOCALHOST/_temp/tool.json falied
+[W|11/01 17:29:16.781]read ./workspace/LOCALHOST/_temp/wobj.json falied
+[W|11/01 17:29:16.783]read ./workspace/LOCALHOST/_temp/var_monitor.json falied
+[E|11/01 17:29:17.672]bieming
+[E|11/01 17:29:17.672]
+[E|11/01 17:29:17.672]TaiHu
+[E|11/01 17:29:17.672]
+[E|11/01 17:29:17.673]
+[E|11/01 17:29:17.808]bieming
+[E|11/01 17:29:17.809]
+[E|11/01 17:29:17.809]TaiHu
+[E|11/01 17:29:17.809]
+[E|11/01 17:29:17.810]
+[S|11/01 17:31:49.486][xService.connect =  false ] 
+[S|11/01 17:31:59.492]<xMate> Stop XService ReConnect Timer!
+[S|11/01 17:33:18.579][xService.connect =  true ] 
+[S|11/01 17:33:18.847]======= 0.001745 
+[W|11/01 17:33:19.500]read ./workspace/LOCALHOST/_temp/var.json falied
+[W|11/01 17:33:19.502]read ./workspace/LOCALHOST/_temp/point.json falied
+[W|11/01 17:33:19.505]read ./workspace/LOCALHOST/_temp/tool.json falied
+[W|11/01 17:33:19.506]read ./workspace/LOCALHOST/_temp/wobj.json falied
+[W|11/01 17:33:19.507]read ./workspace/LOCALHOST/_temp/var_monitor.json falied
+[E|11/01 17:33:20.349]bieming
+[E|11/01 17:33:20.349]
+[E|11/01 17:33:20.349]TaiHu
+[E|11/01 17:33:20.350]
+[E|11/01 17:33:20.350]
+[E|11/01 17:33:20.498]bieming
+[E|11/01 17:33:20.498]
+[E|11/01 17:33:20.498]TaiHu
+[E|11/01 17:33:20.498]
+[E|11/01 17:33:20.499]
+[E|11/01 17:33:35.292]queryRobotPosition:QJsonValue(object, QJsonObject({"data":{"similar_point":null},"error":-1}))
+[E|11/01 17:33:53.883]queryRobotPosition:QJsonValue(object, QJsonObject({"data":{"similar_point":null},"error":-1}))

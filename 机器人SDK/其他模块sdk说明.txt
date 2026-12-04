@@ -1,0 +1,9 @@
+头部335l相机：
+    Ros2包下载地址：https://gitee.com/orbbecdeveloper/OrbbecSDK_ROS2
+    ros2包使用教程：https://orbbec.github.io/OrbbecSDK_ROS2/zh/source/camera_devices/index.html
+麦克风扬声器： 
+     麦克风和扬声器接入的是机器人上的orin， 软件调用采用ALSA 标准用法。
+	 
+
+	 
+

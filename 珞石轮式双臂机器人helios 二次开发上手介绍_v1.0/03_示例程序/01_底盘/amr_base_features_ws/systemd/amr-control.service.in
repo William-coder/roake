@@ -1,0 +1,18 @@
+[Unit]
+Description=StandardRobots AMR chassis control
+After=network-online.target
+PartOf=amr-base.target
+
+[Service]
+Type=simple
+User=@SERVICE_USER@
+WorkingDirectory=@WORKSPACE@
+EnvironmentFile=-/etc/amr_base_features.env
+ExecStart=@WORKSPACE@/scripts/start_control.sh
+Restart=on-failure
+RestartSec=5
+KillSignal=SIGINT
+TimeoutStopSec=20
+
+[Install]
+WantedBy=amr-base.target

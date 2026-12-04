@@ -1,0 +1,830 @@
+[S|09/28 11:42:02.016]------ xcore created [ver: 11.42] ------
+[W|09/28 11:42:02.109]no valid style for: $font$default
+[W|09/28 11:42:02.171]no valid style for: $font$default
+[W|09/28 11:42:02.198]no valid style for: $font$default
+[I|09/28 11:42:02.205]<hmi log> RLScintilla(0x24175848900, name = RLScintilla)  
+[W|09/28 11:42:02.233]no valid style for: $font$default
+[W|09/28 11:42:02.256]no valid style for: $font$default
+[W|09/28 11:42:02.309]no valid style for: $font$default
+[W|09/28 11:42:02.319]no valid style for: $font$default
+[W|09/28 11:42:02.426]no valid style for: $font$default
+[W|09/28 11:42:02.427]no valid style for: $color$wgt_bkg_light
+[W|09/28 11:42:02.427]no valid style for: $color$wgt_bkg_light
+[W|09/28 11:42:02.441]no valid style for: $font$h1
+[W|09/28 11:42:02.441]no valid style for: $font$h2
+[W|09/28 11:42:02.441]no valid style for: $font$h2
+[W|09/28 11:42:02.442]no valid style for: $font$h2
+[W|09/28 11:42:02.442]no valid style for: $color$subhandle_bkg
+[W|09/28 11:42:02.442]no valid style for: $color$subhandle_text
+[W|09/28 11:42:02.443]no valid style for: $color$btn_bkg
+[W|09/28 11:42:02.443]no valid style for: $color$btn_text
+[W|09/28 11:42:02.443]no valid style for: $color$btn_conspicuous_bkg
+[W|09/28 11:42:02.443]no valid style for: $color$btn_conspicuous_text
+[W|09/28 11:42:02.444]no valid style for: $color$btn_light_bkg
+[W|09/28 11:42:02.444]no valid style for: $color$btn_light_text
+[W|09/28 11:42:02.444]no valid style for: $color$btn_bkg
+[W|09/28 11:42:02.444]no valid style for: $color$btn_text
+[W|09/28 11:42:02.444]no valid style for: $color$btn_light_bkg
+[W|09/28 11:42:02.444]no valid style for: $color$btn_light_text
+[W|09/28 11:42:02.445]no valid style for: $color$topic
+[W|09/28 11:42:02.445]no valid style for: $color$btn_text
+[W|09/28 11:42:02.445]no valid style for: $color$btn_pressed
+[W|09/28 11:42:02.445]no valid style for: $color$topic
+[W|09/28 11:42:02.445]no valid style for: $color$btn_bkg_disable
+[W|09/28 11:42:02.446]no valid style for: $color$btn_disable
+[W|09/28 11:42:02.446]no valid style for: $border$input
+[W|09/28 11:42:02.446]no valid style for: $border$input_focus
+[W|09/28 11:42:02.446]no valid style for: $border$input
+[W|09/28 11:42:02.446]no valid style for: $border$input
+[W|09/28 11:42:02.447]no valid style for: $border$input
+[W|09/28 11:42:02.447]no valid style for: $border$cmb
+[W|09/28 11:42:02.447]no valid style for: $color$lst_item_bkg_selected
+[W|09/28 11:42:02.447]no valid style for: $color$center_bkg
+[W|09/28 11:42:02.448]no valid style for: $color$center_bkg
+[W|09/28 11:42:02.448]no valid style for: $color$slider_groove
+[W|09/28 11:42:02.448]no valid style for: $border$btn
+[W|09/28 11:42:02.448]no valid style for: $border$btn_pressed
+[W|09/28 11:42:02.449]no valid style for: $color$slider_groove
+[W|09/28 11:42:02.449]no valid style for: $border$btn
+[W|09/28 11:42:02.449]no valid style for: $border$btn_pressed
+[W|09/28 11:42:02.449]no valid style for: $color$lst_item_bkg_alternate
+[W|09/28 11:42:02.449]no valid style for: $color$center_bkg
+[W|09/28 11:42:02.449]no valid style for: $border$tbl_frame
+[W|09/28 11:42:02.450]no valid style for: $color$tbl_grid
+[W|09/28 11:42:02.450]no valid style for: $color$lst_item_bkg_selected
+[W|09/28 11:42:02.450]no valid style for: $color$lst_item_bkg
+[W|09/28 11:42:02.450]no valid style for: $color$tbl_header_bkg
+[W|09/28 11:42:02.450]no valid style for: $border$tbl_frame
+[W|09/28 11:42:02.450]no valid style for: $border$tbl_right_frame
+[W|09/28 11:42:02.451]no valid style for: $color$tbl_header_txt
+[W|09/28 11:42:02.451]no valid style for: $border$tbl_frame
+[W|09/28 11:42:02.451]no valid style for: $color$lst_item_bkg_selected
+[W|09/28 11:42:02.451]no valid style for: $color$tbl_header_bkg
+[W|09/28 11:42:02.451]no valid style for: $border$tbl_frame
+[W|09/28 11:42:02.451]no valid style for: $color$tbl_header_bkg
+[W|09/28 11:42:02.452]no valid style for: $border$tbl_frame
+[W|09/28 11:42:02.452]no valid style for: $border$tbl_right_frame
+[W|09/28 11:42:02.452]no valid style for: $color$lst_item_bkg_alternate
+[W|09/28 11:42:02.452]no valid style for: $color$wgt_bkg_light
+[W|09/28 11:42:02.452]no valid style for: $color$bar_bkg
+[W|09/28 11:42:02.453]no valid style for: $color$bar_text
+[W|09/28 11:42:02.453]no valid style for: $color$bar_select_bkg
+[W|09/28 11:42:02.453]no valid style for: $color$bar_select_text
+[W|09/28 11:42:02.593]no valid style for: $font$default
+[W|09/28 11:42:02.602]no valid style for: $font$default
+[W|09/28 11:42:02.784]no valid style for: $font$default
+[W|09/28 11:42:02.792]no valid style for: $font$default
+[W|09/28 11:42:02.793]no valid style for: $color$wgt_bkg_light
+[W|09/28 11:42:02.794]no valid style for: $color$wgt_bkg_light
+[W|09/28 11:42:02.794]no valid style for: $font$h1
+[W|09/28 11:42:02.795]no valid style for: $font$h2
+[W|09/28 11:42:02.795]no valid style for: $font$h2
+[W|09/28 11:42:02.796]no valid style for: $font$h2
+[W|09/28 11:42:02.796]no valid style for: $color$subhandle_bkg
+[W|09/28 11:42:02.796]no valid style for: $color$subhandle_text
+[W|09/28 11:42:02.797]no valid style for: $color$btn_bkg
+[W|09/28 11:42:02.798]no valid style for: $color$btn_text
+[W|09/28 11:42:02.798]no valid style for: $color$btn_conspicuous_bkg
+[W|09/28 11:42:02.799]no valid style for: $color$btn_conspicuous_text
+[W|09/28 11:42:02.799]no valid style for: $color$btn_light_bkg
+[W|09/28 11:42:02.799]no valid style for: $color$btn_light_text
+[W|09/28 11:42:02.800]no valid style for: $color$btn_bkg
+[W|09/28 11:42:02.800]no valid style for: $color$btn_text
+[W|09/28 11:42:02.801]no valid style for: $color$btn_light_bkg
+[W|09/28 11:42:02.801]no valid style for: $color$btn_light_text
+[W|09/28 11:42:02.802]no valid style for: $color$topic
+[W|09/28 11:42:02.802]no valid style for: $color$btn_text
+[W|09/28 11:42:02.802]no valid style for: $color$btn_pressed
+[W|09/28 11:42:02.803]no valid style for: $color$topic
+[W|09/28 11:42:02.803]no valid style for: $color$btn_bkg_disable
+[W|09/28 11:42:02.804]no valid style for: $color$btn_disable
+[W|09/28 11:42:02.804]no valid style for: $border$input
+[W|09/28 11:42:02.804]no valid style for: $border$input_focus
+[W|09/28 11:42:02.805]no valid style for: $border$input
+[W|09/28 11:42:02.805]no valid style for: $border$input
+[W|09/28 11:42:02.805]no valid style for: $border$input
+[W|09/28 11:42:02.806]no valid style for: $border$cmb
+[W|09/28 11:42:02.806]no valid style for: $color$lst_item_bkg_selected
+[W|09/28 11:42:02.807]no valid style for: $color$center_bkg
+[W|09/28 11:42:02.807]no valid style for: $color$center_bkg
+[W|09/28 11:42:02.807]no valid style for: $color$slider_groove
+[W|09/28 11:42:02.809]no valid style for: $border$btn
+[W|09/28 11:42:02.809]no valid style for: $border$btn_pressed
+[W|09/28 11:42:02.810]no valid style for: $color$slider_groove
+[W|09/28 11:42:02.810]no valid style for: $border$btn
+[W|09/28 11:42:02.810]no valid style for: $border$btn_pressed
+[W|09/28 11:42:02.811]no valid style for: $color$lst_item_bkg_alternate
+[W|09/28 11:42:02.811]no valid style for: $color$center_bkg
+[W|09/28 11:42:02.811]no valid style for: $border$tbl_frame
+[W|09/28 11:42:02.812]no valid style for: $color$tbl_grid
+[W|09/28 11:42:02.812]no valid style for: $color$lst_item_bkg_selected
+[W|09/28 11:42:02.813]no valid style for: $color$lst_item_bkg
+[W|09/28 11:42:02.813]no valid style for: $color$tbl_header_bkg
+[W|09/28 11:42:02.813]no valid style for: $border$tbl_frame
+[W|09/28 11:42:02.814]no valid style for: $border$tbl_right_frame
+[W|09/28 11:42:02.814]no valid style for: $color$tbl_header_txt
+[W|09/28 11:42:02.814]no valid style for: $border$tbl_frame
+[W|09/28 11:42:02.815]no valid style for: $color$lst_item_bkg_selected
+[W|09/28 11:42:02.815]no valid style for: $color$tbl_header_bkg
+[W|09/28 11:42:02.816]no valid style for: $border$tbl_frame
+[W|09/28 11:42:02.816]no valid style for: $color$tbl_header_bkg
+[W|09/28 11:42:02.816]no valid style for: $border$tbl_frame
+[W|09/28 11:42:02.817]no valid style for: $border$tbl_right_frame
+[W|09/28 11:42:02.817]no valid style for: $color$lst_item_bkg_alternate
+[W|09/28 11:42:02.818]no valid style for: $color$wgt_bkg_light
+[W|09/28 11:42:02.818]no valid style for: $color$bar_bkg
+[W|09/28 11:42:02.818]no valid style for: $color$bar_text
+[W|09/28 11:42:02.818]no valid style for: $color$bar_select_bkg
+[W|09/28 11:42:02.819]no valid style for: $color$bar_select_text
+[W|09/28 11:42:02.820]no valid style for: $font$default
+[W|09/28 11:42:02.833]no valid style for: $font$default
+[W|09/28 11:42:02.833]no valid style for: $color$wgt_bkg_light
+[W|09/28 11:42:02.833]no valid style for: $color$wgt_bkg_light
+[W|09/28 11:42:02.834]no valid style for: $font$h1
+[W|09/28 11:42:02.834]no valid style for: $font$h2
+[W|09/28 11:42:02.834]no valid style for: $font$h2
+[W|09/28 11:42:02.835]no valid style for: $font$h2
+[W|09/28 11:42:02.835]no valid style for: $color$subhandle_bkg
+[W|09/28 11:42:02.835]no valid style for: $color$subhandle_text
+[W|09/28 11:42:02.835]no valid style for: $color$btn_bkg
+[W|09/28 11:42:02.835]no valid style for: $color$btn_text
+[W|09/28 11:42:02.836]no valid style for: $color$btn_conspicuous_bkg
+[W|09/28 11:42:02.836]no valid style for: $color$btn_conspicuous_text
+[W|09/28 11:42:02.836]no valid style for: $color$btn_light_bkg
+[W|09/28 11:42:02.836]no valid style for: $color$btn_light_text
+[W|09/28 11:42:02.836]no valid style for: $color$btn_bkg
+[W|09/28 11:42:02.836]no valid style for: $color$btn_text
+[W|09/28 11:42:02.837]no valid style for: $color$btn_light_bkg
+[W|09/28 11:42:02.837]no valid style for: $color$btn_light_text
+[W|09/28 11:42:02.837]no valid style for: $color$topic
+[W|09/28 11:42:02.837]no valid style for: $color$btn_text
+[W|09/28 11:42:02.837]no valid style for: $color$btn_pressed
+[W|09/28 11:42:02.838]no valid style for: $color$topic
+[W|09/28 11:42:02.838]no valid style for: $color$btn_bkg_disable
+[W|09/28 11:42:02.838]no valid style for: $color$btn_disable
+[W|09/28 11:42:02.838]no valid style for: $border$input
+[W|09/28 11:42:02.838]no valid style for: $border$input_focus
+[W|09/28 11:42:02.838]no valid style for: $border$input
+[W|09/28 11:42:02.839]no valid style for: $border$input
+[W|09/28 11:42:02.839]no valid style for: $border$input
+[W|09/28 11:42:02.839]no valid style for: $border$cmb
+[W|09/28 11:42:02.839]no valid style for: $color$lst_item_bkg_selected
+[W|09/28 11:42:02.839]no valid style for: $color$center_bkg
+[W|09/28 11:42:02.840]no valid style for: $color$center_bkg
+[W|09/28 11:42:02.840]no valid style for: $color$slider_groove
+[W|09/28 11:42:02.840]no valid style for: $border$btn
+[W|09/28 11:42:02.840]no valid style for: $border$btn_pressed
+[W|09/28 11:42:02.841]no valid style for: $color$slider_groove
+[W|09/28 11:42:02.841]no valid style for: $border$btn
+[W|09/28 11:42:02.841]no valid style for: $border$btn_pressed
+[W|09/28 11:42:02.841]no valid style for: $color$lst_item_bkg_alternate
+[W|09/28 11:42:02.842]no valid style for: $color$center_bkg
+[W|09/28 11:42:02.842]no valid style for: $border$tbl_frame
+[W|09/28 11:42:02.842]no valid style for: $color$tbl_grid
+[W|09/28 11:42:02.843]no valid style for: $color$lst_item_bkg_selected
+[W|09/28 11:42:02.843]no valid style for: $color$lst_item_bkg
+[W|09/28 11:42:02.843]no valid style for: $color$tbl_header_bkg
+[W|09/28 11:42:02.843]no valid style for: $border$tbl_frame
+[W|09/28 11:42:02.843]no valid style for: $border$tbl_right_frame
+[W|09/28 11:42:02.843]no valid style for: $color$tbl_header_txt
+[W|09/28 11:42:02.844]no valid style for: $border$tbl_frame
+[W|09/28 11:42:02.844]no valid style for: $color$lst_item_bkg_selected
+[W|09/28 11:42:02.844]no valid style for: $color$tbl_header_bkg
+[W|09/28 11:42:02.844]no valid style for: $border$tbl_frame
+[W|09/28 11:42:02.844]no valid style for: $color$tbl_header_bkg
+[W|09/28 11:42:02.845]no valid style for: $border$tbl_frame
+[W|09/28 11:42:02.845]no valid style for: $border$tbl_right_frame
+[W|09/28 11:42:02.845]no valid style for: $color$lst_item_bkg_alternate
+[W|09/28 11:42:02.845]no valid style for: $color$wgt_bkg_light
+[W|09/28 11:42:02.845]no valid style for: $color$bar_bkg
+[W|09/28 11:42:02.846]no valid style for: $color$bar_text
+[W|09/28 11:42:02.846]no valid style for: $color$bar_select_bkg
+[W|09/28 11:42:02.846]no valid style for: $color$bar_select_text
+[W|09/28 11:42:02.879]no valid style for: $font$default
+[W|09/28 11:42:02.888]no valid style for: $font$default
+[W|09/28 11:42:02.900]no valid style for: $font$default
+[W|09/28 11:42:02.908]no valid style for: $font$default
+[W|09/28 11:42:02.933]no valid style for: $font$default
+[W|09/28 11:42:03.020]no valid style for: $font$default
+[W|09/28 11:42:03.041]no valid style for: $font$default
+[S|09/28 11:42:03.413]ControllerManager::request [in] project : overview.get_autoload : QJsonValue(null)
+[S|09/28 11:42:03.415]ControllerManager::request [in] project : overview.get_autoload : QJsonValue(null)
+[S|09/28 11:42:03.430]ControllerManager::request [in] project : overview.get_autoload : QJsonValue(null)
+[S|09/28 11:42:03.469]ControllerManager::request [in] motion : jog.set_params : QJsonValue(object, QJsonObject({"current_mech_unit_name":"robot","override":0.75,"space":5,"step":10000,"unit":0}))
+[S|09/28 11:42:03.469]ControllerManager::request [in] motion : jog.set_params : QJsonValue(object, QJsonObject({"current_mech_unit_name":"robot","override":0.75,"space":5,"step":10000,"unit":0}))
+[I|09/28 11:42:03.478]<hmi log> xmate::UnifiedExportHelpPage(0x24176e3de70)  
+[I|09/28 11:42:03.479]<hmi log> xmate::UnifiedExportHelpPage(0x24176e3de70)  
+[I|09/28 11:42:03.480]<hmi log> xmate::UnifiedExportHelpPage(0x24176e3de70)  
+[I|09/28 11:42:03.480]<hmi log> xmate::UnifiedExportHelpPage(0x24176e3de70)  
+[I|09/28 11:42:03.480]<hmi log> xmate::UnifiedExportHelpPage(0x24176e3de70)  
+[I|09/28 11:42:03.481]<hmi log> xmate::UnifiedExportHelpPage(0x24176e3de70)  
+[I|09/28 11:42:03.481]<hmi log> xmate::UnifiedExportHelpPage(0x24176e3de70)  
+[I|09/28 11:42:03.481]<hmi log> xmate::UnifiedExportHelpPage(0x24176e3de70)  
+[I|09/28 11:42:03.481]<hmi log> xmate::UnifiedExportHelpPage(0x24176e3de70)  
+[I|09/28 11:42:03.482]<hmi log> xmate::UnifiedExportHelpPage(0x24176e3de70)  
+[W|09/28 11:42:03.577]no cmd mobj: 
+[W|09/28 11:42:04.451]no valid style for: $color$btn_hover
+[I|09/28 11:42:07.880]<hmi log> bwaf::BModule(0x241758b1f90)  
+[S|09/28 11:42:09.052]ControllerManager::request [in] project : rl_task.get_pointer : QJsonValue(object, QJsonObject({"task_name":""}))
+[I|09/28 11:42:20.873]p(1211,781)[QWidget]{qt_scrollarea_viewport.wgtScintilla.widget.wgtRLScintilla.pgText.stkWgt}
+[I|09/28 11:42:47.140]p(1619,957)[QWidget]{CoderProjectPage.centerwidget.imol.Imol}
+[I|09/28 11:42:48.354]p(976,276)<选项>[QPushButton]{btnOption.toolbar.imol.Imol}
+[I|09/28 11:42:48.424]<hmi log> xmate::body::MenuPage(0x24175ab71c0)  
+[I|09/28 11:42:50.174]p(1664,591)<连接>[QPushButton]{btnConnectRC.grbController.wgtContent.qt_scrollarea_viewport.scaContent.BaseSettingPage}
+[I|09/28 11:42:50.255]<hmi log> xmate::ConnectionOptionPage(0x2417f671b50)  
+[I|09/28 11:42:50.255]connect to rc [192.168.71.160:5050]
+[I|09/28 11:42:50.256]connect to upgrade [192.168.71.160:4567]
+[S|09/28 11:42:51.281]ControllerManager::response(const QJsonObject &json)#0#system.controller.get_params
+[I|09/28 11:42:51.720]rc connected
+[I|09/28 11:42:51.788]<hmi log> PalletPage(0x2417f2a7d60)  
+[S|09/28 11:42:52.025]ControllerManager::request [in] io : io_signal.get_signal_detail : QJsonValue(null)
+[S|09/28 11:42:52.025]ControllerManager::request [out]
+[S|09/28 11:42:52.126]ControllerManager::response(const QJsonObject &json)b14504ad8baf02c5ef1db3e89397bba3
+[S|09/28 11:42:52.173]ControllerManager::request [in] robot : frame.get_base_frame : QJsonValue(null)
+[S|09/28 11:42:52.173]ControllerManager::request [out]
+[S|09/28 11:42:52.198]ControllerManager::response(const QJsonObject &json)07009c6c888057295e0e2c52e960b577
+[S|09/28 11:42:52.203]ControllerManager::request [in] system : controller.get_cur_time : QJsonValue(null)
+[S|09/28 11:42:52.204]ControllerManager::request [out]
+[S|09/28 11:42:52.218]ControllerManager::response(const QJsonObject &json)4237ef4bedfa09b662f3a85a83f69770
+[I|09/28 11:42:52.219]<hmi log> xmate::BasicControllerPage(0x2417a506510)  
+[S|09/28 11:42:52.344]ControllerManager::request [in] app : demo.sync_info : QJsonValue(null)
+[S|09/28 11:42:52.345]ControllerManager::request [out]
+[S|09/28 11:42:52.358]ControllerManager::response(const QJsonObject &json)cd7180113af5c3fee894c6b16aed3d7b
+[S|09/28 11:42:52.360]ControllerManager::request [in] robot : diagnosis.get_params : QJsonValue(object, QJsonObject({"version":""}))
+[S|09/28 11:42:52.361]ControllerManager::request [out]
+[S|09/28 11:42:52.421]ControllerManager::response(const QJsonObject &json)878b1d9ea2153cd8a1117470700df021
+[S|09/28 11:42:52.489]ControllerManager::request [in] dynamic : drag.get_params : QJsonValue(null)
+[S|09/28 11:42:52.490]ControllerManager::request [out]
+[S|09/28 11:42:52.493]ControllerManager::response(const QJsonObject &json)93034294df4a7f75569bc8f2870c0fdf
+[S|09/28 11:42:52.500]ControllerManager::response(const QJsonObject &json)#1#motion.jog.get_params
+[S|09/28 11:42:52.520]ControllerManager::request [in] motion : jog.set_params : QJsonValue(object, QJsonObject({"current_mech_unit_name":"robot","override":0.3,"space":5,"step":5000,"unit":0}))
+[I|09/28 11:42:52.521]<hmi log> xcore::ControllerManager(0x241757f6d90) {"current_mech_unit_name":"robot","override":0.3,"space":5,"step":5000,"unit":0} 
+[S|09/28 11:42:52.521]ControllerManager::request [out]
+[S|09/28 11:42:52.523]ControllerManager::request [in] motion : jog.set_params : QJsonValue(object, QJsonObject({"current_mech_unit_name":"robot","override":0.3,"space":5,"step":5000,"unit":0}))
+[W|09/28 11:42:52.523]duplicate request: motion jog.set_params 
+[S|09/28 11:42:52.541]ControllerManager::response(const QJsonObject &json)f01b5e42d4c9bb247f0992dd94a38a40
+[S|09/28 11:42:52.546]ControllerManager::request [in] motion : dynamic_identify.get_mode : QJsonValue(null)
+[S|09/28 11:42:52.547]ControllerManager::request [out]
+[S|09/28 11:42:52.548]ControllerManager::request [in] io : io_device.query : QJsonValue(null)
+[S|09/28 11:42:52.548]ControllerManager::request [out]
+[S|09/28 11:42:52.548]ControllerManager::request [in] io : io_signal.get_signal_detail : QJsonValue(null)
+[S|09/28 11:42:52.549]ControllerManager::request [out]
+[S|09/28 11:42:52.549]ControllerManager::request [in] io : io_signal.get_input_simu_mode : QJsonValue(null)
+[S|09/28 11:42:52.549]ControllerManager::request [out]
+[S|09/28 11:42:52.549]ControllerManager::request [in] io : io_signal.get_signal_value : QJsonValue(null)
+[S|09/28 11:42:52.549]ControllerManager::request [out]
+[S|09/28 11:42:52.554]ControllerManager::response(const QJsonObject &json)f4e0f71f7fcd7971353f33469cd3f08e
+[I|09/28 11:42:52.554]<hmi log> xmate::Log(0x2417598ebb0)  
+[S|09/28 11:42:52.559]ControllerManager::response(const QJsonObject &json)aab3cb09f7473d2f8e3aac7b6d467805
+[S|09/28 11:42:52.562]ControllerManager::request [in] motion : move.get_monitor_cfg : QJsonValue(null)
+[S|09/28 11:42:52.562]ControllerManager::request [out]
+[I|09/28 11:42:52.905]<hmi log> xmate::GuideProject(0x2417589cb90)  
+[S|09/28 11:42:52.910]ControllerManager::request [in] project : rl_task.get_run_params : QJsonValue(null)
+[S|09/28 11:42:52.913]ControllerManager::request [out]
+[S|09/28 11:42:52.914]ControllerManager::request [in] project : overview.get_autoload : QJsonValue(null)
+[S|09/28 11:42:52.914]ControllerManager::request [out]
+[S|09/28 11:42:52.914]ControllerManager::request [in] project : overview.get_traject_param : QJsonValue(null)
+[S|09/28 11:42:52.914]ControllerManager::request [out]
+[S|09/28 11:42:52.915]ControllerManager::request [in] project : overview.get_cur_prj : QJsonValue(null)
+[S|09/28 11:42:52.915]ControllerManager::request [out]
+[S|09/28 11:42:52.915]ControllerManager::response(const QJsonObject &json)b14504ad8baf02c5ef1db3e89397bba3
+[S|09/28 11:42:52.936]ControllerManager::response(const QJsonObject &json)c2509c46b3a2db83575d926460a53a2a
+[S|09/28 11:42:52.936]ControllerManager::response(const QJsonObject &json)2301b7e80bc0b4f2dba0a747cd574375
+[S|09/28 11:42:52.938]ControllerManager::response(const QJsonObject &json)3141eefd91b3ca2845aa12adde0de325
+[S|09/28 11:42:52.938]ControllerManager::request [in] motion : move.get_pos : QJsonValue(object, QJsonObject({"ref_coordinate":0}))
+[S|09/28 11:42:52.939]ControllerManager::request [out]
+[S|09/28 11:42:52.946]ControllerManager::response(const QJsonObject &json)6d2ae2a21ffbb4497c0d31648b651943
+[S|09/28 11:42:52.949]ControllerManager::response(const QJsonObject &json)7924b92a408fa501d35579d8fb8a3735
+[S|09/28 11:42:52.949]ControllerManager::response(const QJsonObject &json)ffa14dfbd34772059f84ceae9b9a1646
+[S|09/28 11:42:52.950]ControllerManager::response(const QJsonObject &json)34619bf244223467b57e7dadd4f0ab6b
+[S|09/28 11:42:52.982]ControllerManager::request [in] project : overview.get_autoload : QJsonValue(null)
+[S|09/28 11:42:52.983]ControllerManager::request [out]
+[S|09/28 11:42:52.984]ControllerManager::request [in] project : overview.get_autoload : QJsonValue(null)
+[W|09/28 11:42:52.984]duplicate request: project overview.get_autoload 
+[S|09/28 11:42:53.007]ControllerManager::response(const QJsonObject &json)51f1f8c09d21749ee6b8ef5df2c71dd0
+[S|09/28 11:42:53.056]ControllerManager::response(const QJsonObject &json)7924b92a408fa501d35579d8fb8a3735
+[S|09/28 11:42:53.063]ControllerManager::request [in] system : state.get_state : QJsonValue(null)
+[S|09/28 11:42:53.064]ControllerManager::request [out]
+[S|09/28 11:42:53.068]ControllerManager::request [in] motion : dynamic_identify.get_ident_params : QJsonValue(null)
+[S|09/28 11:42:53.068]ControllerManager::request [out]
+[S|09/28 11:42:53.068]ControllerManager::request [in] motion : dynamic_identify.get_cubic_ident_param : QJsonValue(null)
+[S|09/28 11:42:53.068]ControllerManager::request [out]
+[S|09/28 11:42:53.290]ControllerManager::request [in] robot : body.get_params : QJsonValue(null)
+[S|09/28 11:42:53.291]ControllerManager::request [out]
+[S|09/28 11:42:53.291]ControllerManager::request [in] robot : body.get_overload_params : QJsonValue(null)
+[S|09/28 11:42:53.292]ControllerManager::request [out]
+[S|09/28 11:42:53.292]ControllerManager::request [in] motion : move.get_params : QJsonValue(null)
+[S|09/28 11:42:53.292]ControllerManager::request [out]
+[S|09/28 11:42:53.292]ControllerManager::request [in] motion : move.get_quickstop_distance : QJsonValue(null)
+[S|09/28 11:42:53.293]ControllerManager::request [out]
+[S|09/28 11:42:53.296]ControllerManager::request [in] motion : move.get_quickstop_distance : QJsonValue(null)
+[W|09/28 11:42:53.297]duplicate request: motion move.get_quickstop_distance 
+[S|09/28 11:42:53.575]ControllerManager::request [in] motion : torquesensor_identify.get_identify_param : QJsonValue(object, QJsonObject({"type":0}))
+[S|09/28 11:42:53.575]ControllerManager::request [out]
+[S|09/28 11:42:53.700]ControllerManager::request [in] motion : move.get_quickturn_pos : QJsonValue(null)
+[S|09/28 11:42:53.700]ControllerManager::request [out]
+[S|09/28 11:42:53.703]ControllerManager::request [in] safety : soft_limit.get_params : QJsonValue(null)
+[S|09/28 11:42:53.703]ControllerManager::request [out]
+[S|09/28 11:42:53.711]ControllerManager::request [in] safety : virtual_wall.get_params : QJsonValue(null)
+[S|09/28 11:42:53.711]ControllerManager::request [out]
+[S|09/28 11:42:53.711]ControllerManager::request [in] safety : collision.get_params : QJsonValue(null)
+[S|09/28 11:42:53.712]ControllerManager::request [out]
+[S|09/28 11:42:53.975]ControllerManager::request [in] io : system_io.query_configuration : QJsonValue(null)
+[S|09/28 11:42:53.975]ControllerManager::request [out]
+[S|09/28 11:42:53.976]ControllerManager::request [in] network : socket.get_params : QJsonValue(null)
+[S|09/28 11:42:53.976]ControllerManager::request [out]
+[S|09/28 11:42:53.976]ControllerManager::request [in] fieldbus : register.get_input_simu_mode : QJsonValue(null)
+[S|09/28 11:42:53.976]ControllerManager::request [out]
+[S|09/28 11:42:53.977]ControllerManager::request [in] fieldbus : register.get_bind_functions : QJsonValue(null)
+[S|09/28 11:42:53.977]ControllerManager::request [out]
+[S|09/28 11:42:53.977]ControllerManager::request [in] network : rci.get_params : QJsonValue(null)
+[S|09/28 11:42:53.977]ControllerManager::request [out]
+[S|09/28 11:42:54.388]ControllerManager::response(const QJsonObject &json)bb70b9b456c568f419311d04729cf6ba
+[S|09/28 11:42:54.389]ControllerManager::response(const QJsonObject &json)44c579ef339345897f8d14853d56c785
+[S|09/28 11:42:54.391]ControllerManager::response(const QJsonObject &json)46269b04481d6cf62d358faf1d5bc35f
+[S|09/28 11:42:54.394]ControllerManager::response(const QJsonObject &json)cc0d454e3e8b282f231c4c420f04a8da
+[S|09/28 11:42:54.396]ControllerManager::response(const QJsonObject &json)f50b62f7c9ab16d26baa0f17eea62939
+[S|09/28 11:42:54.397]ControllerManager::response(const QJsonObject &json)816e7d1e7022a17f373142c557d462a7
+[S|09/28 11:42:54.398]ControllerManager::response(const QJsonObject &json)2d0ee186cf01af8ccf6d26269479a3cb
+[S|09/28 11:42:54.398]ControllerManager::response(const QJsonObject &json)c315fec3db3b2668cf953fb986309209
+[S|09/28 11:42:54.398]ControllerManager::response(const QJsonObject &json)eaa7460bc98710e50506d83efae24d7c
+[S|09/28 11:42:54.399]ControllerManager::response(const QJsonObject &json)ab3210be79d86bae4829a7ba148a3f92
+[S|09/28 11:42:54.400]ControllerManager::response(const QJsonObject &json)92d34b93c7a836d9633eca0fb69bb3e1
+[S|09/28 11:42:54.401]ControllerManager::response(const QJsonObject &json)e28f744f76adba6eac821575d3b62ca1
+[S|09/28 11:42:54.406]ControllerManager::response(const QJsonObject &json)048eb9601249837ee123ff965a6690ac
+[S|09/28 11:42:54.407]ControllerManager::response(const QJsonObject &json)585e372a8dda42204048385b13cd3bc6
+[S|09/28 11:42:54.407]ControllerManager::response(const QJsonObject &json)b2bd26dfc7dacd211806f3f9501d31f1
+[S|09/28 11:42:54.407]ControllerManager::response(const QJsonObject &json)83d4f71c031241622a837d1212cfb3e3
+[S|09/28 11:42:54.409]ControllerManager::response(const QJsonObject &json)f097df1013c16d09ff53723d078ff62f
+[S|09/28 11:42:54.416]ControllerManager::response(const QJsonObject &json)#2#fieldbus.cclink.get_netcard_list
+[S|09/28 11:42:54.422]ControllerManager::response(const QJsonObject &json)#3#system.controller.get_params
+[S|09/28 11:42:54.427]ControllerManager::request [in] system : controller.get_nic : QJsonValue(object, QJsonObject({"name":"eth3"}))
+[S|09/28 11:42:54.427]ControllerManager::request [out]
+[S|09/28 11:42:54.435]ControllerManager::request [in] system : alarm.set : QJsonValue(object, QJsonObject({"command":"read","level":null}))
+[S|09/28 11:42:54.435]ControllerManager::request [out]
+[S|09/28 11:42:54.495]login success
+[S|09/28 11:42:54.502]ControllerManager::response(const QJsonObject &json)d9bbb3c2eeaef41cecac0e7ddf73fc85
+[S|09/28 11:42:54.502]ControllerManager::response(const QJsonObject &json)00d500b3086341935c00cc0f98e16671
+[S|09/28 11:42:54.567]ControllerManager::response(const QJsonObject &json)#4#system.controller.get_params
+[S|09/28 11:42:54.576]ControllerManager::request [in] system : controller.get_nic : QJsonValue(object, QJsonObject({"name":"eth3"}))
+[S|09/28 11:42:54.577]ControllerManager::request [out]
+[S|09/28 11:42:54.585]ControllerManager::request [in] system : alarm.set : QJsonValue(object, QJsonObject({"command":"read","level":null}))
+[S|09/28 11:42:54.585]ControllerManager::request [out]
+[S|09/28 11:42:54.601]ControllerManager::request [in] system : alarm.set : QJsonValue(object, QJsonObject({"command":"read","level":null}))
+[W|09/28 11:42:54.601]duplicate request: system alarm.set 
+[S|09/28 11:42:54.617]ControllerManager::response(const QJsonObject &json)d9bbb3c2eeaef41cecac0e7ddf73fc85
+[S|09/28 11:42:54.618]ControllerManager::response(const QJsonObject &json)00d500b3086341935c00cc0f98e16671
+[S|09/28 11:42:54.621]ControllerManager::response(const QJsonObject &json)#5#system.authorization.get_ethercat_license
+[S|09/28 11:42:54.622]ControllerManager::request [in] network : socketstate.get_state : QJsonValue(null)
+[S|09/28 11:42:54.622]ControllerManager::request [out]
+[S|09/28 11:42:54.622]ControllerManager::request [in] io : system_io.query_event_cfg : QJsonValue(null)
+[S|09/28 11:42:54.623]ControllerManager::request [out]
+[S|09/28 11:42:54.628]ControllerManager::response(const QJsonObject &json)92105f7471f53f5c54f7d2d450da32ae
+[S|09/28 11:42:54.632]ControllerManager::response(const QJsonObject &json)94a3e3b62a0b4bb74c6aa06ef2e56315
+[S|09/28 11:42:54.793]ControllerManager::request [in] robot : frame.get_current : QJsonValue(null)
+[S|09/28 11:42:54.794]ControllerManager::request [out]
+[S|09/28 11:42:54.847]ControllerManager::response(const QJsonObject &json)032e6e8e97e9ecbc3370a97896908374
+[S|09/28 11:42:54.854]ControllerManager::request [in] system : state.get_tp_mode : QJsonValue(null)
+[S|09/28 11:42:54.855]ControllerManager::request [out]
+[S|09/28 11:42:54.859]ControllerManager::request [in] network : serial.get_params : QJsonValue(null)
+[S|09/28 11:42:54.860]ControllerManager::request [out]
+[S|09/28 11:42:54.871]ControllerManager::response(const QJsonObject &json)dbf04be2f6f2028811e7308d5000c290
+[S|09/28 11:42:54.905]ControllerManager::response(const QJsonObject &json)49760b4f3d35ad1424b38d76dbfd4556
+[E|09/28 11:42:58.131]HeartWork::onTimeout()
+[E|09/28 11:42:58.132]ControllerManager::execHeart
+[S|09/28 11:42:58.132]Heart Ready to Wait!
+[S|09/28 11:42:58.135]response system.controller.heart Id :#6#system.controller.heart
+[E|09/28 11:43:04.537]HeartWork::onTimeout()
+[E|09/28 11:43:04.538]ControllerManager::execHeart
+[S|09/28 11:43:04.540]Heart Ready to Wait!
+[S|09/28 11:43:04.542]response system.controller.heart Id :#7#system.controller.heart
+[E|09/28 11:43:10.950]HeartWork::onTimeout()
+[E|09/28 11:43:10.952]ControllerManager::execHeart
+[S|09/28 11:43:10.952]Heart Ready to Wait!
+[S|09/28 11:43:10.955]response system.controller.heart Id :#8#system.controller.heart
+[E|09/28 11:43:17.357]HeartWork::onTimeout()
+[E|09/28 11:43:17.358]ControllerManager::execHeart
+[S|09/28 11:43:17.360]Heart Ready to Wait!
+[S|09/28 11:43:17.365]response system.controller.heart Id :#9#system.controller.heart
+[E|09/28 11:43:23.752]HeartWork::onTimeout()
+[E|09/28 11:43:23.753]ControllerManager::execHeart
+[S|09/28 11:43:23.754]Heart Ready to Wait!
+[S|09/28 11:43:23.758]response system.controller.heart Id :#10#system.controller.heart
+[W|09/28 11:43:23.758]heart spend times: [3,4,4,7,4] ms
+[E|09/28 11:43:30.158]HeartWork::onTimeout()
+[E|09/28 11:43:30.159]ControllerManager::execHeart
+[S|09/28 11:43:30.161]Heart Ready to Wait!
+[S|09/28 11:43:30.166]response system.controller.heart Id :#11#system.controller.heart
+[E|09/28 11:43:36.566]HeartWork::onTimeout()
+[E|09/28 11:43:36.566]ControllerManager::execHeart
+[S|09/28 11:43:36.568]Heart Ready to Wait!
+[S|09/28 11:43:36.572]response system.controller.heart Id :#12#system.controller.heart
+[E|09/28 11:43:42.974]HeartWork::onTimeout()
+[E|09/28 11:43:42.975]ControllerManager::execHeart
+[S|09/28 11:43:42.975]Heart Ready to Wait!
+[S|09/28 11:43:42.976]response system.controller.heart Id :#13#system.controller.heart
+[I|09/28 11:43:43.558]p(1491,971)<操作员>[QPushButton]{btnUser.statusbar.imol.Imol}
+[I|09/28 11:43:43.633]<hmi log> xmate::body::StatusPage(0x241757f96a0)  
+[I|09/28 11:43:44.726]p(1025,449)[QComboBox]{cmbUserLevel.grbUserLogin.tab1.qt_tabwidget_stackedwidget.tabWidget.wgtContent}
+[I|09/28 11:43:45.512]p(1030,589)[QWidget]{qt_scrollarea_viewport...cmbUserLevel.grbUserLogin.tab1}
+[I|09/28 11:43:46.015]p(1062,483)[QLineEdit]{edtPassword.grbUserLogin.tab1.qt_tabwidget_stackedwidget.tabWidget.wgtContent}
+[I|09/28 11:43:46.303]k[QLineEdit]{edtPassword.grbUserLogin.tab1.qt_tabwidget_stackedwidget.tabWidget.wgtContent}
+[I|09/28 11:43:46.381]k[QLineEdit]{edtPassword.grbUserLogin.tab1.qt_tabwidget_stackedwidget.tabWidget.wgtContent}
+[I|09/28 11:43:46.574]k[QLineEdit]{edtPassword.grbUserLogin.tab1.qt_tabwidget_stackedwidget.tabWidget.wgtContent}
+[I|09/28 11:43:47.047]k[QLineEdit]{edtPassword.grbUserLogin.tab1.qt_tabwidget_stackedwidget.tabWidget.wgtContent}
+[I|09/28 11:43:47.302]k[QLineEdit]{edtPassword.grbUserLogin.tab1.qt_tabwidget_stackedwidget.tabWidget.wgtContent}
+[I|09/28 11:43:48.686]k[QLineEdit]{edtPassword.grbUserLogin.tab1.qt_tabwidget_stackedwidget.tabWidget.wgtContent}
+[I|09/28 11:43:48.687]<hmi log> xmate::UserGroup(0x24116e37360)  
+[S|09/28 11:43:48.687]login success
+[I|09/28 11:43:48.692]<hmi log> xmate::UserGroup(0x24116e37360)  
+[I|09/28 11:43:48.694]k(16777220)[QGroupBox]{grbUserLogin.tab1.qt_tabwidget_stackedwidget.tabWidget.wgtContent.qt_scrollarea_viewport}
+[E|09/28 11:43:49.388]HeartWork::onTimeout()
+[E|09/28 11:43:49.389]ControllerManager::execHeart
+[S|09/28 11:43:49.390]Heart Ready to Wait!
+[S|09/28 11:43:49.393]response system.controller.heart Id :#14#system.controller.heart
+[I|09/28 11:43:52.010]p(1788,542)<功能切换>[QPushButton]{btnSwitch.widget.ShortcutHandlePage.Handle.rightsidebar.imol}
+[W|09/28 11:43:52.089]no qrc file: ":/<alias>/images/handle/empty.png" with <alias> in {xcore,xmate,xdebug,xvision,xpallet,xstack,xauthorisation}
+[W|09/28 11:43:52.089]no qrc file: ":/<alias>/images/handle/empty_pressed.png" with <alias> in {xcore,xmate,xdebug,xvision,xpallet,xstack,xauthorisation}
+[W|09/28 11:43:52.094]no qrc file: ":/<alias>/images/handle/empty.png" with <alias> in {xcore,xmate,xdebug,xvision,xpallet,xstack,xauthorisation}
+[W|09/28 11:43:52.095]no qrc file: ":/<alias>/images/handle/empty_pressed.png" with <alias> in {xcore,xmate,xdebug,xvision,xpallet,xstack,xauthorisation}
+[W|09/28 11:43:52.101]no qrc file: ":/<alias>/images/handle/empty.png" with <alias> in {xcore,xmate,xdebug,xvision,xpallet,xstack,xauthorisation}
+[W|09/28 11:43:52.101]no qrc file: ":/<alias>/images/handle/empty_pressed.png" with <alias> in {xcore,xmate,xdebug,xvision,xpallet,xstack,xauthorisation}
+[W|09/28 11:43:52.107]no qrc file: ":/<alias>/images/handle/empty.png" with <alias> in {xcore,xmate,xdebug,xvision,xpallet,xstack,xauthorisation}
+[W|09/28 11:43:52.107]no qrc file: ":/<alias>/images/handle/empty_pressed.png" with <alias> in {xcore,xmate,xdebug,xvision,xpallet,xstack,xauthorisation}
+[I|09/28 11:43:54.135]p(1745,839)<发货位姿>[ShortcutKeyButton]{btnJointNeg5.ShortcutHandlePage.Handle.rightsidebar.imol.Imol}
+[S|09/28 11:43:54.136]ControllerManager::request [in] motion : move.quick_turn : QJsonValue(object, QJsonObject({"name":"transport"}))
+[I|09/28 11:43:54.136]<hmi log> xcore::ControllerManager(0x241757f6d90) {"name":"transport"} 
+[S|09/28 11:43:54.137]ControllerManager::request [out]
+[I|09/28 11:43:54.137]<hmi log> ShortcutHandlePage(0x241760e3bb0)  
+[S|09/28 11:43:54.141]ControllerManager::response(const QJsonObject &json)b9566b71152908f28784730b8b97f289
+[E|09/28 11:43:54.141]<hmi log> xcore::ControllerManager(0x241757f6d90)  
+[S|09/28 11:43:54.250]ControllerManager::request [in] motion : move.stop : QJsonValue(object, QJsonObject({"stoptype":1}))
+[I|09/28 11:43:54.250]<hmi log> xcore::ControllerManager(0x241757f6d90) {"stoptype":1} 
+[S|09/28 11:43:54.250]ControllerManager::request [out]
+[I|09/28 11:43:54.251]<hmi log> ShortcutHandlePage(0x241760e3bb0)  
+[S|09/28 11:43:54.259]ControllerManager::response(const QJsonObject &json)427d8c76371095af1ee60c7235f931e7
+[I|09/28 11:43:54.614]d(1745,839)<发货位姿>[ShortcutKeyButton]{btnJointNeg5.ShortcutHandlePage.Handle.rightsidebar.imol.Imol}
+[S|09/28 11:43:54.615]ControllerManager::request [in] motion : move.quick_turn : QJsonValue(object, QJsonObject({"name":"transport"}))
+[I|09/28 11:43:54.615]<hmi log> xcore::ControllerManager(0x241757f6d90) {"name":"transport"} 
+[S|09/28 11:43:54.616]ControllerManager::request [out]
+[I|09/28 11:43:54.616]<hmi log> ShortcutHandlePage(0x241760e3bb0)  
+[S|09/28 11:43:54.621]ControllerManager::response(const QJsonObject &json)b9566b71152908f28784730b8b97f289
+[E|09/28 11:43:54.621]<hmi log> xcore::ControllerManager(0x241757f6d90)  
+[S|09/28 11:43:54.644]ControllerManager::request [in] motion : move.stop : QJsonValue(object, QJsonObject({"stoptype":1}))
+[I|09/28 11:43:54.645]<hmi log> xcore::ControllerManager(0x241757f6d90) {"stoptype":1} 
+[S|09/28 11:43:54.645]ControllerManager::request [out]
+[I|09/28 11:43:54.645]<hmi log> ShortcutHandlePage(0x241760e3bb0)  
+[S|09/28 11:43:54.650]ControllerManager::response(const QJsonObject &json)427d8c76371095af1ee60c7235f931e7
+[E|09/28 11:43:55.789]HeartWork::onTimeout()
+[E|09/28 11:43:55.790]ControllerManager::execHeart
+[S|09/28 11:43:55.790]Heart Ready to Wait!
+[S|09/28 11:43:55.793]response system.controller.heart Id :#15#system.controller.heart
+[W|09/28 11:43:55.794]heart spend times: [8,6,2,4,3] ms
+[I|09/28 11:43:58.765]p(1541,921)<我知道了>[QPushButton]{btnClose.LogWindow.Imol}
+[I|09/28 11:43:59.430]p(1294,974)<>[QPushButton]{btnMotor.statusbar.imol.Imol}
+[I|09/28 11:43:59.508]<hmi log> xmate::body::StatusPage(0x241757f96a0)  
+[S|09/28 11:43:59.509]ControllerManager::request [in] system : state.switch_motor_on : QJsonValue(null)
+[I|09/28 11:43:59.509]<hmi log> xcore::ControllerManager(0x241757f6d90)  
+[S|09/28 11:43:59.509]ControllerManager::request [out]
+[S|09/28 11:43:59.933]ControllerManager::response(const QJsonObject &json)dc303cda5d3008f7f02c5d88fceda839
+[I|09/28 11:44:01.374]p(1743,844)<发货位姿>[ShortcutKeyButton]{btnJointNeg5.ShortcutHandlePage.Handle.rightsidebar.imol.Imol}
+[S|09/28 11:44:01.375]ControllerManager::request [in] motion : move.quick_turn : QJsonValue(object, QJsonObject({"name":"transport"}))
+[I|09/28 11:44:01.375]<hmi log> xcore::ControllerManager(0x241757f6d90) {"name":"transport"} 
+[S|09/28 11:44:01.376]ControllerManager::request [out]
+[I|09/28 11:44:01.376]<hmi log> ShortcutHandlePage(0x241760e3bb0)  
+[S|09/28 11:44:01.385]ControllerManager::response(const QJsonObject &json)b9566b71152908f28784730b8b97f289
+[E|09/28 11:44:02.189]HeartWork::onTimeout()
+[E|09/28 11:44:02.190]ControllerManager::execHeart
+[S|09/28 11:44:02.191]Heart Ready to Wait!
+[S|09/28 11:44:02.194]response system.controller.heart Id :#16#system.controller.heart
+[E|09/28 11:44:08.609]HeartWork::onTimeout()
+[E|09/28 11:44:08.610]ControllerManager::execHeart
+[S|09/28 11:44:08.613]Heart Ready to Wait!
+[S|09/28 11:44:08.617]response system.controller.heart Id :#17#system.controller.heart
+[E|09/28 11:44:15.010]HeartWork::onTimeout()
+[E|09/28 11:44:15.011]ControllerManager::execHeart
+[S|09/28 11:44:15.011]Heart Ready to Wait!
+[S|09/28 11:44:15.013]response system.controller.heart Id :#18#system.controller.heart
+[E|09/28 11:44:21.411]HeartWork::onTimeout()
+[E|09/28 11:44:21.411]ControllerManager::execHeart
+[S|09/28 11:44:21.412]Heart Ready to Wait!
+[S|09/28 11:44:21.414]response system.controller.heart Id :#19#system.controller.heart
+[S|09/28 11:44:22.119]ControllerManager::request [in] motion : move.stop : QJsonValue(object, QJsonObject({"stoptype":1}))
+[I|09/28 11:44:22.119]<hmi log> xcore::ControllerManager(0x241757f6d90) {"stoptype":1} 
+[S|09/28 11:44:22.120]ControllerManager::request [out]
+[I|09/28 11:44:22.120]<hmi log> ShortcutHandlePage(0x241760e3bb0)  
+[S|09/28 11:44:22.124]ControllerManager::response(const QJsonObject &json)427d8c76371095af1ee60c7235f931e7
+[E|09/28 11:44:27.815]HeartWork::onTimeout()
+[E|09/28 11:44:27.816]ControllerManager::execHeart
+[S|09/28 11:44:27.817]Heart Ready to Wait!
+[S|09/28 11:44:27.820]response system.controller.heart Id :#20#system.controller.heart
+[W|09/28 11:44:27.820]heart spend times: [4,6,2,3,4] ms
+[E|09/28 11:44:34.231]HeartWork::onTimeout()
+[E|09/28 11:44:34.232]ControllerManager::execHeart
+[S|09/28 11:44:34.232]Heart Ready to Wait!
+[S|09/28 11:44:34.235]response system.controller.heart Id :#21#system.controller.heart
+[E|09/28 11:44:40.629]HeartWork::onTimeout()
+[E|09/28 11:44:40.631]ControllerManager::execHeart
+[S|09/28 11:44:40.631]Heart Ready to Wait!
+[S|09/28 11:44:40.635]response system.controller.heart Id :#22#system.controller.heart
+[E|09/28 11:44:47.046]HeartWork::onTimeout()
+[E|09/28 11:44:47.048]ControllerManager::execHeart
+[S|09/28 11:44:47.050]Heart Ready to Wait!
+[S|09/28 11:44:47.053]response system.controller.heart Id :#23#system.controller.heart
+[E|09/28 11:44:53.441]HeartWork::onTimeout()
+[E|09/28 11:44:53.442]ControllerManager::execHeart
+[S|09/28 11:44:53.442]Heart Ready to Wait!
+[S|09/28 11:44:53.445]response system.controller.heart Id :#24#system.controller.heart
+[E|09/28 11:44:59.847]HeartWork::onTimeout()
+[E|09/28 11:44:59.848]ControllerManager::execHeart
+[S|09/28 11:44:59.849]Heart Ready to Wait!
+[S|09/28 11:44:59.852]response system.controller.heart Id :#25#system.controller.heart
+[W|09/28 11:44:59.853]heart spend times: [3,3,5,4,4] ms
+[E|09/28 11:45:06.254]HeartWork::onTimeout()
+[E|09/28 11:45:06.255]ControllerManager::execHeart
+[S|09/28 11:45:06.255]Heart Ready to Wait!
+[S|09/28 11:45:06.258]response system.controller.heart Id :#26#system.controller.heart
+[E|09/28 11:45:12.664]HeartWork::onTimeout()
+[E|09/28 11:45:12.665]ControllerManager::execHeart
+[S|09/28 11:45:12.666]Heart Ready to Wait!
+[S|09/28 11:45:12.669]response system.controller.heart Id :#27#system.controller.heart
+[E|09/28 11:45:19.072]HeartWork::onTimeout()
+[E|09/28 11:45:19.073]ControllerManager::execHeart
+[S|09/28 11:45:19.074]Heart Ready to Wait!
+[S|09/28 11:45:19.076]response system.controller.heart Id :#28#system.controller.heart
+[E|09/28 11:45:25.473]HeartWork::onTimeout()
+[E|09/28 11:45:25.474]ControllerManager::execHeart
+[S|09/28 11:45:25.476]Heart Ready to Wait!
+[S|09/28 11:45:25.481]response system.controller.heart Id :#29#system.controller.heart
+[E|09/28 11:45:31.884]HeartWork::onTimeout()
+[E|09/28 11:45:31.886]ControllerManager::execHeart
+[S|09/28 11:45:31.888]Heart Ready to Wait!
+[S|09/28 11:45:31.896]response system.controller.heart Id :#30#system.controller.heart
+[W|09/28 11:45:31.896]heart spend times: [3,4,3,7,10] ms
+[E|09/28 11:45:38.284]HeartWork::onTimeout()
+[E|09/28 11:45:38.287]ControllerManager::execHeart
+[S|09/28 11:45:38.288]Heart Ready to Wait!
+[S|09/28 11:45:38.292]response system.controller.heart Id :#31#system.controller.heart
+[E|09/28 11:45:44.692]HeartWork::onTimeout()
+[E|09/28 11:45:44.693]ControllerManager::execHeart
+[S|09/28 11:45:44.694]Heart Ready to Wait!
+[S|09/28 11:45:44.698]response system.controller.heart Id :#32#system.controller.heart
+[E|09/28 11:45:51.102]HeartWork::onTimeout()
+[E|09/28 11:45:51.103]ControllerManager::execHeart
+[S|09/28 11:45:51.103]Heart Ready to Wait!
+[S|09/28 11:45:51.106]response system.controller.heart Id :#33#system.controller.heart
+[E|09/28 11:45:57.510]HeartWork::onTimeout()
+[E|09/28 11:45:57.510]ControllerManager::execHeart
+[S|09/28 11:45:57.512]Heart Ready to Wait!
+[S|09/28 11:45:57.515]response system.controller.heart Id :#34#system.controller.heart
+[E|09/28 11:46:03.912]HeartWork::onTimeout()
+[E|09/28 11:46:03.913]ControllerManager::execHeart
+[S|09/28 11:46:03.913]Heart Ready to Wait!
+[S|09/28 11:46:03.917]response system.controller.heart Id :#35#system.controller.heart
+[W|09/28 11:46:03.918]heart spend times: [5,5,3,3,5] ms
+[E|09/28 11:46:10.315]HeartWork::onTimeout()
+[E|09/28 11:46:10.316]ControllerManager::execHeart
+[S|09/28 11:46:10.319]Heart Ready to Wait!
+[S|09/28 11:46:10.327]response system.controller.heart Id :#36#system.controller.heart
+[E|09/28 11:46:16.725]HeartWork::onTimeout()
+[E|09/28 11:46:16.726]ControllerManager::execHeart
+[S|09/28 11:46:16.728]Heart Ready to Wait!
+[S|09/28 11:46:16.745]response system.controller.heart Id :#37#system.controller.heart
+[E|09/28 11:46:23.127]HeartWork::onTimeout()
+[E|09/28 11:46:23.128]ControllerManager::execHeart
+[S|09/28 11:46:23.128]Heart Ready to Wait!
+[S|09/28 11:46:23.131]response system.controller.heart Id :#38#system.controller.heart
+[E|09/28 11:46:29.535]HeartWork::onTimeout()
+[E|09/28 11:46:29.536]ControllerManager::execHeart
+[S|09/28 11:46:29.540]Heart Ready to Wait!
+[S|09/28 11:46:29.544]response system.controller.heart Id :#39#system.controller.heart
+[E|09/28 11:46:35.940]HeartWork::onTimeout()
+[E|09/28 11:46:35.941]ControllerManager::execHeart
+[S|09/28 11:46:35.941]Heart Ready to Wait!
+[S|09/28 11:46:35.944]response system.controller.heart Id :#40#system.controller.heart
+[W|09/28 11:46:35.944]heart spend times: [10,19,3,8,3] ms
+[E|09/28 11:46:42.346]HeartWork::onTimeout()
+[E|09/28 11:46:42.346]ControllerManager::execHeart
+[S|09/28 11:46:42.347]Heart Ready to Wait!
+[S|09/28 11:46:42.349]response system.controller.heart Id :#41#system.controller.heart
+[E|09/28 11:46:48.758]HeartWork::onTimeout()
+[E|09/28 11:46:48.760]ControllerManager::execHeart
+[S|09/28 11:46:48.760]Heart Ready to Wait!
+[S|09/28 11:46:48.763]response system.controller.heart Id :#42#system.controller.heart
+[E|09/28 11:46:55.164]HeartWork::onTimeout()
+[E|09/28 11:46:55.165]ControllerManager::execHeart
+[S|09/28 11:46:55.167]Heart Ready to Wait!
+[S|09/28 11:46:55.173]response system.controller.heart Id :#43#system.controller.heart
+[E|09/28 11:47:01.575]HeartWork::onTimeout()
+[E|09/28 11:47:01.576]ControllerManager::execHeart
+[S|09/28 11:47:01.577]Heart Ready to Wait!
+[S|09/28 11:47:01.583]response system.controller.heart Id :#44#system.controller.heart
+[E|09/28 11:47:07.977]HeartWork::onTimeout()
+[E|09/28 11:47:07.978]ControllerManager::execHeart
+[S|09/28 11:47:07.978]Heart Ready to Wait!
+[S|09/28 11:47:07.981]response system.controller.heart Id :#45#system.controller.heart
+[W|09/28 11:47:07.981]heart spend times: [3,3,7,7,3] ms
+[E|09/28 11:47:14.379]HeartWork::onTimeout()
+[E|09/28 11:47:14.379]ControllerManager::execHeart
+[S|09/28 11:47:14.380]Heart Ready to Wait!
+[S|09/28 11:47:14.382]response system.controller.heart Id :#46#system.controller.heart
+[E|09/28 11:47:20.789]HeartWork::onTimeout()
+[E|09/28 11:47:20.790]ControllerManager::execHeart
+[S|09/28 11:47:20.791]Heart Ready to Wait!
+[S|09/28 11:47:20.794]response system.controller.heart Id :#47#system.controller.heart
+[E|09/28 11:47:27.194]HeartWork::onTimeout()
+[E|09/28 11:47:27.194]ControllerManager::execHeart
+[S|09/28 11:47:27.196]Heart Ready to Wait!
+[S|09/28 11:47:27.199]response system.controller.heart Id :#48#system.controller.heart
+[E|09/28 11:47:33.609]HeartWork::onTimeout()
+[E|09/28 11:47:33.610]ControllerManager::execHeart
+[S|09/28 11:47:33.611]Heart Ready to Wait!
+[S|09/28 11:47:33.614]response system.controller.heart Id :#49#system.controller.heart
+[E|09/28 11:47:40.003]HeartWork::onTimeout()
+[E|09/28 11:47:40.003]ControllerManager::execHeart
+[S|09/28 11:47:40.004]Heart Ready to Wait!
+[S|09/28 11:47:40.007]response system.controller.heart Id :#50#system.controller.heart
+[W|09/28 11:47:40.007]heart spend times: [3,4,4,3,3] ms
+[E|09/28 11:47:46.413]HeartWork::onTimeout()
+[E|09/28 11:47:46.415]ControllerManager::execHeart
+[S|09/28 11:47:46.415]Heart Ready to Wait!
+[S|09/28 11:47:46.417]response system.controller.heart Id :#51#system.controller.heart
+[E|09/28 11:47:52.814]HeartWork::onTimeout()
+[E|09/28 11:47:52.815]ControllerManager::execHeart
+[S|09/28 11:47:52.815]Heart Ready to Wait!
+[S|09/28 11:47:52.817]response system.controller.heart Id :#52#system.controller.heart
+[E|09/28 11:47:59.227]HeartWork::onTimeout()
+[E|09/28 11:47:59.228]ControllerManager::execHeart
+[S|09/28 11:47:59.230]Heart Ready to Wait!
+[S|09/28 11:47:59.234]response system.controller.heart Id :#53#system.controller.heart
+[I|09/28 11:48:04.639]p(1844,468)[QWidget]{JogHandlePage.Handle.rightsidebar.imol.Imol}
+[I|09/28 11:48:05.031]p(1838,471)<30%>[QPushButton]{btnSpeed.JogHandlePage.Handle.rightsidebar.imol.Imol}
+[E|09/28 11:48:05.630]HeartWork::onTimeout()
+[E|09/28 11:48:05.631]ControllerManager::execHeart
+[S|09/28 11:48:05.631]Heart Ready to Wait!
+[S|09/28 11:48:05.634]response system.controller.heart Id :#54#system.controller.heart
+[I|09/28 11:48:05.712]p(1821,483)<30%>[QPushButton]{btnSpeed.JogHandlePage.Handle.rightsidebar.imol.Imol}
+[I|09/28 11:48:06.782]p(1813,483)<30%>[QPushButton]{btnSpeed.JogHandlePage.Handle.rightsidebar.imol.Imol}
+[I|09/28 11:48:08.422]p(1175,992)<>[QPushButton]{btnOperation.statusbar.imol.Imol}
+[I|09/28 11:48:09.613]p(1223,607)<确定>[QPushButton]{.qt_msgbox_buttonbox..Imol}
+[S|09/28 11:48:09.680]ControllerManager::request [in] system : state.switch_manual : QJsonValue(null)
+[I|09/28 11:48:09.680]<hmi log> xcore::ControllerManager(0x241757f6d90)  
+[S|09/28 11:48:09.683]ControllerManager::request [out]
+[I|09/28 11:48:09.683]<hmi log> xmate::body::StatusPage(0x241757f96a0)  
+[S|09/28 11:48:09.695]ControllerManager::response(const QJsonObject &json)7babc49c27d177a469475b70e21017de
+[I|09/28 11:48:10.647]p(1851,479)<30%>[QPushButton]{btnSpeed.JogHandlePage.Handle.rightsidebar.imol.Imol}
+[I|09/28 11:48:11.478]p(1723,570)<快捷按钮>[QPushButton]{..btnSpeed.JogHandlePage.Handle.rightsidebar}
+[I|09/28 11:48:11.551]<hmi log> JogHandlePage(0x241759478f0)  
+[S|09/28 11:48:11.552]ControllerManager::request [in] motion : jog.set_params : QJsonValue(object, QJsonObject({"current_mech_unit_name":"robot","override":0.75,"space":5,"step":5000,"unit":0}))
+[I|09/28 11:48:11.552]<hmi log> xcore::ControllerManager(0x241757f6d90) {"current_mech_unit_name":"robot","override":0.75,"space":5,"step":5000,"unit":0} 
+[S|09/28 11:48:11.553]ControllerManager::request [out]
+[S|09/28 11:48:11.558]ControllerManager::response(const QJsonObject &json)f01b5e42d4c9bb247f0992dd94a38a40
+[I|09/28 11:48:11.638]d(1723,570)<快捷按钮>[QPushButton]{..btnSpeed.JogHandlePage.Handle.rightsidebar}
+[I|09/28 11:48:11.703]<hmi log> JogHandlePage(0x241759478f0)  
+[S|09/28 11:48:11.704]ControllerManager::request [in] motion : jog.set_params : QJsonValue(object, QJsonObject({"current_mech_unit_name":"robot","override":1,"space":5,"step":5000,"unit":0}))
+[I|09/28 11:48:11.704]<hmi log> xcore::ControllerManager(0x241757f6d90) {"current_mech_unit_name":"robot","override":1,"space":5,"step":5000,"unit":0} 
+[S|09/28 11:48:11.705]ControllerManager::request [out]
+[S|09/28 11:48:11.710]ControllerManager::response(const QJsonObject &json)f01b5e42d4c9bb247f0992dd94a38a40
+[E|09/28 11:48:12.041]HeartWork::onTimeout()
+[E|09/28 11:48:12.042]ControllerManager::execHeart
+[S|09/28 11:48:12.043]Heart Ready to Wait!
+[S|09/28 11:48:12.045]response system.controller.heart Id :#55#system.controller.heart
+[W|09/28 11:48:12.045]heart spend times: [2,3,6,3,3] ms
+[I|09/28 11:48:12.367]p(1732,576)<快捷按钮>[QPushButton]{..btnSpeed.JogHandlePage.Handle.rightsidebar}
+[I|09/28 11:48:12.433]<hmi log> JogHandlePage(0x241759478f0)  
+[S|09/28 11:48:12.434]ControllerManager::request [in] motion : jog.set_params : QJsonValue(object, QJsonObject({"current_mech_unit_name":"robot","override":0.01,"space":5,"step":5000,"unit":0}))
+[I|09/28 11:48:12.434]<hmi log> xcore::ControllerManager(0x241757f6d90) {"current_mech_unit_name":"robot","override":0.01,"space":5,"step":5000,"unit":0} 
+[S|09/28 11:48:12.435]ControllerManager::request [out]
+[S|09/28 11:48:12.439]ControllerManager::response(const QJsonObject &json)f01b5e42d4c9bb247f0992dd94a38a40
+[I|09/28 11:48:12.534]d(1732,576)<快捷按钮>[QPushButton]{..btnSpeed.JogHandlePage.Handle.rightsidebar}
+[I|09/28 11:48:12.590]<hmi log> JogHandlePage(0x241759478f0)  
+[S|09/28 11:48:12.591]ControllerManager::request [in] motion : jog.set_params : QJsonValue(object, QJsonObject({"current_mech_unit_name":"robot","override":0.1,"space":5,"step":5000,"unit":0}))
+[I|09/28 11:48:12.591]<hmi log> xcore::ControllerManager(0x241757f6d90) {"current_mech_unit_name":"robot","override":0.1,"space":5,"step":5000,"unit":0} 
+[S|09/28 11:48:12.592]ControllerManager::request [out]
+[S|09/28 11:48:12.601]ControllerManager::response(const QJsonObject &json)f01b5e42d4c9bb247f0992dd94a38a40
+[I|09/28 11:48:12.822]p(1732,576)<快捷按钮>[QPushButton]{..btnSpeed.JogHandlePage.Handle.rightsidebar}
+[I|09/28 11:48:12.929]<hmi log> JogHandlePage(0x241759478f0)  
+[S|09/28 11:48:12.930]ControllerManager::request [in] motion : jog.set_params : QJsonValue(object, QJsonObject({"current_mech_unit_name":"robot","override":0.25,"space":5,"step":5000,"unit":0}))
+[I|09/28 11:48:12.930]<hmi log> xcore::ControllerManager(0x241757f6d90) {"current_mech_unit_name":"robot","override":0.25,"space":5,"step":5000,"unit":0} 
+[S|09/28 11:48:12.930]ControllerManager::request [out]
+[S|09/28 11:48:12.943]ControllerManager::response(const QJsonObject &json)f01b5e42d4c9bb247f0992dd94a38a40
+[I|09/28 11:48:13.262]d(1732,576)<快捷按钮>[QPushButton]{..btnSpeed.JogHandlePage.Handle.rightsidebar}
+[I|09/28 11:48:13.352]<hmi log> JogHandlePage(0x241759478f0)  
+[S|09/28 11:48:13.353]ControllerManager::request [in] motion : jog.set_params : QJsonValue(object, QJsonObject({"current_mech_unit_name":"robot","override":0.5,"space":5,"step":5000,"unit":0}))
+[I|09/28 11:48:13.353]<hmi log> xcore::ControllerManager(0x241757f6d90) {"current_mech_unit_name":"robot","override":0.5,"space":5,"step":5000,"unit":0} 
+[S|09/28 11:48:13.353]ControllerManager::request [out]
+[S|09/28 11:48:13.360]ControllerManager::response(const QJsonObject &json)f01b5e42d4c9bb247f0992dd94a38a40
+[I|09/28 11:48:13.726]p(1732,576)<快捷按钮>[QPushButton]{..btnSpeed.JogHandlePage.Handle.rightsidebar}
+[I|09/28 11:48:13.822]<hmi log> JogHandlePage(0x241759478f0)  
+[S|09/28 11:48:13.823]ControllerManager::request [in] motion : jog.set_params : QJsonValue(object, QJsonObject({"current_mech_unit_name":"robot","override":0.75,"space":5,"step":5000,"unit":0}))
+[I|09/28 11:48:13.823]<hmi log> xcore::ControllerManager(0x241757f6d90) {"current_mech_unit_name":"robot","override":0.75,"space":5,"step":5000,"unit":0} 
+[S|09/28 11:48:13.823]ControllerManager::request [out]
+[S|09/28 11:48:13.831]ControllerManager::response(const QJsonObject &json)f01b5e42d4c9bb247f0992dd94a38a40
+[I|09/28 11:48:14.631]p(1808,845)[QMenu]{.btnSpeed.JogHandlePage.Handle.rightsidebar.imol}
+[I|09/28 11:48:14.635]p(1808,845)<>[ShortcutKeyButton]{btnJointPos5.ShortcutHandlePage.Handle.rightsidebar.imol.Imol}
+[I|09/28 11:48:15.695]p(1735,821)<发货位姿>[ShortcutKeyButton]{btnJointNeg5.ShortcutHandlePage.Handle.rightsidebar.imol.Imol}
+[S|09/28 11:48:15.697]ControllerManager::request [in] motion : move.quick_turn : QJsonValue(object, QJsonObject({"name":"transport"}))
+[I|09/28 11:48:15.697]<hmi log> xcore::ControllerManager(0x241757f6d90) {"name":"transport"} 
+[S|09/28 11:48:15.698]ControllerManager::request [out]
+[I|09/28 11:48:15.698]<hmi log> ShortcutHandlePage(0x241760e3bb0)  
+[S|09/28 11:48:15.709]ControllerManager::response(const QJsonObject &json)b9566b71152908f28784730b8b97f289
+[E|09/28 11:48:18.441]HeartWork::onTimeout()
+[E|09/28 11:48:18.442]ControllerManager::execHeart
+[S|09/28 11:48:18.442]Heart Ready to Wait!
+[S|09/28 11:48:18.445]response system.controller.heart Id :#56#system.controller.heart
+[S|09/28 11:48:24.088]ControllerManager::request [in] motion : move.stop : QJsonValue(object, QJsonObject({"stoptype":1}))
+[I|09/28 11:48:24.088]<hmi log> xcore::ControllerManager(0x241757f6d90) {"stoptype":1} 
+[S|09/28 11:48:24.089]ControllerManager::request [out]
+[I|09/28 11:48:24.089]<hmi log> ShortcutHandlePage(0x241760e3bb0)  
+[S|09/28 11:48:24.095]ControllerManager::response(const QJsonObject &json)427d8c76371095af1ee60c7235f931e7
+[E|09/28 11:48:24.846]HeartWork::onTimeout()
+[E|09/28 11:48:24.847]ControllerManager::execHeart
+[S|09/28 11:48:24.847]Heart Ready to Wait!
+[S|09/28 11:48:24.851]response system.controller.heart Id :#57#system.controller.heart
+[E|09/28 11:48:31.263]HeartWork::onTimeout()
+[E|09/28 11:48:31.264]ControllerManager::execHeart
+[S|09/28 11:48:31.264]Heart Ready to Wait!
+[S|09/28 11:48:31.268]response system.controller.heart Id :#58#system.controller.heart
+[E|09/28 11:48:37.659]HeartWork::onTimeout()
+[E|09/28 11:48:37.659]ControllerManager::execHeart
+[S|09/28 11:48:37.660]Heart Ready to Wait!
+[S|09/28 11:48:37.698]response system.controller.heart Id :#59#system.controller.heart
+[E|09/28 11:48:44.066]HeartWork::onTimeout()
+[E|09/28 11:48:44.067]ControllerManager::execHeart
+[S|09/28 11:48:44.067]Heart Ready to Wait!
+[S|09/28 11:48:44.069]response system.controller.heart Id :#60#system.controller.heart
+[W|09/28 11:48:44.070]heart spend times: [3,4,4,39,3] ms
+[E|09/28 11:48:50.474]HeartWork::onTimeout()
+[E|09/28 11:48:50.475]ControllerManager::execHeart
+[S|09/28 11:48:50.476]Heart Ready to Wait!
+[S|09/28 11:48:50.478]response system.controller.heart Id :#61#system.controller.heart
+[E|09/28 11:48:56.880]HeartWork::onTimeout()
+[E|09/28 11:48:56.880]ControllerManager::execHeart
+[S|09/28 11:48:56.882]Heart Ready to Wait!
+[S|09/28 11:48:56.885]response system.controller.heart Id :#62#system.controller.heart
+[E|09/28 11:49:03.284]HeartWork::onTimeout()
+[E|09/28 11:49:03.286]ControllerManager::execHeart
+[S|09/28 11:49:03.286]Heart Ready to Wait!
+[S|09/28 11:49:03.288]response system.controller.heart Id :#63#system.controller.heart
+[E|09/28 11:49:09.706]HeartWork::onTimeout()
+[E|09/28 11:49:09.707]ControllerManager::execHeart
+[S|09/28 11:49:09.707]Heart Ready to Wait!
+[S|09/28 11:49:09.709]response system.controller.heart Id :#64#system.controller.heart
+[E|09/28 11:49:16.109]HeartWork::onTimeout()
+[E|09/28 11:49:16.110]ControllerManager::execHeart
+[S|09/28 11:49:16.113]Heart Ready to Wait!
+[S|09/28 11:49:16.120]response system.controller.heart Id :#65#system.controller.heart
+[W|09/28 11:49:16.120]heart spend times: [3,3,2,3,10] ms
+[E|09/28 11:49:22.513]HeartWork::onTimeout()
+[E|09/28 11:49:22.514]ControllerManager::execHeart
+[S|09/28 11:49:22.514]Heart Ready to Wait!
+[S|09/28 11:49:22.519]response system.controller.heart Id :#66#system.controller.heart
+[E|09/28 11:49:28.909]HeartWork::onTimeout()
+[E|09/28 11:49:28.910]ControllerManager::execHeart
+[S|09/28 11:49:28.911]Heart Ready to Wait!
+[S|09/28 11:49:28.913]response system.controller.heart Id :#67#system.controller.heart
+[E|09/28 11:49:35.314]HeartWork::onTimeout()
+[E|09/28 11:49:35.314]ControllerManager::execHeart
+[S|09/28 11:49:35.315]Heart Ready to Wait!
+[S|09/28 11:49:35.317]response system.controller.heart Id :#68#system.controller.heart
+[E|09/28 11:49:41.734]HeartWork::onTimeout()
+[E|09/28 11:49:41.735]ControllerManager::execHeart
+[S|09/28 11:49:41.736]Heart Ready to Wait!
+[S|09/28 11:49:41.739]response system.controller.heart Id :#69#system.controller.heart
+[E|09/28 11:49:48.131]HeartWork::onTimeout()
+[E|09/28 11:49:48.132]ControllerManager::execHeart
+[S|09/28 11:49:48.133]Heart Ready to Wait!
+[S|09/28 11:49:48.136]response system.controller.heart Id :#70#system.controller.heart
+[W|09/28 11:49:48.136]heart spend times: [4,3,2,4,5] ms
+[E|09/28 11:49:54.535]HeartWork::onTimeout()
+[E|09/28 11:49:54.536]ControllerManager::execHeart
+[S|09/28 11:49:54.536]Heart Ready to Wait!
+[S|09/28 11:49:54.542]response system.controller.heart Id :#71#system.controller.heart
+[E|09/28 11:49:57.446]move.monitor: [0,2170,67000,104,101,105,104,103,104,110,108,95,105,104,105,103,102,104,104,104,106,103,104,104,106,101,109,102,103,106,108,100,104,100,106,102,104,104,104,108,102,102,105,103,107,101,105,104,104,103,107,102,104,109,107,95,108,101,105,102,106,103,103,106,103,103,105,104,105,103,103,112,102,103,100,104,105,105,102,103,105,113,94,110,103,102,102,103,108,100,108,102,103,108,99,107,106,100,105,102,106,103,106,101,105,105,109,98,114,95,103,107,101,104,108,100,105,103,104,103,105,104,106,103,102,106,102,105,104,104,105,106,101,103,105,105,103,107,103,102,105,103,107,103,103,106,108,99,104,104,101,105,107,101,104,104,104,103,112,96,105,107,102,110,99,102,104,104,104,105,103,105,107,100,104,108,105,99,103,106,104,105,106,103,104,101,106,103,105,103,107,110,95,107,101,105,108,97,107,103,104,107,102,109,98,103,105,131,78,162486,102,108,101,108,100,108,100,104,105,104,103,105,109,104,99,104,103,105,109,99,103,104,106,102,109,101,103,107,105,108,95,104,105,110,98,104,107,100,105,105,111,100,102,101,105,103,106,103,103,105,107,101,110,111,91,104,104,111,97,106,102,105,109,99,105,108,99,103,106,102,105,106,103,103,107,100,104,112,96,105,108,104,100,105,105,112,94,116,99,100,103,103,105,110,96,105,103,104,110,98,104,107,104,101,105,105,103,101,106,103,106,103,104,104,104,104,104,105,104,102,106,105,102,107,106,109,97,107,98,108,103,101,113,100,101,109,99,109,96,120,89,104,104,106,102,104,103,110,99,104,104,104,108,103,101,104,104,105,109,99,53773,102,103,104,107,101,109,101,102,105,103,104,107,100,105,102,106,103,104,104,104,105,105,123,88,101,104,103,104,105,103,110,97,107,102,104,106,102,104,104,104,104,105,103,109,98,105,103,109,100,107,101,107,101,104,104,119,89,104,105,104,104,109,98,104,104,104,105,108,100,103,110,98,110,99,103,104,104,105,103,105,104,103,105,103,108,111,93,105,103,104,104,103,106,105,102,83363,103,104,108,107,97,103,105,111,97,105,103,103,105,114,96,103,103,113,101,98,109,102,102,103,5169,102,113,96,101,106,103,105,102] ms
+[E|09/28 11:50:00.941]HeartWork::onTimeout()
+[E|09/28 11:50:00.942]ControllerManager::execHeart
+[S|09/28 11:50:00.943]Heart Ready to Wait!
+[S|09/28 11:50:00.949]response system.controller.heart Id :#72#system.controller.heart
+[E|09/28 11:50:07.347]HeartWork::onTimeout()
+[E|09/28 11:50:07.348]ControllerManager::execHeart
+[S|09/28 11:50:07.349]Heart Ready to Wait!
+[S|09/28 11:50:07.351]response system.controller.heart Id :#73#system.controller.heart
+[E|09/28 11:50:13.755]HeartWork::onTimeout()
+[E|09/28 11:50:13.755]ControllerManager::execHeart
+[S|09/28 11:50:13.758]Heart Ready to Wait!
+[S|09/28 11:50:13.763]response system.controller.heart Id :#74#system.controller.heart
+[E|09/28 11:50:20.171]HeartWork::onTimeout()
+[E|09/28 11:50:20.172]ControllerManager::execHeart
+[S|09/28 11:50:20.174]Heart Ready to Wait!
+[S|09/28 11:50:20.200]response system.controller.heart Id :#75#system.controller.heart
+[W|09/28 11:50:20.201]heart spend times: [6,6,3,7,29] ms
+[E|09/28 11:50:26.565]HeartWork::onTimeout()
+[E|09/28 11:50:26.566]ControllerManager::execHeart
+[S|09/28 11:50:26.567]Heart Ready to Wait!
+[S|09/28 11:50:26.574]response system.controller.heart Id :#76#system.controller.heart
+[E|09/28 11:50:32.974]HeartWork::onTimeout()
+[E|09/28 11:50:32.975]ControllerManager::execHeart
+[S|09/28 11:50:32.975]Heart Ready to Wait!
+[S|09/28 11:50:32.978]response system.controller.heart Id :#77#system.controller.heart
+[I|09/28 11:50:38.912]p(1220,600)<确定>[QPushButton]{.qt_msgbox_buttonbox..Imol}
+[I|09/28 11:50:39.030]rc disconnected

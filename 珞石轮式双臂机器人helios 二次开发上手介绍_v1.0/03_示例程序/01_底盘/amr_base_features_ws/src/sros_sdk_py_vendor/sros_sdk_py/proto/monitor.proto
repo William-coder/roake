@@ -1,0 +1,336 @@
+syntax = "proto3";
+
+package monitor;
+
+option optimize_for = LITE_RUNTIME;
+
+message Header {
+    string nick_name = 2;
+
+    string serial_number = 3;
+
+    uint64 start_timestamp = 4;
+}
+
+message Record {
+    uint64 timestamp = 1; // Linux时间戳，单位ms
+
+    SystemHardware system_hardware = 2;
+
+    ModuleState module_state = 3; // [废弃]
+
+    HardwareState hardware_state = 4;
+
+    LocationData location_data = 11;
+
+    MovementData movement_data = 12;
+
+    ReservedData reserved_data = 13;
+
+    SystemStatistics system_statistics = 14;
+}
+
+// 系统核心资源状态
+message SystemHardware {
+    int32 cpu_usage = 1; // 0.1%
+    int32 memory_usage = 2; // 0.1%
+    int32 disk_usage = 3; // 0.1%
+    int32 disk_remain_space = 4; // MB
+    int32 cpu_temperature = 5; // 0.1℃
+    int32 board_temperature = 6; // 0.1℃
+
+    int32 self_memory_usage = 7; // 0.1%
+    int32 self_memory_used_space = 8; // MB
+
+    uint32 emmc_life_time = 9;  // 1%
+    enum EmmcEolState {
+        EMMC_EOL_NA = 0x00;  // 设备不支持此字段
+        EMMC_EOL_NORMAL = 0x01;  // 设备处于良好状态
+        EMMC_EOL_WARNING = 0x02;  // 已接近寿命上限，建议备份并计划替换
+        EMMC_EOL_URGENT = 0x03;  // 超出寿命，存在数据丢失风险，建议立即替换
+    }
+    EmmcEolState emmc_pre_eol = 10;
+
+    int32 wireless_signal_wlan0 = 21; // dB
+    int32 network_ping_eth0 = 22; // ms
+    int32 network_ping_enp3s0 = 23; // ms
+
+    int64 network_eth0_pps = 24; // 废弃字段
+    int64 network_eth0_bps = 25; // 废弃字段
+
+    int64 network_eth0_rx_pps = 26;
+    int64 network_eth0_rx_bps = 27;
+    int64 network_eth0_tx_pps = 28;
+    int64 network_eth0_tx_bps = 29;
+
+    int64 network_enp3s0_rx_pps = 30;
+    int64 network_enp3s0_rx_bps = 31;
+    int64 network_enp3s0_tx_pps = 32;
+    int64 network_enp3s0_tx_bps = 33;
+
+    int64 network_can0_rx_pps = 34;
+    int64 network_can0_rx_bps = 35;
+    int64 network_can0_tx_pps = 36;
+    int64 network_can0_tx_bps = 37;
+}
+
+// SROS中各module状态 [废弃]
+message ModuleState {
+    int32 module_ping_main = 1; // us
+    int32 module_ping_network = 2;
+    int32 module_ping_navigaton = 3;
+    int32 module_ping_slam = 4;
+    int32 module_ping_location = 5;
+    int32 module_ping_monitor = 6;
+
+    // other module
+}
+
+message PowerData {
+    int32 voltage = 1; // mV
+    int32 current = 2; // mA
+    int32 power = 3;   // mW
+}
+
+message PowerSourceBU {
+    PowerData cu_and_depth_camera = 1;
+    PowerData usb = 2;
+    PowerData brake = 3;
+    PowerData front_lidar = 4;
+    PowerData back_lidar = 5;
+    PowerData speaker = 6;
+    PowerData color_leds = 7;
+    PowerData power_module = 8;
+    PowerData main_controller = 9;
+}
+
+message PowerSourceECB {
+    PowerData speaker_and_screen = 1;
+    PowerData side_color_leds = 2;
+    PowerData main_lidar = 3;
+    PowerData router_and5g = 4;
+    PowerData obstacle_lidars = 5;
+    PowerData clearance_lamp = 6;
+    PowerData wired_actuated_encoder_and_cib = 7;
+}
+
+// 硬件模块状态
+message HardwareState {
+    int32 battery_velotage = 3; // mV
+    int32 battery_current = 4;  // mA
+    int32 battery_remain_percentage = 5; // 0.1%
+    int32 battery_temperature = 6; // 0.1℃
+    int32 battery_power = 7; // mW
+    int32 battery_remain_time  = 8; // 电池电流预计可以使用的时间（minute）
+
+    int32 body_temperature_sensor0 = 21; // 0.1℃
+
+    PowerData ac_motor1 = 31;
+    PowerData ac_motor2 = 32;
+
+    PowerData mc_motor1 = 35;
+    PowerData mc_motor2 = 36;
+
+    enum PowerSourceType {
+        POWER_SOURCE_NONE = 0;    // none
+        POWER_SOURCE_BU = 1;      // eg. BU100
+        POWER_SOURCE_ECB = 2;     // eg. ECB100
+    }
+
+    PowerSourceType power_type = 40;
+    PowerSourceECB  power_ecb = 41;
+    PowerSourceBU   power_bu = 42;
+}
+
+// 记录定位数据，为了分析定位性能
+message LocationData {
+    int32 x = 1;          // 单位 mm
+    int32 y = 2;
+    int32 confidence = 3;   // 置信度，单位 0.001
+}
+
+message ImuData {
+    float roll = 1;          // degree
+    float pitch = 2;         // degree
+    float yaw = 3;           // degree
+
+    float accelerated_velocity_x = 4;  //  g
+    float accelerated_velocity_y = 5;  //  g
+    float accelerated_velocity_z = 6;  //  g
+
+    float angular_velocity_x = 7;      // rad/s
+    float angular_velocity_y = 8;      // rad/s
+    float angular_velocity_z = 9;      // rad/s
+}
+
+// 记录运动数据，为了分析运动性能
+message MovementData {
+    int32 actual_linear_velocity = 1;   // mm/s
+    int32 actual_angular_velocity = 2;   // 0.001 rad/s
+
+    int32 dst_linear_velocity = 3;      // mm/s
+    int32 dst_angular_velocity = 4;     // 0.001 rad/s
+
+    repeated ImuData imu_data_array = 5; // 20221221：暂时不开放
+
+    float ac_motor1_actual_rpm = 20;  // 转/min
+    float ac_motor2_actual_rpm = 21;
+    float mc_motor1_actual_rpm = 25;
+    float mc_motor2_actual_rpm = 26;
+}
+
+// 运维统计
+message SystemStatistics {
+    uint32 lidar_obstacle_avoidance_count = 1;         // 避障次数
+    uint32 depth_camera_obstacle_avoidance_count = 2;
+    uint32 tof_obstacle_avoidance_count = 3;
+
+    uint32 brake_unlocked_count = 10;                  // 解抱闸次数
+    uint32 auto_charge_count = 11;                     // 自动充电次数
+    uint32 screen_touched_count = 12;                  // 屏幕点击次数
+
+    uint32 total_power_cycle_count = 13;               // 上电次数
+
+    uint32 emergency_stop_triggers_count = 20;         // 急停触发次数
+    repeated uint32 emergency_stop_triggers_errorcode = 21;
+
+    uint32 other_exception_count = 30;                 // 异常次数
+    repeated uint32 other_exception_errorcode = 31;
+}
+
+// 预留数据，用于临时调试用
+message ReservedData {
+    int32 int32_0 = 1;
+    int32 int32_1 = 2;
+    int32 int32_2 = 3;
+    int32 int32_3 = 4;
+
+    double double_0 = 5;
+    double double_1 = 6;
+    double double_2 = 7;
+    double double_3 = 8;
+
+    string string_0 = 9;
+    string string_1 = 10;
+    string string_2 = 11;
+    string string_3 = 12;
+}
+
+// 振动传感器数据
+message VibrationSensor {
+    uint64 timestamp_us = 1; // 时间戳，单位：微秒
+    float x_ac_g = 2; // X轴加速度，单位：g
+    float y_ac_g = 3; // Y轴加速度，单位：g
+    float z_ac_g = 4; // Z轴加速度，单位：g
+}
+
+// 电机传感器数据
+message MotorSensor {
+    uint64 timestamp_us = 1; // 时间戳，单位：微秒
+    float speed_rpm = 2; // 转速，单位：rpm
+    float current_A = 3; // 电流，单位：A
+    float voltage_V = 4; // 电压，单位：V
+    float temperature_C = 5; // 温度，单位：℃
+}
+
+// 噪音传感器数据
+message NoiseSensor {
+    uint64 timestamp_us = 1; // 时间戳，单位：微秒
+    float noise_db = 2; // 噪音级别，单位：dB
+}
+
+// 载荷单元传感器数据
+message LoadUnitSensor {
+    uint64 timestamp_us = 1; // 时间戳，单位：微秒
+    float offset_m = 2; // 偏载距离，单位：m
+    float weight_kg = 3; // 重量，单位：kg
+    float angle_rad = 4; // 角度，单位：rad
+}
+
+// 2D激光雷达传感器
+message Laser2DSensor {
+    uint64 timestamp_us = 1; // 时间戳，单位：微秒
+    int32 direction = 2; // 正装0，倒装1
+    int32 laser_type = 3; //
+    float angle_range_deg = 4; // 激光扫描角度
+    uint32 sample_num = 5; // 采样数
+    int32 resolution = 10; // 1度的线数分辨率
+    float theta_deg = 11; // 激光安装角度
+    int32 x_mm = 6;
+    int32 y_mm = 7;
+    int32 z_mm = 8;
+    message Point {
+        int32 intensity = 1; // 前两个字节表示激光点的强度
+        int32 distance_mm = 2; // 后两个字节表示激光点的极坐标
+    }
+    repeated Point data = 9;
+}
+
+// 3D激光雷达传感器
+message Laser3DSensor {
+    uint64 timestamp_us = 1; // 时间戳，单位：微秒
+    int32 direction = 2; // 正装0，倒装1
+    int32 laser_type = 3; //
+    float h_angle_range_deg = 4;
+    float v_angle_range_deg = 5;
+    float h_angle_deg = 6;
+    float v_angle_deg = 7;
+    uint32 sample_num = 8; // 采样数
+    int32 x_mm = 9;
+    int32 y_mm = 10;
+    int32 z_mm = 11;
+    message Point {
+        int32 intensity = 1; // 实际是两个字节大小，表示激光点强度
+        int32 x_mm = 2;
+        int32 y_mm = 3;
+        int32 z_mm = 4;
+    }
+    repeated Point data = 12;
+}
+
+message EncoderSensor {
+    uint64 timestamp_us = 1;
+    int32 v = 2; // mm或者千分之一度
+}
+
+// 烟雾传感器数据
+message SmokeSensor {
+    uint64 timestamp_us = 1; // 时间戳，单位：微秒
+    float temperature_c = 2; // 温度，单位：℃
+    uint32 humidity_rh = 3; // 湿度，单位：%RH
+    uint32 smoke_flag = 4; // 烟雾标志: 0 无烟, 1 有烟
+    uint32 water_leak = 5; // 水浸: 0 无水, 1 有水
+    uint32 door_status = 6; // 门磁: 0 关门, 1 开门
+    uint32 fault_flag = 7; // 故障标记: 0 正常, 1 异常
+}
+
+// 扩展传感器数据集合
+message SensorDataCollection {
+    repeated VibrationSensor vibration_1 = 1;
+    repeated LoadUnitSensor loadunit_1 = 2;
+    repeated NoiseSensor noise_1 = 3;
+
+    repeated MotorSensor motor_lift = 11;
+    repeated MotorSensor motor_rotate = 12;
+    repeated MotorSensor motor_left = 13;
+    repeated MotorSensor motor_right = 14;
+
+    repeated Laser2DSensor lidar2d_front = 20;
+    repeated Laser2DSensor lidar2d_back = 21;
+
+    repeated Laser3DSensor lidar3d_front = 22;
+    repeated Laser3DSensor lidar3d_back = 23;
+
+    repeated EncoderSensor encoder_lift = 24;
+    repeated EncoderSensor encoder_rotate = 25; // deg
+    repeated EncoderSensor encoder_left = 26;
+    repeated EncoderSensor encoder_right = 27;
+    repeated EncoderSensor encoder_fork_front_back = 28;
+    repeated EncoderSensor encoder_fork_left_right = 29;
+    repeated EncoderSensor encoder_fork_height = 30;
+
+    repeated SmokeSensor smoke_1 = 33;
+
+    int32 gpio_input = 31;
+    int32 gpio_output = 32;
+}

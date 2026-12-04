@@ -1,0 +1,8 @@
+_rokae_log_/
+__pycache__/
+logs/
+py312/
+tmp/
+.vscode/
+.cursor/
+.idea/

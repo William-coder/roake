@@ -1,0 +1,7 @@
+[Unit]
+Description=AMR basic feature bundle
+Wants=amr-control.service amr-battery-alert.service amr-robot-control.service amr-modbus-bridge.service
+After=network-online.target
+
+[Install]
+WantedBy=multi-user.target

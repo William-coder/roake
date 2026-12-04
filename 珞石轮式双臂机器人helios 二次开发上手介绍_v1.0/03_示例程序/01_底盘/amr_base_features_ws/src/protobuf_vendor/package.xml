@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>protobuf_vendor</name>
+  <version>6.33.2</version>
+  <description>Workspace-local protobuf runtime for sros_sdk_py.</description>
+  <maintainer email="demo@example.com">lllong</maintainer>
+  <license>BSD-3-Clause</license>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

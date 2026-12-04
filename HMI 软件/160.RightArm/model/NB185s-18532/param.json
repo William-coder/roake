@@ -1,0 +1,223 @@
+{
+    "enable": true,
+    "joint_num": 4,
+    "state_set": {
+        "material": {
+            "ambient": [1.0, 1.0, 1.0, 1.0],
+            "diffuse": [1.0, 1.0, 1.0, 1.0],
+            "specular": [1.0, 1.0, 1.0, 1.0],
+            "shininess": 30.0
+        }
+    },
+    "transform": {
+        "position": [0, 0, 0],
+        "attitude": [0, 0, 1, 0]
+    },
+    "child": {
+        "joint1": {
+            "turn": {
+                "axis": [0, 0, 1]
+            },
+            "transform": {
+                "position": [0, 0, 0]
+            },
+            "child": {
+                "link1": {
+                    "model": {
+                        "path": "./model/NB185s-18532/NB185s_4-yao-A.stl"
+                    },
+                    "state_set": {
+                        "color": [1.0, 1.0, 1.0]
+                    },
+                    "transform": {
+                        "position": [0, 0, 0]
+                    }
+                },
+                "joint2": {
+                    "turn": {
+                        "axis": [0, 1, 0]
+                    },
+                    "transform": {
+                        "position": [330, 0, 650]
+                    },
+                    "child": {
+                        "link2": {
+                            "mode_list": [{
+                                    "model": {
+                                        "path": "./model/NB185s-18532/NB185s_4-dabi-A.stl",
+                                        "name": "dabi"
+                                    },
+                                    "state_set": {
+                                        "color": [1.0, 1.0, 1.0]
+                                    },
+                                    "transform": {
+                                        "position": [0, 0, 0]
+                                    }
+                                }, {
+                                    "model": {
+                                        "path": "./model/NB185s-18532/NB185s_4-shouwanbaochishuliangan-A.stl",
+                                        "name": "shouwanbaochishuliangan"
+                                    },
+                                    "state_set": {
+                                        "color": [1.0, 1.0, 1.0]
+                                    },
+                                    "transform": {
+                                        "position": [-400, 0, 230.94]
+                                    }
+                                }, {
+                                    "model": {
+                                        "path": "./model/NB185s-18532/NB185s_4-xiaobichuandongliangan-A.stl",
+                                        "name": "xiaobichuandongliangan"
+                                    },
+                                    "state_set": {
+                                        "color": [1.0, 1.0, 1.0]
+                                    },
+                                    "transform": {
+                                        "position": [-550, 0, 0]
+                                    }
+                                }, {
+                                    "model": {
+                                        "path": "./model/NB185s-18532/NB185s_4-dibuqudongliangan-A.stl",
+                                        "name": "dibuqudongliangan"
+                                    },
+                                    "state_set": {
+                                        "color": [1.0, 1.0, 1.0]
+                                    },
+                                    "transform": {
+                                        "position": [0, 0, 0]
+                                    }
+                                }
+                            ],
+                            "multiple": true
+                        },
+                        "joint3": {
+                            "turn": {
+                                "axis": [0, 1, 0]
+                            },
+                            "transform": {
+                                "position": [0, 0, 1250]
+                            },
+                            "child": {
+                                "link3": {
+                                    "mode_list": [{
+                                            "model": {
+                                                "path": "./model/NB185s-18532/NB185s_4-xiaobi-A.stl",
+                                                "name": "xiaobi"
+
+                                            },
+                                            "state_set": {
+                                                "color": [1.0, 1.0, 1.0]
+                                            },
+                                            "transform": {
+                                                "position": [0, 0, 0]
+                                            }
+                                        }, {
+                                            "model": {
+                                                "path": "./model/NB185s-18532/NB185s_4-shouwanbaochihengliangan-A.stl",
+                                                "name": "shouwanbaochihengliangan"
+                                            },
+                                            "state_set": {
+                                                "color": [1.0, 1.0, 1.0]
+                                            },
+                                            "transform": {
+                                                "position": [400, 0, 230.94]
+                                            }
+                                        }, {
+                                            "model": {
+                                                "path": "./model/NB185s-18532/NB185s_4-shouwan-A.stl",
+                                                "name": "shouwan"
+                                            },
+                                            "state_set": {
+                                                "color": [1.0, 1.0, 1.0]
+                                            },
+                                            "transform": {
+                                                "position": [1380, 0, 0]
+                                            }
+                                        }, {
+                                            "model": {
+                                                "path": "./model/NB185s-18532/NB185s_4-baochilianganjizuo-A.stl",
+                                                "name": "baochilianganjizuo"
+                                            },
+                                            "state_set": {
+                                                "color": [1.0, 1.0, 1.0]
+                                            },
+                                            "transform": {
+                                                "position": [-400, 0, 230.94]
+                                            }
+                                        }
+                                    ],
+                                    "multiple": true
+                                },
+                                "joint4": {
+                                    "turn": {
+                                        "axis": [0, 0, 1]
+                                    },
+                                    "transform": {
+                                        "position": [1630, 0, -263]
+                                    },
+                                    "child": {
+                                        "link4": {
+                                            "model": {
+                                                "path": "./model/NB185s-18532/NB185s_4-shuchu-A.stl",
+                                                "name": "shuchu"
+                                            },
+                                            "state_set": {
+                                                "color": [1.0, 1.0, 1.0]
+                                            },
+                                            "transform": {
+                                                "position": [0, 0, 0]
+                                            }
+                                        },
+                                        "coord_trans": {
+                                            "enable": true,
+                                            "transform": {
+                                                "attitude": [90, 0, 1, 0]
+                                            },
+                                            "child": {
+                                                "coordinate": {
+                                                    "enable": true,
+                                                    "model": {
+                                                        "type": "coordinate"
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "base": {
+            "transform": {
+                "position": [0, 0, 0]
+            },
+            "child": {
+                "p1": {
+                    "model": {
+                        "path": "./model/NB185s-18532/NB185s_4-base-A.stl"
+                    },
+                    "state_set": {
+                        "color": [0.33, 0.33, 0.33]
+                    }
+                },
+                "coord_trans": {
+                    "enable": true,
+                    "transform": {
+                        "attitude": [0, 0, 0, 1]
+                    },
+                    "child": {
+                        "coordinate": {
+                            "enable": true,
+                            "model": {
+                                "type": "coordinate"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

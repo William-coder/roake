@@ -1,0 +1,46 @@
+{
+    "points": [
+        {
+            "const": "false",
+            "d": [
+                0,
+                0,
+                0
+            ],
+            "description": "",
+            "func": "main",
+            "id": 0,
+            "model": "",
+            "name": "Lift",
+            "pers": "false",
+            "property": "joint",
+            "task": "task0",
+            "value": {
+                "[0][0][0]": {
+                    "coord": {
+                        "tool": "tool0",
+                        "wobj": "wobj0"
+                    },
+                    "extern_pos": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    "inner_pos": [
+                        -30,
+                        -80,
+                        20,
+                        0,
+                        0,
+                        0,
+                        0
+                    ]
+                }
+            }
+        }
+    ],
+    "version": "0.2"
+}

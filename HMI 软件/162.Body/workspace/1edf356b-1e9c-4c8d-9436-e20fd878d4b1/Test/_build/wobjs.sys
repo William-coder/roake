@@ -1,0 +1,3 @@
+MODULE _WOBJLIST
+GLOBAL VAR wobj wobj0 = {false,true,"robot",{0,0,0},{1,0,0,0},0,{0,{0,0,0},{1,0,0,0},0,0,0}};
+ENDMODULE

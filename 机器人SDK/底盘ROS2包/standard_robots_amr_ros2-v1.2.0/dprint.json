@@ -1,0 +1,24 @@
+{
+  "json": {},
+  "markdown": {},
+  "toml": {},
+  "dockerfile": {},
+  "ruff": {
+    "indentWidth": 2,
+    "quoteStyle": "single"
+  },
+  "markup": {},
+  "yaml": {},
+  "excludes": [
+    "pixi.lock"
+  ],
+  "plugins": [
+    "http://nexus3.sr/repository/dprint-plugin-proxy/json-0.21.0.wasm",
+    "http://nexus3.sr/repository/dprint-plugin-proxy/markdown-0.20.0.wasm",
+    "http://nexus3.sr/repository/dprint-plugin-proxy/toml-0.7.0.wasm",
+    "http://nexus3.sr/repository/dprint-plugin-proxy/dockerfile-0.3.3.wasm",
+    "http://nexus3.sr/repository/dprint-plugin-proxy/ruff-0.6.8.wasm",
+    "http://nexus3.sr/repository/dprint-plugin-proxy/g-plane/markup_fmt-v0.25.2.wasm",
+    "http://nexus3.sr/repository/dprint-plugin-proxy/g-plane/pretty_yaml-v0.5.1.wasm"
+  ]
+}

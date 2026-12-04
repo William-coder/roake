@@ -1,0 +1,78 @@
+variables:
+  IMAGE: "nexus3.sr/pixi-dev:noble-latest"
+  PIXI_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pixi"
+  CCACHE_DIR: "$CI_PROJECT_DIR/.ccache"
+
+image: $IMAGE
+
+stages:
+  - fmt
+  - build
+  - test
+
+default:
+  retry: 2
+  cache:
+    key:
+      files:
+        - pixi.lock
+      prefix: "$CI_JOB_IMAGE"
+    paths:
+      - .cache/pixi/
+      - .ccache/
+  before_script:
+    - git config --global --add safe.directory "$CI_PROJECT_DIR"
+    - pixi --version
+    - ccache --show-config || true
+    - pixi install --frozen
+  tags:
+    - docker-cicd
+
+fmt:
+  stage: fmt
+  script:
+    - >
+        git ls-files -- ':(glob)**/*.py'
+        | xargs -r pixi run ruff format --check
+    - >
+        git ls-files -- ':(glob)**/*.py'
+        | xargs -r pixi run ruff check
+    - >
+        git ls-files --
+        ':(glob)**/*.json'
+        ':(glob)**/*.md'
+        ':(glob)**/*.markdown'
+        ':(glob)**/*.toml'
+        ':(glob)**/*.yaml'
+        ':(glob)**/*.yml'
+        ':(glob)**/*.xml'
+        ':(glob)**/Dockerfile'
+        | xargs -r pixi run dprint check --allow-no-files
+
+build:
+  stage: build
+  script:
+    - pixi run build
+  artifacts:
+    when: always
+    expire_in: 1 day
+    paths:
+      - build/
+      - install/
+      - log/
+
+test:
+  stage: test
+  needs:
+    - job: build
+      artifacts: true
+  script:
+    - pixi run test
+    - pixi run colcon test-result --verbose
+  artifacts:
+    when: always
+    expire_in: 1 day
+    paths:
+      - build/
+      - install/
+      - log/

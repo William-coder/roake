@@ -1,0 +1,177 @@
+// For details, see https://aka.ms/devcontainer.json.
+{
+  "name": "native",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "args": {
+      "USERNAME": "${localEnv:USER}"
+    }
+  },
+  "runArgs": [
+    "--network=host",
+    "--privileged"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "llvm-vs-code-extensions.vscode-clangd",
+        "ms-vscode.cmake-tools",
+        "twxs.cmake",
+        "cheshirekow.cmake-format",
+        "akiramiyakoda.cppincludeguard",
+        "matepek.vscode-catch2-test-adapter",
+        // python
+        "ms-python.python",
+        "charliermarsh.ruff",
+        "frhtylcn.pythonsnippets",
+        "littlefoxteam.vscode-python-test-adapter",
+        "ryanluker.vscode-coverage-gutters",
+        // shell
+        "timonwong.shellcheck",
+        "foxundermoon.shell-format",
+        // git
+        "donjayamanne.githistory",
+        "eamodio.gitlens",
+        // protobuf
+        "peterj.proto",
+        // ros
+        "Ranch-Hand-Robotics.rde-ros-2",
+        "Ranch-Hand-Robotics.urdf-editor",
+        // others
+        "streetsidesoftware.code-spell-checker",
+        "ms-azuretools.vscode-docker",
+        "redhat.vscode-yaml",
+        "GitLab.gitlab-workflow",
+        "mechatroner.rainbow-csv",
+        "ms-vscode.live-server",
+        "psioniq.psi-header",
+        "emilast.LogFileHighlighter",
+        "tamasfe.even-better-toml",
+        "christian-kohler.path-intellisense",
+        "EditorConfig.EditorConfig",
+        "jjjermiah.pixi-vscode",
+        "dprint.dprint"
+      ],
+      "settings": {
+        "files.insertFinalNewline": true,
+        "editor.formatOnSave": true,
+        "files.associations": {
+          "*.log.INFO.*": "log",
+          "sros.INFO": "log"
+        },
+        "C_Cpp.intelliSenseEngine": "disabled",
+        "C/C++ Include Guard.Comment Style": "Line",
+        "C/C++ Include Guard.Macro Type": "Filepath",
+        "C/C++ Include Guard.Remove Extension": false,
+        "C/C++ Include Guard.Spaces After Endif": 2,
+        "C/C++ Include Guard.Suffix": "_",
+        "cmake.options.statusBarVisibility": "visible",
+        "cmake.options.advanced": {
+          "buildPreset": {
+            "statusBarVisibility": "hidden"
+          },
+          "ctest": {
+            "statusBarVisibility": "hidden",
+            "projectStatusVisibility": "hidden"
+          },
+          "testPreset": {
+            "statusBarVisibility": "hidden"
+          },
+          "workflow": {
+            "statusBarVisibility": "hidden",
+            "projectStatusVisibility": "hidden"
+          },
+          "workflowPreset": {
+            "statusBarVisibility": "hidden",
+            "projectStatusVisibility": "hidden"
+          },
+          "packagePreset": {
+            "statusBarVisibility": "hidden",
+            "projectStatusVisibility": "hidden"
+          },
+          "cpack": {
+            "statusBarVisibility": "hidden"
+          }
+        },
+        "cmake.generator": "Unix Makefiles",
+        "cmake.enableTraceLogging": true,
+        "gitlab.showPipelineUpdateNotifications": true,
+        "git.repositoryScanMaxDepth": 10,
+        "[python]": {
+          "editor.defaultFormatter": "charliermarsh.ruff"
+        },
+        "[cpp]": {
+          "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd"
+        },
+        "[markdown]": {
+          "editor.defaultFormatter": "dprint.dprint"
+        },
+        "[json]": {
+          "editor.defaultFormatter": "dprint.dprint"
+        },
+        "[toml]": {
+          "editor.defaultFormatter": "dprint.dprint"
+        },
+        "[yaml]": {
+          "editor.defaultFormatter": "dprint.dprint"
+        },
+        "[xml]": {
+          "editor.defaultFormatter": "dprint.dprint"
+        },
+        "[dockerfile]": {
+          "editor.defaultFormatter": "dprint.dprint"
+        },
+        "logFileHighlighter.customPatterns": [
+          {
+            "pattern": "^E",
+            "foreground": "#ff0000",
+            "highlightEntireLine": true
+          },
+          {
+            "pattern": "^W",
+            "foreground": "#f58c03",
+            "highlightEntireLine": true
+          }
+        ],
+        "logFileHighlighter.enableProgressIndicator": true,
+        "logFileHighlighter.progressIndicatorUnderlineColor": "#00ff1f8f",
+        "ROS2.distro": "humble",
+        "ROS2.pixiRoot": "${workspaceFolder}/.pixi",
+        "ruff.nativeServer": "on",
+        "python.analysis.autoImportCompletions": true,
+        "python.analysis.extraPaths": [
+          "${workspaceFolder}/.pixi/envs/default/lib/python3.1/site-packages"
+        ],
+        "python.analysis.typeCheckingMode": "standard",
+        "editor.snippetSuggestions": "bottom",
+        "editor.suggest.localityBonus": true,
+        "editor.suggestSelection": "first",
+        "editor.wordBasedSuggestions": "matchingDocuments",
+        "dprint.experimentalLsp": true,
+        // clangd 专用参数配置
+        "clangd.arguments": [
+          "--background-index",
+          "--compile-commands-dir=build",
+          "--all-scopes-completion",
+          "--completion-style=detailed",
+          "--header-insertion=never",
+          "--clang-tidy"
+        ],
+        "cmake.copyCompileCommands": "${workspaceFolder}/build/compile_commands.json"
+      }
+    }
+  },
+  "mounts": [
+    "type=bind,source=/home/${localEnv:USER}/.ssh,target=/home/${localEnv:USER}/.ssh",
+    "source=/tmp/.X11-unix,target=/tmp/.X11-unix,type=bind,consistency=cached",
+    "source=${localWorkspaceFolderBasename}-pixi,target=${containerWorkspaceFolder}/.pixi,type=volume"
+  ],
+  "postCreateCommand": "sudo chown ${localEnv:USER} .pixi && pixi install && pixi run install-pre-commit && dprint",
+  "remoteUser": "${localEnv:USER}",
+  "containerEnv": {
+    "DISPLAY": "${localEnv:DISPLAY}",
+    "PATH": "/home/${localEnv:USER}/workspace/${localWorkspaceFolderBasename}/.pixi/envs/default/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+  },
+  "workspaceMount": "source=${localWorkspaceFolder},target=/home/${localEnv:USER}/workspace/${localWorkspaceFolderBasename},type=bind,consistency=cached",
+  "workspaceFolder": "/home/${localEnv:USER}/workspace/${localWorkspaceFolderBasename}"
+}

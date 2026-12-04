@@ -1,0 +1,268 @@
+{
+    "enable": true,
+    "joint_num": 7,
+    "state_set": {
+        "material": {
+            "ambient":[1.0, 1.0, 1.0, 1.0],
+            "diffuse":[1.0, 1.0, 1.0, 1.0],
+            "specular":[1.0, 1.0, 1.0, 1.0],
+            "shininess":30.0
+        }
+    },
+    "transform": {
+        "position": [0, 0, 0],
+        "attitude": [0, 0, 1, 0]
+    },
+    "child": {
+        "joint1": {
+            "turn": {
+                "axis": [0, 0, 1]
+            },
+            "transform": {
+                "position": [0, 0, -1]
+            },
+            "child": {
+                "link1": {
+                    "model": {
+                        "path": "./model/xmatepro/xMate_3_4-11-1.stl"
+                    },
+                    "state_set": {
+                        "color":[1.0, 1.0, 1.0]
+                    }
+                },
+                "ring1": {
+                    "model": {
+                        "path": "./model/xmatepro/xMate_3_4-11-0.stl"
+                    },
+                    "state_set": {
+                        "color":[0.4117, 0.4117, 0.4117]
+                    }
+                },
+                "joint2": {
+                    "turn": {
+                        "axis": [0, 1, 0]
+                    },
+                    "transform": {
+                        "position": [0, 0, 342.6061]
+                    },
+                    "child": {
+                        "link2": {
+                            "model": {
+                                "path": "./model/xmatepro/xMate_3_4-22-1.stl"
+                            },
+                            "state_set": {
+                                "color":[1.0, 1.0, 1.0]
+                            }
+                        },
+                        "ring2": {
+                            "model": {
+                                "path": "./model/xmatepro/xMate_3_4-22-0.stl"
+                            },
+                            "state_set": {
+                                "color":[0.4117, 0.4117, 0.4117]
+                            }
+                        },
+                        "joint3": {
+                            "turn": {
+                                "axis": [0, 0, 1]
+                            },
+                            "transform": {
+                                "position": [0, 0, 392.9384]
+                            },
+                            "child": {
+                                "link3": {
+                                    "model": {
+                                        "path": "./model/xmatepro/xMate_3_4-33-1.stl"
+                                    },
+                                    "state_set": {
+                                        "color":[1.0, 1.0, 1.0]
+                                    }
+                                },
+                                "ring3": {
+                                    "model": {
+                                        "path": "./model/xmatepro/xMate_3_4-33-0.stl"
+                                    },
+                                    "state_set": {
+                                        "color":[0.4117, 0.4117, 0.4117]
+                                    }
+                                },
+                                "joint4": {
+                                    "turn": {
+                                        "axis": [0, 1, 0]
+                                    },
+                                    "transform": {
+                                        "position": [0, 0, 0]
+                                    },
+                                    "child": {
+                                        "link4": {
+                                            "model": {
+                                                "path": "./model/xmatepro/xMate_3_4-44-1.stl"
+                                            },
+                                            "state_set": {
+                                                "color":[1.0, 1.0, 1.0]
+                                            }
+                                        },
+                                        "ring4": {
+                                            "model": {
+                                                "path": "./model/xmatepro/xMate_3_4-44-0.stl"
+                                            },
+                                            "state_set": {
+                                                "color":[0.4117, 0.4117, 0.4117]
+                                            }
+                                        },
+                                        "joint5": {
+                                            "turn": {
+                                                "axis": [0, 0, 1]
+                                            },
+                                            "transform": {
+                                                "position": [0, 0, 365.5707]
+                                            },
+                                            "child": {
+                                                "link5": {
+                                                    "model": {
+                                                        "path": "./model/xmatepro/xMate_3_4-55-1.stl"
+                                                    },
+                                                    "state_set": {
+                                                        "color":[1.0, 1.0, 1.0]
+                                                    }
+                                                },
+                                                "ring5": {
+                                                    "model": {
+                                                        "path": "./model/xmatepro/xMate_3_4-55-0.stl"
+                                                    },
+                                                    "state_set": {
+                                                        "color":[0.4117, 0.4117, 0.4117]
+                                                    }
+                                                },
+                                                "joint6": {
+                                                    "turn": {
+                                                        "axis": [0, 1, 0]
+                                                    },
+                                                    "transform": {
+                                                        "position": [0, 0, 0]
+                                                    },
+                                                    "child": {
+                                                        "link6": {
+                                                            "model": {
+                                                                "path": "./model/xmatepro/xMate_3_4-66-1.stl"
+                                                            },
+                                                            "state_set": {
+                                                                "color":[1.0, 1.0, 1.0]
+                                                            }
+                                                        },
+                                                        "ring6": {
+                                                            "model": {
+                                                                "path": "./model/xmatepro/xMate_3_4-66-0.stl"
+                                                            },
+                                                            "state_set": {
+                                                                "color":[0.4117, 0.4117, 0.4117]
+                                                            }
+                                                        },
+                                                        "joint7": {
+                                                            "turn": {
+                                                                "axis": [0, 0, 1]
+                                                            },
+                                                            "transform": {
+                                                                "position": [0, 0, 250.8904]
+                                                            },
+                                                            "child": {
+                                                                "link7": {
+                                                                    "model": {
+                                                                        "path": "./model/xmatepro/xMate_3_4-77-1.stl"
+                                                                    },
+                                                                    "state_set": {
+                                                                        "color":[1.0, 1.0, 1.0]
+                                                                    }
+                                                                },
+                                                                "ring7": {
+                                                                    "model": {
+                                                                        "path": "./model/xmatepro/xMate_3_4-77-0.stl"
+                                                                    },
+                                                                    "state_set": {
+                                                                        "color":[0.76, 0.04, 0.09]
+                                                                    }
+                                                                },
+                                                                "coord_trans": {
+                                                                    "enable": true,
+                                                                    "transform": {
+                                                                        "attitude": [0, 0, 0, 1]
+                                                                    },
+                                                                    "child": {
+                                                                        "coordinate": {
+                                                                            "enable": true,
+                                                                            "model": {
+                                                                                "type": "coordinate"
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "base": {
+            "transform": {
+                "position": [0, 0, -1],
+                "attitude": [-180, 0, 0, 1]
+            },
+            "child": {
+                "p1": {
+                    "model": {
+                        "path": "./model/xmatepro/xMate_3_4-base-0.stl"
+                    },
+                    "state_set": {
+                        "color": [0.76, 0.04, 0.09]
+                    }
+                },
+                "p2": {
+                    "model": {
+                        "path": "./model/xmatepro/xMate_3_4-base-1.stl"
+                    },
+                    "state_set": {
+                        "color": [1, 1, 1]
+                    }
+                },
+                "p3": {
+                    "model": {
+                        "path": "./model/xmatepro/xMate_3_4-base-2.stl"
+                    },
+                    "state_set": {
+                        "color": [0.4117, 0.4117, 0.4117]
+                    }
+                },
+                "p4": {
+                    "model": {
+                        "path": "./model/xmatepro/xMate_3_4-base-3.stl"
+                    },
+                    "state_set": {
+                        "color": [0.4117, 0.4117, 0.4117]
+                    }
+                },
+                "coord_trans": {
+                    "enable": true,
+                    "transform": {
+                        "attitude": [180, 0, 0, 1]
+                    },
+                    "child": {
+                        "coordinate": {
+                            "enable": true,
+                            "model": {
+                                "type": "coordinate"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "load": {
+        "IO": {
+            "path": "io_map.json"
+        },
+        "frame": {
+            "path": "frame.json"
+        },
+        "path": {
+            "path": "path_list.sys"
+        },
+        "point": {
+            "path": "point_list.sys"
+        },
+        "tool": {
+            "path": "tools.sys"
+        },
+        "wobj": {
+            "path": "wobjs.sys"
+        }
+    },
+    "program": {
+        "task0": {
+            "enable": true,
+            "path": "task0"
+        }
+    },
+    "updateID": "69347a4d-3681-4091-8928-3164e84ab044"
+}

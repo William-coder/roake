@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<m>
+    <l>
+        <c name="calibrated" type="1" value="false"/>
+        <c name="description" type="10" value=""/>
+        <c name="envelope">
+            <c name="box_envelope">
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+            </c>
+            <c name="shape" type="4" value="0"/>
+            <c name="sphere_envelope" type="4" value="0"/>
+        </c>
+        <c name="frame">
+            <c name="ori">
+                <c name="euler">
+                    <c name="a" type="4" value="0"/>
+                    <c name="b" type="4" value="0"/>
+                    <c name="c" type="4" value="0"/>
+                </c>
+                <c name="quaternion">
+                    <c name="q1" type="4" value="1"/>
+                    <c name="q2" type="4" value="0"/>
+                    <c name="q3" type="4" value="0"/>
+                    <c name="q4" type="4" value="0"/>
+                </c>
+            </c>
+            <c name="pos">
+                <c name="x" type="4" value="0"/>
+                <c name="y" type="4" value="0"/>
+                <c name="z" type="4" value="0"/>
+            </c>
+        </c>
+        <c name="id" type="4" value="0"/>
+        <c name="identified" type="1" value="false"/>
+        <c name="load">
+            <c name="mass" type="4" value="0"/>
+            <c name="moment">
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+            </c>
+            <c name="pose">
+                <c name="ori">
+                    <c name="euler">
+                        <c name="a" type="4" value="0"/>
+                        <c name="b" type="4" value="0"/>
+                        <c name="c" type="4" value="0"/>
+                    </c>
+                    <c name="quaternion">
+                        <c name="q1" type="4" value="1"/>
+                        <c name="q2" type="4" value="0"/>
+                        <c name="q3" type="4" value="0"/>
+                        <c name="q4" type="4" value="0"/>
+                    </c>
+                </c>
+                <c name="pos">
+                    <c name="x" type="4" value="0"/>
+                    <c name="y" type="4" value="0"/>
+                    <c name="z" type="4" value="0"/>
+                </c>
+            </c>
+            <c name="length" type="6" value="0"/>
+            <c name="width" type="6" value="0"/>
+            <c name="height" type="6" value="0"/>
+        </c>
+        <c name="method" type="4" value="3"/>
+        <c name="name" type="10" value="PalletTool1"/>
+        <c name="pers" type="1" value="false"/>
+        <c name="robhold" type="1" value="true"/>
+        <c name="assist">
+            <c name="ref_p"/>
+            <c name="rotate_p"/>
+        </c>
+    </l>
+    <l>
+        <c name="calibrated" type="1" value="false"/>
+        <c name="description" type="10" value=""/>
+        <c name="envelope">
+            <c name="box_envelope">
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+            </c>
+            <c name="shape" type="4" value="0"/>
+            <c name="sphere_envelope" type="4" value="0"/>
+        </c>
+        <c name="frame">
+            <c name="ori">
+                <c name="euler">
+                    <c name="a" type="4" value="0"/>
+                    <c name="b" type="4" value="0"/>
+                    <c name="c" type="4" value="0"/>
+                </c>
+                <c name="quaternion">
+                    <c name="q1" type="4" value="1"/>
+                    <c name="q2" type="4" value="0"/>
+                    <c name="q3" type="4" value="0"/>
+                    <c name="q4" type="4" value="0"/>
+                </c>
+            </c>
+            <c name="pos">
+                <c name="x" type="4" value="0"/>
+                <c name="y" type="4" value="0"/>
+                <c name="z" type="4" value="0"/>
+            </c>
+        </c>
+        <c name="id" type="4" value="0"/>
+        <c name="identified" type="1" value="false"/>
+        <c name="load">
+            <c name="mass" type="4" value="0"/>
+            <c name="moment">
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+            </c>
+            <c name="pose">
+                <c name="ori">
+                    <c name="euler">
+                        <c name="a" type="4" value="0"/>
+                        <c name="b" type="4" value="0"/>
+                        <c name="c" type="4" value="0"/>
+                    </c>
+                    <c name="quaternion">
+                        <c name="q1" type="4" value="1"/>
+                        <c name="q2" type="4" value="0"/>
+                        <c name="q3" type="4" value="0"/>
+                        <c name="q4" type="4" value="0"/>
+                    </c>
+                </c>
+                <c name="pos">
+                    <c name="x" type="4" value="0"/>
+                    <c name="y" type="4" value="0"/>
+                    <c name="z" type="4" value="0"/>
+                </c>
+            </c>
+            <c name="length" type="6" value="0"/>
+            <c name="width" type="6" value="0"/>
+            <c name="height" type="6" value="0"/>
+        </c>
+        <c name="method" type="4" value="3"/>
+        <c name="name" type="10" value="PalletTool2"/>
+        <c name="pers" type="1" value="false"/>
+        <c name="robhold" type="1" value="true"/>
+        <c name="assist">
+            <c name="ref_p"/>
+            <c name="rotate_p"/>
+        </c>
+    </l>
+    <l>
+        <c name="calibrated" type="1" value="false"/>
+        <c name="description" type="10" value=""/>
+        <c name="envelope">
+            <c name="box_envelope">
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+            </c>
+            <c name="shape" type="4" value="0"/>
+            <c name="sphere_envelope" type="4" value="0"/>
+        </c>
+        <c name="frame">
+            <c name="ori">
+                <c name="euler">
+                    <c name="a" type="4" value="0"/>
+                    <c name="b" type="4" value="0"/>
+                    <c name="c" type="4" value="0"/>
+                </c>
+                <c name="quaternion">
+                    <c name="q1" type="4" value="1"/>
+                    <c name="q2" type="4" value="0"/>
+                    <c name="q3" type="4" value="0"/>
+                    <c name="q4" type="4" value="0"/>
+                </c>
+            </c>
+            <c name="pos">
+                <c name="x" type="4" value="0"/>
+                <c name="y" type="4" value="0"/>
+                <c name="z" type="4" value="0"/>
+            </c>
+        </c>
+        <c name="id" type="4" value="0"/>
+        <c name="identified" type="1" value="false"/>
+        <c name="load">
+            <c name="mass" type="4" value="0"/>
+            <c name="moment">
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+            </c>
+            <c name="pose">
+                <c name="ori">
+                    <c name="euler">
+                        <c name="a" type="4" value="0"/>
+                        <c name="b" type="4" value="0"/>
+                        <c name="c" type="4" value="0"/>
+                    </c>
+                    <c name="quaternion">
+                        <c name="q1" type="4" value="1"/>
+                        <c name="q2" type="4" value="0"/>
+                        <c name="q3" type="4" value="0"/>
+                        <c name="q4" type="4" value="0"/>
+                    </c>
+                </c>
+                <c name="pos">
+                    <c name="x" type="4" value="0"/>
+                    <c name="y" type="4" value="0"/>
+                    <c name="z" type="4" value="0"/>
+                </c>
+            </c>
+        </c>
+        <c name="method" type="4" value="3"/>
+        <c name="name" type="10" value="IncomingData"/>
+        <c name="pers" type="1" value="false"/>
+        <c name="robhold" type="1" value="true"/>
+        <c name="incoming_settings">
+            <c name="incoming_conveyor_line_direction" type="2" value="0"/>
+            <c name="bottom_left_node">
+                <c name="trans">
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                </c>
+                <c name="rot">
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                </c>
+                <c name="near">
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                </c>
+            </c>
+            <c name="bottom_right_node">
+                <c name="trans">
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                </c>
+                <c name="rot">
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                </c>
+                <c name="near">
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                </c>
+            </c>
+            <c name="origin_position" type="2" value="0"/>
+            <c name="incoming_product_direction" type="2" value="1"/>
+            <c name="incoming_product_number" type="2" value="0"/>
+            <c name="incoming_conveyor_line_direction_2" type="2" value="0"/>
+            <c name="bottom_left_node_2">
+                <c name="trans">
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                </c>
+                <c name="rot">
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                </c>
+                <c name="near">
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                </c>
+            </c>
+            <c name="bottom_right_node_2">
+                <c name="trans">
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                </c>
+                <c name="rot">
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                </c>
+                <c name="near">
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                    <l type="6" value="0"/>
+                </c>
+            </c>
+            <c name="origin_position_2" type="2" value="0"/>
+            <c name="incoming_product_direction_2" type="2" value="1"/>
+            <c name="incoming_product_number_2" type="2" value="0"/>
+        </c>
+    </l>
+    <l>
+        <c name="calibrated" type="1" value="false"/>
+        <c name="description" type="10" value=""/>
+        <c name="envelope">
+            <c name="box_envelope">
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+            </c>
+            <c name="shape" type="4" value="0"/>
+            <c name="sphere_envelope" type="4" value="0"/>
+        </c>
+        <c name="frame">
+            <c name="ori">
+                <c name="euler">
+                    <c name="a" type="4" value="0"/>
+                    <c name="b" type="4" value="0"/>
+                    <c name="c" type="4" value="0"/>
+                </c>
+                <c name="quaternion">
+                    <c name="q1" type="4" value="1"/>
+                    <c name="q2" type="4" value="0"/>
+                    <c name="q3" type="4" value="0"/>
+                    <c name="q4" type="4" value="0"/>
+                </c>
+            </c>
+            <c name="pos">
+                <c name="x" type="4" value="0"/>
+                <c name="y" type="4" value="0"/>
+                <c name="z" type="4" value="0"/>
+            </c>
+        </c>
+        <c name="id" type="4" value="0"/>
+        <c name="identified" type="1" value="false"/>
+        <c name="load">
+            <c name="mass" type="4" value="0"/>
+            <c name="moment">
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+                <l type="4" value="0"/>
+            </c>
+            <c name="pose">
+                <c name="ori">
+                    <c name="euler">
+                        <c name="a" type="4" value="0"/>
+                        <c name="b" type="4" value="0"/>
+                        <c name="c" type="4" value="0"/>
+                    </c>
+                    <c name="quaternion">
+                        <c name="q1" type="4" value="1"/>
+                        <c name="q2" type="4" value="0"/>
+                        <c name="q3" type="4" value="0"/>
+                        <c name="q4" type="4" value="0"/>
+                    </c>
+                </c>
+                <c name="pos">
+                    <c name="x" type="4" value="0"/>
+                    <c name="y" type="4" value="0"/>
+                    <c name="z" type="4" value="0"/>
+                </c>
+            </c>
+        </c>
+        <c name="method" type="4" value="3"/>
+        <c name="name" type="10" value="WayPointData"/>
+        <c name="pers" type="1" value="false"/>
+        <c name="robhold" type="1" value="true"/>
+        <c name="waypoint_settings">
+            <c name="get">
+                <c name="enter_x" type="6" value="0"/>
+                <c name="enter_y" type="6" value="0"/>
+                <c name="enter_h" type="6" value="0"/>
+                <c name="approach_h" type="6" value="0"/>
+            </c>
+            <c name="put">
+                <c name="left_offsets">
+                    <c name="enter_x" type="6" value="0"/>
+                    <c name="enter_y" type="6" value="0"/>
+                    <c name="enter_lastlayer_h" type="6" value="0"/>
+                    <c name="enter_h" type="6" value="0"/>
+                    <c name="ready_h" type="6" value="0"/>
+                    <c name="approach_h" type="6" value="0"/>
+                    <c name="retract_h" type="6" value="0"/>
+                    <c name="exit_h" type="6" value="0"/>
+                </c>
+                <c name="right_offsets">
+                    <c name="enter_x" type="6" value="0"/>
+                    <c name="enter_y" type="6" value="0"/>
+                    <c name="enter_lastlayer_h" type="6" value="0"/>
+                    <c name="enter_h" type="6" value="0"/>
+                    <c name="ready_h" type="6" value="0"/>
+                    <c name="approach_h" type="6" value="0"/>
+                    <c name="retract_h" type="6" value="0"/>
+                    <c name="exit_h" type="6" value="0"/>
+                </c>
+            </c>
+        </c>
+    </l>
+</m>

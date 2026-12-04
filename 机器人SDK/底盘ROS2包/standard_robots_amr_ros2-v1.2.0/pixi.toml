@@ -1,0 +1,62 @@
+[workspace]
+authors = ["Alex <zhangxiao@standard-robots.com>"]
+channels = [
+  "http://nexus3.sr/repository/prefix-dev-robostack-humble/",
+  "http://nexus3.sr/repository/prefix-dev-conda-forge/",
+]
+name = "standard_robots_amr_ros2"
+platforms = ["linux-64"]
+preview = ["pixi-build"]
+version = "1.2.0"
+
+[environments]
+default = ["dev"]
+prod = []
+
+[dependencies]
+transforms3d = ">=0.4.2,<0.5"
+ros-humble-ros-base = ">=0.10.0,<0.11"
+ros-humble-geometry-msgs = "*"
+
+[activation.env]
+LD_LIBRARY_PATH = "$CONDA_PREFIX/lib:$LD_LIBRARY_PATH"
+
+[pypi-options]
+extra-index-urls = ["http://nexus3.sr/repository/python-group/simple/"]
+index-strategy = "unsafe-best-match"
+
+[pypi-dependencies]
+sros-sdk-py = ">=1.4.0"
+
+[feature.dev.dependencies]
+ruff = ">=0.14.8,<0.15"
+dprint = ">=0.49.1,<0.51"
+colcon-common-extensions = ">=0.3.0,<0.4"
+tomlkit = ">=0.13.3,<0.14"
+prek = ">=0.2.27,<0.3"
+
+[feature.dev.tasks]
+build = """
+colcon build \
+  --symlink-install \
+  --cmake-args \
+  -DCMAKE_EXPORT_COMPILE_COMMANDS=ON \
+  -GNinja \
+  -DCMAKE_C_COMPILER=clang \
+  -DCMAKE_CXX_COMPILER=clang++ \
+  -DCMAKE_CXX_COMPILER_LAUNCHER=ccache \
+  -DCMAKE_SHARED_LINKER_FLAGS="-L$CONDA_PREFIX/lib -Wl,-rpath,$CONDA_PREFIX/lib" \
+  -DCMAKE_EXE_LINKER_FLAGS="-L$CONDA_PREFIX/lib -Wl,-rpath,$CONDA_PREFIX/lib" \
+"""
+build-verbose = "pixi run build --event-handlers console_direct+"
+clean = "rm -rf build/ install/ log/"
+install-pre-commit = "prek install"
+
+fmt = "dprint fmt"
+test = "colcon test --event-handlers console_direct+"
+release = "python3 scripts/release.py"
+
+cpp-lint-full = "run-clang-tidy -j $(nproc) tidy.json"
+cpp-lint-changed = "run-clang-tidy -j $(nproc) tidy.json --between HEAD.."
+py-lint-full = "ruff check ."
+py-lint-staged = "git diff --name-only --cached --diff-filter=d | grep '\\.py$' | xargs ruff check"

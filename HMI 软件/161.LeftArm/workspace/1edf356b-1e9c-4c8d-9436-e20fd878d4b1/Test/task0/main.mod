@@ -1,0 +1,3 @@
+GLOBAL PROC main()
+
+ENDPROC

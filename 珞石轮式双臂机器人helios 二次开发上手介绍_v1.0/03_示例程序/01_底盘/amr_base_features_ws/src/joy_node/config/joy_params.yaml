@@ -1,0 +1,37 @@
+joy_node:
+  ros__parameters:
+
+    # ========== 控制比例 ==========
+    chassis_linear_vel: 0.2
+    chassis_angular_vel: 0.2
+    arm_vel: 0.3
+    body_vel: 0.4
+    deadzone: 0.1
+
+    # ========== 轴映射 ==========
+    axes_map:
+      left_stick_LR: 0    # Left: axis[0]<0  Right: axis[0]>0
+      left_stick_UD: 1    # UP:   axis[1]<0  Right: axis[1]>0
+      right_stick_LR: 2   # Left: axis[2]<0  Right: axis[2]>0
+      right_stick_UD: 3   # UP:   axis[3]<0  Down:  axis[3]>0
+      RT: 4    # axis[4]>-1 && button[9]==1 
+      LT: 5    # axis[5]>-1 && button[8]==1
+      LR: 6    # Left: axis[6]==1  Right: axis[6]==-1 
+      UD: 7    # Up:   axis[7]==-1  Down:  axis[7]==1
+
+    # ========== 按键映射 ==========
+    button_map:
+      A: 0
+      B: 1
+      X: 3
+      Y: 4
+      LB: 6
+      RB: 7
+      LT_b: 8    # axis[5]>-1 && button[8]==1
+      RT_b: 9    # axis[4]>-1 && button[9]==1
+      back: 10
+      start: 11
+      home: 12
+      left_stick: 13
+      right_stick: 14
+      

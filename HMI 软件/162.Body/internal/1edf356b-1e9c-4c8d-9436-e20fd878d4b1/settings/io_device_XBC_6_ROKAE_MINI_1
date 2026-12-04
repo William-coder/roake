@@ -1,0 +1,92 @@
+{
+    "device_list": [
+        {
+            "ai_num": 16,
+            "ao_num": 16,
+            "default_values": {
+                "ai_default_values": null,
+                "ao_default_values": null,
+                "di_default_values": null,
+                "do_default_values": null
+            },
+            "di_num": 32,
+            "do_num": 32,
+            "extend_attr": null,
+            "id": -8,
+            "name": "ROKAE_DEFAULT_VIRTUAL_IO",
+            "type": 8
+        },
+        {
+            "ai_num": 0,
+            "ao_num": 0,
+            "di_num": 16,
+            "do_num": 16,
+            "extend_attr": {
+                "board_IO_type": "0",
+                "device_class": "5",
+                "dio_out_type0": "0",
+                "dio_out_type1": "0",
+                "servo_board_index": "0"
+            },
+            "id": 0,
+            "name": "SERVO_BOARD_EXTEND_IO_0",
+            "type": 1
+        },
+        {
+            "ai_num": 0,
+            "ao_num": 0,
+            "di_num": 16,
+            "do_num": 16,
+            "extend_attr": {
+                "mode": "slaver",
+                "name": "modbus_0",
+                "type": "MODBUS"
+            },
+            "id": 2,
+            "name": "modbus_0",
+            "type": 6
+        },
+        {
+            "ai_num": 0,
+            "ao_num": 0,
+            "di_num": 16,
+            "do_num": 16,
+            "extend_attr": {
+                "mode": "slaver",
+                "name": "modbus_1",
+                "type": "MODBUS"
+            },
+            "id": 3,
+            "name": "modbus_1",
+            "type": 6
+        },
+        {
+            "ai_num": 0,
+            "ao_num": 0,
+            "di_num": 16,
+            "do_num": 16,
+            "extend_attr": {
+                "mode": "slaver",
+                "name": "modbus_2",
+                "type": "MODBUS"
+            },
+            "id": 4,
+            "name": "modbus_2",
+            "type": 6
+        },
+        {
+            "ai_num": 0,
+            "ao_num": 0,
+            "di_num": 16,
+            "do_num": 16,
+            "extend_attr": {
+                "mode": "slaver",
+                "name": "modbus_3",
+                "type": "MODBUS"
+            },
+            "id": 5,
+            "name": "modbus_3",
+            "type": 6
+        }
+    ]
+}

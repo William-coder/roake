@@ -1,0 +1,2271 @@
+{
+    "autoload_prj_path": "",
+    "clear_all_fold_info": true,
+    "clear_fold_info": {
+        "mod_name": "",
+        "task_name": ""
+    },
+    "coder": {
+        "delete_pointer": false
+    },
+    "convert_signal": true,
+    "cur_func": "main",
+    "cur_project": "",
+    "cur_task": "",
+    "edit_prj_name": null,
+    "hot_update": {
+        "check_task_state": false,
+        "enable": false,
+        "is_losted": false,
+        "is_modified": false,
+        "is_reload": false,
+        "is_successed": true,
+        "is_suggest": false,
+        "update_ori_text": false,
+        "uploaded": true
+    },
+    "io": {
+        "built": true,
+        "cur_row": 0,
+        "default": {
+            "board": 0,
+            "description": "",
+            "end": 0,
+            "id": 0,
+            "name": "",
+            "start": 0,
+            "type": 0
+        }
+    },
+    "io_and_register_pop": false,
+    "is_20points_calib_on": 0,
+    "keypad": {
+        "center": false,
+        "delete": false,
+        "enter": false,
+        "last": false,
+        "next": false
+    },
+    "keyvar": {
+        "jointtarget": {
+            "extax": "",
+            "robax": ""
+        },
+        "pose": {
+            "q1": "",
+            "q2": "",
+            "q3": "",
+            "q4": "",
+            "x": "",
+            "y": "",
+            "z": ""
+        },
+        "robtarget": {
+            "conf": {
+                "cf1": "",
+                "cf2": "",
+                "cf3": "",
+                "cf4": "",
+                "cf5": "",
+                "cf6": "",
+                "cf7": ""
+            },
+            "extax": "",
+            "rot": {
+                "a": "",
+                "b": "",
+                "c": "",
+                "q1": "",
+                "q2": "",
+                "q3": "",
+                "q4": ""
+            },
+            "trans": {
+                "x": "",
+                "y": "",
+                "z": ""
+            }
+        },
+        "speed": {
+            "exj_l": "",
+            "exj_r": "",
+            "ori": "",
+            "per": "",
+            "tcp": ""
+        },
+        "tool": {
+            "robhold": "",
+            "tframe": {
+                "q1": "",
+                "q2": "",
+                "q3": "",
+                "q4": "",
+                "x": "",
+                "y": "",
+                "z": ""
+            }
+        },
+        "wobj": {
+            "oframe": {
+                "q1": "",
+                "q2": "",
+                "q3": "",
+                "q4": "",
+                "x": "",
+                "y": "",
+                "z": ""
+            },
+            "robhold": "",
+            "ufmes": "",
+            "ufprog": "",
+            "uframe_id": ""
+        },
+        "zone": {
+            "distance": "",
+            "percent": ""
+        }
+    },
+    "keywords": [
+        "asm",
+        "auto",
+        "break",
+        "case",
+        "catch",
+        "class",
+        "const_cast",
+        "const",
+        "global",
+        "var",
+        "pers",
+        "local",
+        "continue",
+        "default",
+        "delete",
+        "do",
+        "di",
+        "go",
+        "gi",
+        "dynamic_cast",
+        "else",
+        "enum",
+        "explicit",
+        "extern",
+        "false",
+        "for",
+        "friend",
+        "goto",
+        "if",
+        "inline",
+        "mutable",
+        "namespace",
+        "new",
+        "operator",
+        "private",
+        "protected",
+        "public",
+        "register",
+        "reinterpret_cast",
+        "return",
+        "signed",
+        "sizeof",
+        "static",
+        "static_cast",
+        "struct",
+        "switch",
+        "template",
+        "this",
+        "throw",
+        "true",
+        "try",
+        "endtry",
+        "typedef",
+        "typeid",
+        "typename",
+        "Try",
+        "Catch",
+        "Endtry",
+        "Switch",
+        "EndSwitch",
+        "Case",
+        "Default",
+        "union",
+        "unsigned",
+        "using",
+        "virtual",
+        "volatile",
+        "while",
+        "main",
+        "module",
+        "proc",
+        "endproc",
+        "endModule",
+        "MoveSP",
+        "MoveAbsJ",
+        "MoveJ",
+        "MoveL",
+        "MoveC",
+        "MoveCF",
+        "MoveT",
+        "moveabsj",
+        "movesp",
+        "movej",
+        "movel",
+        "movecf",
+        "SearchL",
+        "SearchC",
+        "BreakLookAhead",
+        "CJointT",
+        "movec",
+        "movet",
+        "OpenRefAO",
+        "CloseRefAO",
+        "TrigVar",
+        "TrigIO",
+        "TrigReg",
+        "TrigL",
+        "TrigC",
+        "TrigJ",
+        "trigvar",
+        "trigio",
+        "trigreg",
+        "trigl",
+        "trigc",
+        "trigj",
+        "",
+        "MOVESP",
+        "MOVEABSJ",
+        "MOVEJ",
+        "MOVEL",
+        "MOVEC",
+        "MOVECF",
+        "MOVET",
+        "Wait",
+        "Waituntil",
+        "Interrupt",
+        "Return",
+        "Break",
+        "Continue",
+        "Exit",
+        "True",
+        "False",
+        "Pause",
+        "If",
+        "Else",
+        "Endif",
+        "While",
+        "Endwhile",
+        "ENDPROC",
+        "Goto",
+        "",
+        "wait",
+        "waituntil",
+        "interrupt",
+        "return",
+        "break",
+        "continue",
+        "exit",
+        "true",
+        "false",
+        "pause",
+        "if",
+        "else",
+        "endif",
+        "while",
+        "endwhile",
+        "WaitD",
+        "IF",
+        "ELSE",
+        "ENDIF",
+        "WHILE",
+        "ENDWHILE",
+        "WaitUntil",
+        "EXIT",
+        "LOCAL",
+        "VAR",
+        "CONST",
+        "PERS",
+        "GLOBAL",
+        "ROUTINE",
+        "routine",
+        "FOR",
+        "ENDFOR",
+        "For",
+        "Endfor",
+        "endfor",
+        "",
+        "endproc",
+        "FUNC",
+        "ENDFUNC",
+        "CRobT",
+        "CJointT",
+        "CalcJointT",
+        "CalcRobT",
+        "RelTool",
+        "Offs",
+        "print",
+        "PRINT",
+        "Print",
+        "PRINT_F",
+        "print_f",
+        "Print_f",
+        "DoubleToStr",
+        "TestAndSet",
+        "PoseMult",
+        "PoseInv",
+        "MotionSupJointTrq",
+        "MotionWaitAtFinePoint",
+        "WaitSyncTask",
+        "FCLoadID",
+        "GetRobABC",
+        "SetRobABC",
+        "RotRobABC",
+        "OpMode",
+        "opmode",
+        "SocketCreate",
+        "SocketClose",
+        "SocketReadDouble",
+        "SocketReadInt",
+        "SocketReadByte",
+        "SocketReadBit",
+        "SocketReadString",
+        "SocketSendByte",
+        "SocketSendInt",
+        "SocketSendString",
+        "OpenDev",
+        "SocketAccept",
+        "CloseDev",
+        "GetSocketConn",
+        "GetSocketServer",
+        "ReadBit",
+        "ReadDouble",
+        "ReadInt",
+        "ReadString",
+        "ReadByte",
+        "SendString",
+        "SendByte",
+        "ClearBuffer",
+        "GetBufSize",
+        "ClkStart",
+        "ClkStop",
+        "ClkRead",
+        "ClkReset",
+        "",
+        "IRegister",
+        "GetTrapData",
+        "PathRecStart",
+        "PathRecStop",
+        "VibSuppression",
+        "PathRecBwd",
+        "PathRecFwd",
+        "GetRecStartStatus",
+        "BitCheck",
+        "BitClear",
+        "BitSet",
+        "BitNeg",
+        "BitOr",
+        "BitLSh",
+        "BitRSh",
+        "BitXOr",
+        "ByteToStr",
+        "BitAnd",
+        "Hex",
+        "Okt",
+        "Bin",
+        "Char",
+        "NotInSet",
+        "StrFind",
+        "StrLen",
+        "StrMap",
+        "StrMatch",
+        "StrMemb",
+        "StrOrder",
+        "StrPart",
+        "StrToByte",
+        "BoolToByte",
+        "High",
+        "CLIENT",
+        "SERVER",
+        "StrSplit",
+        "StrToDouble",
+        "StrToDoubleArray",
+        "StrToInt",
+        "GetRobotMaxLoad",
+        "GetRobotState",
+        "Stop",
+        "PStop",
+        "Flanks",
+        "Posflank",
+        "Negflank",
+        "Highlevel",
+        "Lowlevel",
+        "WaitWObj",
+        "DropWObj",
+        "DeactUnit",
+        "ActUnit",
+        "Conf",
+        "ConfL",
+        "ConfJ",
+        "WobjAngle",
+        "WobjIdentifier",
+        "GetCnvSpeed",
+        "GetCnvPulse",
+        "GetConnectObjPos",
+        "TRAP",
+        "ENDTRAP",
+        "IEnable",
+        "IDisable",
+        "CONNECT",
+        "WITH",
+        "ISignalDI",
+        "MemIn",
+        "MemOut",
+        "MemOff",
+        "MemOn",
+        "MemSw",
+        "GetRobStatus",
+        "GetErrorCode",
+        "ResetMotionTask",
+        "MotionTaskToMain",
+        "MotionTaskStart",
+        "MotionTaskStop",
+        "HomeSet",
+        "Hordr",
+        "HomeDef",
+        "HomeClr",
+        "Home",
+        "HomeSetAt",
+        "HordrAt",
+        "HomeSpeed",
+        "SetAllDO",
+        "SetDO",
+        "SetGO",
+        "SetAO",
+        "SetVDI",
+        "PulseDO",
+        "PulseVDI",
+        "PulseReg",
+        "RETURN",
+        "MotionSup",
+        "MotionSupPlus",
+        "AccSet",
+        "VelSet",
+        "StorePath",
+        "RestoPath",
+        "StartMove",
+        "StopMove",
+        "StartRokaeConnect",
+        "ReplayPath",
+        "PATH",
+        "FcInit",
+        "FcStart",
+        "FcStop",
+        "SetControlType",
+        "SetJntCtrlStiffVec",
+        "SetCartCtrlStiffVec",
+        "SetCartNsStiff",
+        "SetLoad",
+        "SetSineOverlay",
+        "SetLissajousOverlay",
+        "StartOverlay",
+        "PauseOverlay",
+        "RestartOverlay",
+        "StopOverlay",
+        "SetJntTrqDes",
+        "SetCartForceDes",
+        "SetSensorUseType",
+        "CalibSensorError",
+        "FcCondForce",
+        "FcCondPosBox",
+        "FcCondTorque",
+        "FcCondWaitWhile",
+        "GetEndtoolTorque",
+        "FcMonitor",
+        "SetFcJointVelMax",
+        "SetFcCartVelMax",
+        "SetFcJointMomentumMax",
+        "SetFcJointEnergyMax",
+        "SetCartCtrlMaxWrench",
+        "SetJntCtrlMaxTorque",
+        "SetCartCtrlMaxVel",
+        "SetJntCtrlMaxVel",
+        "SetFcGain",
+        "SetFric",
+        "FcInitE",
+        "FcStartE",
+        "FcSetParaE",
+        "FcStopE",
+        "FcRefForceE",
+        "FcResetBiasE",
+        "FcCondForceE",
+        "FcCondWaitWhileE",
+        "FcSupvForceE",
+        "FcSupvTCPSpeedE",
+        "FcSupvPosBoxE",
+        "CamOpen",
+        "CamClose",
+        "CamReqImage",
+        "CamGetResult",
+        "ReadRegByName",
+        "WriteRegByName",
+        "ReadRegByteByName",
+        "WriteRegByteByName",
+        "ReadOpcUaVarByName",
+        "WriteOpcUaVarByName",
+        "DecToHex",
+        "HexToDec",
+        "IntToStr",
+        "IntToByte",
+        "EulerToQuaternion",
+        "QuaternionToEuler",
+        "DoubleToByte",
+        "TrayUpdate",
+        "TrayCount",
+        "PalletUpdate",
+        "PalletLayerCount",
+        "PalletWobjCount",
+        "LaserWeldOn",
+        "SetLaserPara",
+        "LaserWeldOff",
+        "PalletUpdateByUniversal",
+        "PalletLayerCountByUniversal",
+        "PalletWobjCountByUniversal",
+        "CompletePostureLerp",
+        "RMRGMGripInit",
+        "RMRGMGripPosMove",
+        "RMRGMGripTrqMove",
+        "RMRGMGripStatus",
+        "RMRGMResetErr",
+        "RMCGripInit",
+        "RMCGripPosMove",
+        "RMCGripTrqMove",
+        "RMCGripStatus",
+        "RMCResetErr",
+        "JodellGripInit",
+        "JodellGripMove",
+        "JodellGripStatus",
+        "JodellSuckSet",
+        "JodellSuckStatus",
+        "JodellSuckRelease",
+        "JodellSuckInit",
+        "RobotiqGripInit",
+        "RobotiqGripGetStatus",
+        "RobotiqGripMove",
+        "DhGripInit",
+        "DhGripMove",
+        "DhGripGetStatus",
+        "XPRS485Init",
+        "XPRWCoil",
+        "XPRWRegister",
+        "XPRS485RWData",
+        "CANReceiveData",
+        "CANSendData",
+        "ActMechUnit",
+        "DeactMechUnit",
+        "ENDMODULE",
+        "MODULE",
+        "MainModule",
+        "moveabsj",
+        "MoveL",
+        "PROC",
+        "var",
+        "VAR",
+        "Var",
+        "IgnoreOverride",
+        "SpeedRefresh",
+        "CSpeedOverride",
+        "AutoIgnoreZone",
+        "SingAreaLockAxis4",
+        "SingAreaWrist",
+        "SingAreaJointWay",
+        "SetVarValue",
+        "SetAccRampTime",
+        "ResetAccRampTime",
+        "DataToBytes",
+        "BytesToData",
+        "ReadRawByte",
+        "ClearRawBytes",
+        "CopyBytes",
+        "SetRobotJointsMaxAcc",
+        "ResetRobotJointsMaxAcc",
+        "SetRobotJointsMaxJerk",
+        "ResetRobotJointsMaxJerk",
+        "SetTransmissionOverloadParams",
+        "ResetTransmissionOverloadParams",
+        "SetStopAccRampTime",
+        "ResetStopAccRampTime",
+        "SetMaxMotionJerk",
+        "",
+        "",
+        "bool",
+        "char",
+        "float",
+        "int",
+        "byte",
+        "double",
+        "long",
+        "short",
+        "void",
+        "wchar_t",
+        "ca",
+        "x",
+        "y",
+        "z",
+        "a",
+        "b",
+        "c",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "dura",
+        "s",
+        "WBID",
+        "1J",
+        "Q",
+        "TASK",
+        "On",
+        "Off",
+        "NULL",
+        "null",
+        "EULER_XYZ",
+        "EULER_ZYX",
+        "t",
+        "w",
+        "z",
+        "v",
+        "p",
+        "j",
+        "robtarget",
+        "jointtarget",
+        "per",
+        "tcp",
+        "ori",
+        "EJ",
+        "cfg",
+        "pdis",
+        "jdis",
+        "inv",
+        "dot",
+        "cross",
+        "sin",
+        "cos",
+        "tan",
+        "cot",
+        "asin",
+        "rand",
+        "acos",
+        "atan",
+        "sinh",
+        "cosh",
+        "tanh",
+        "ln",
+        "log10",
+        "pow",
+        "exp",
+        "sqrt",
+        "ceil",
+        "floor",
+        "abs",
+        "getcurpos",
+        "del",
+        "int",
+        "double",
+        "bool",
+        "string",
+        "joint",
+        "speed",
+        "zone",
+        "tool",
+        "wobj",
+        "call",
+        "TrigData",
+        "trigdata",
+        "intnum",
+        "fcloaddata",
+        "fcboxvol",
+        "fcspherevol",
+        "fccylindervol",
+        "fcorient",
+        "fcxyznum",
+        "fctracknum",
+        "cframe",
+        "cameratarget",
+        "clock",
+        "pose",
+        "pe",
+        "fccartnum",
+        "tasks",
+        "load",
+        "l",
+        "fcbv",
+        "fccv",
+        "fcsv",
+        "fccart",
+        "fcxyz",
+        "syncident",
+        "pinf",
+        "ninf",
+        "FCFRAME_WORLD",
+        "FCFRAME_TOOL",
+        "FCFRAME_WOBJ",
+        "FCFRAME_PATH",
+        "FCPLANE_XY",
+        "FCPLANE_XZ",
+        "FCPLANE_YZ",
+        "FC_LINE_X",
+        "FC_LINE_Y",
+        "FC_LINE_Z",
+        "FC_ROT_X",
+        "FC_ROT_Y",
+        "FC_ROT_Z",
+        "SocketServer",
+        "SocketConn",
+        "path",
+        "TorqueInfo",
+        "socketserver",
+        "socketconn",
+        ""
+    ],
+    "loop": true,
+    "offset": {
+        "AngleOffset": {
+            "angle_value": 0,
+            "isrotate": false,
+            "offsetbySelect": {
+                "p0": {
+                    "pointName": null,
+                    "select": true
+                },
+                "p1": {
+                    "pointName": null,
+                    "select": true
+                },
+                "p2": {
+                    "pointName": null,
+                    "select": true
+                },
+                "p3": {
+                    "pointName": null,
+                    "select": true
+                }
+            },
+            "target": {
+                "p0": null,
+                "p1": null,
+                "p2": null,
+                "p3": null
+            },
+            "times": 1
+        },
+        "MirrorOffset": {
+            "isrotate": false,
+            "offsetbySelect": {
+                "p1": {
+                    "pointName": null,
+                    "select": true
+                },
+                "p2": {
+                    "pointName": null,
+                    "select": true
+                },
+                "p3": {
+                    "pointName": null,
+                    "select": true
+                },
+                "q1": {
+                    "pointName": null,
+                    "select": true
+                },
+                "q2": {
+                    "pointName": null,
+                    "select": true
+                },
+                "q3": {
+                    "pointName": null,
+                    "select": true
+                }
+            },
+            "target": {
+                "p1": null,
+                "p2": null,
+                "p3": null,
+                "q1": null,
+                "q2": null,
+                "q3": null
+            }
+        },
+        "OffsetInput": {
+            "X": 10,
+            "Y": 20,
+            "Z": 30
+        },
+        "OffsetbyHand": false,
+        "autoRename": false,
+        "cover": false,
+        "enableRotate": true,
+        "fromTeach": false,
+        "modPath": null,
+        "offsetbySelect": {
+            "p1": {
+                "pointName": null,
+                "select": true
+            },
+            "p2": {
+                "pointName": null,
+                "select": true
+            },
+            "p3": {
+                "pointName": null,
+                "select": true
+            },
+            "q1": {
+                "pointName": null,
+                "select": false
+            },
+            "q2": {
+                "pointName": null,
+                "select": false
+            },
+            "q3": {
+                "pointName": null,
+                "select": false
+            }
+        },
+        "ori_list": null,
+        "origin": {
+            "p1": null,
+            "p2": null,
+            "p3": null
+        },
+        "rotate": false,
+        "suffix": "_offset",
+        "tar_list": null,
+        "target": {
+            "q1": null,
+            "q2": null,
+            "q3": null
+        },
+        "tartext": null
+    },
+    "path": {
+        "built": true,
+        "default": {
+            "description": "",
+            "id": 0,
+            "name": "",
+            "property": {
+                "do_signals": null,
+                "path": {
+                    "max_sampling_points": 0,
+                    "sampling_interval": 0
+                },
+                "time": {
+                    "sampling_interval": 0,
+                    "total_time": 0
+                },
+                "type": "time"
+            },
+            "teached": false
+        },
+        "point_refreshed": null
+    },
+    "point": {
+        "built": true,
+        "cur_row": 0,
+        "default": {
+            "const": "false",
+            "d": [
+                0,
+                0,
+                0
+            ],
+            "description": "",
+            "func": "",
+            "id": 0,
+            "model": "",
+            "name": "",
+            "pers": "false",
+            "property": "joint",
+            "task": "",
+            "value": null
+        },
+        "default_ctrl": {
+            "cartesian": {
+                "conf": {
+                    "cf1": 0,
+                    "cf2": 0,
+                    "cf3": 0,
+                    "cf4": 0,
+                    "cf5": 0,
+                    "cf6": 0,
+                    "cf7": 0,
+                    "cfx": 0
+                },
+                "external_joint": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "pose": {
+                    "elb": 0,
+                    "frame": {
+                        "ori": {
+                            "euler": {
+                                "a": 0,
+                                "b": 0,
+                                "c": 0
+                            },
+                            "quaternion": {
+                                "q1": 1,
+                                "q2": 0,
+                                "q3": 0,
+                                "q4": 0
+                            }
+                        },
+                        "pos": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        }
+                    }
+                }
+            },
+            "coordinate": {
+                "tool": {
+                    "calibrated": false,
+                    "description": "",
+                    "frame": {
+                        "ori": {
+                            "euler": {
+                                "a": 0,
+                                "b": 0,
+                                "c": 0
+                            },
+                            "quaternion": {
+                                "q1": 1,
+                                "q2": 0,
+                                "q3": 0,
+                                "q4": 0
+                            }
+                        },
+                        "pos": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        }
+                    },
+                    "id": 0,
+                    "identified": false,
+                    "method": 3,
+                    "name": "tool0",
+                    "robhold": true
+                },
+                "user": {
+                    "calibrated": false,
+                    "description": "",
+                    "frame": {
+                        "ori": {
+                            "euler": {
+                                "a": 0,
+                                "b": 0,
+                                "c": 0
+                            },
+                            "quaternion": {
+                                "q1": 1,
+                                "q2": 0,
+                                "q3": 0,
+                                "q4": 0
+                            }
+                        },
+                        "pos": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        }
+                    },
+                    "id": 0,
+                    "method": 3,
+                    "name": "userframe0",
+                    "uuid": ""
+                },
+                "wobj": {
+                    "calibrated": false,
+                    "description": "",
+                    "frame": {
+                        "ori": {
+                            "euler": {
+                                "a": 0,
+                                "b": 0,
+                                "c": 0
+                            },
+                            "quaternion": {
+                                "q1": 1,
+                                "q2": 0,
+                                "q3": 0,
+                                "q4": 0
+                            }
+                        },
+                        "pos": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        }
+                    },
+                    "id": 0,
+                    "mechanic": "robot",
+                    "method": 3,
+                    "movable": true,
+                    "name": "wobj0",
+                    "related_frame": "",
+                    "robhold": false
+                }
+            },
+            "description": "",
+            "id": 0,
+            "joint": {
+                "extern_pos": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "inner_pos": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "name": "",
+            "pers": false,
+            "property": "joint"
+        },
+        "hot_update": {
+            "operate": null,
+            "points": null
+        },
+        "point_pointer": false,
+        "ref_pos": -1,
+        "reset": null,
+        "temp_list": null,
+        "update": null,
+        "uploaded": true
+    },
+    "pp_to_main": null,
+    "project_conf": {
+        "tab": 0
+    },
+    "project_info": {
+        "create_time": "2026-08-07 12:08:57",
+        "description": "",
+        "rl_version": "2.0"
+    },
+    "refresh_code_page_signal": false,
+    "refresh_project": null,
+    "rl": {
+        "main": {
+            "declare": {
+                "e": 0,
+                "s": 0
+            },
+            "func": {
+                "GLOBAL": {
+                    "PROC": {
+                        "main": null
+                    }
+                },
+                "all": {
+                    "main": {
+                        "e": 2,
+                        "s": 0
+                    }
+                }
+            }
+        }
+    },
+    "rl_project_max_value_size": 20000,
+    "rltask": null,
+    "rsync": {
+        "build": null,
+        "pull": {
+            "has_dialog": true,
+            "update": false
+        },
+        "push": {
+            "auto_reload": true
+        }
+    },
+    "task": {
+        "built": true,
+        "default": {
+            "auto_start": true,
+            "autoboot_start": true,
+            "check": true,
+            "description": "",
+            "files": [
+                {
+                    "description": "主函数",
+                    "name": "main",
+                    "type": "MOD"
+                }
+            ],
+            "id": 0,
+            "name": "",
+            "pre_task": "",
+            "priority": 0,
+            "safety_level": "nosafety",
+            "type": "normal"
+        },
+        "queue_mod": "",
+        "semistatic_run": false
+    },
+    "tool": {
+        "built": true,
+        "cur_row": 0,
+        "default": {
+            "calibrated": false,
+            "description": "",
+            "envelope": {
+                "box_envelope": [
+                    0,
+                    0,
+                    0
+                ],
+                "shape": 0,
+                "sphere_envelope": 0
+            },
+            "frame": {
+                "ori": {
+                    "euler": {
+                        "a": 0,
+                        "b": 0,
+                        "c": 0
+                    },
+                    "quaternion": {
+                        "q1": 1,
+                        "q2": 0,
+                        "q3": 0,
+                        "q4": 0
+                    }
+                },
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            "id": 0,
+            "identified": false,
+            "load": {
+                "mass": 0,
+                "moment": [
+                    0,
+                    0,
+                    0
+                ],
+                "pose": {
+                    "ori": {
+                        "euler": {
+                            "a": 0,
+                            "b": 0,
+                            "c": 0
+                        },
+                        "quaternion": {
+                            "q1": 1,
+                            "q2": 0,
+                            "q3": 0,
+                            "q4": 0
+                        }
+                    },
+                    "pos": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    }
+                }
+            },
+            "method": 3,
+            "name": "",
+            "pers": false,
+            "robhold": true
+        },
+        "force_built": false,
+        "hot_update": {
+            "operate": null,
+            "tools": null
+        },
+        "reset": null,
+        "system_list": [
+            {
+                "calibrated": true,
+                "description": "system",
+                "envelope": {
+                    "box_envelope": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "shape": 0,
+                    "sphere_envelope": 0
+                },
+                "frame": {
+                    "ori": {
+                        "euler": {
+                            "a": 0,
+                            "b": 0,
+                            "c": 0
+                        },
+                        "quaternion": {
+                            "q1": 1,
+                            "q2": 0,
+                            "q3": 0,
+                            "q4": 0
+                        }
+                    },
+                    "pos": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    }
+                },
+                "id": 0,
+                "identified": true,
+                "load": {
+                    "mass": 0,
+                    "moment": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "pose": {
+                        "ori": {
+                            "euler": {
+                                "a": 0,
+                                "b": 0,
+                                "c": 0
+                            },
+                            "quaternion": {
+                                "q1": 1,
+                                "q2": 0,
+                                "q3": 0,
+                                "q4": 0
+                            }
+                        },
+                        "pos": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        }
+                    }
+                },
+                "method": 3,
+                "name": "tool0",
+                "robhold": true
+            }
+        ]
+    },
+    "user_frame": {
+        "built": true,
+        "default": {
+            "calibrated": false,
+            "description": "",
+            "frame": {
+                "ori": {
+                    "euler": {
+                        "a": 0,
+                        "b": 0,
+                        "c": 0
+                    },
+                    "quaternion": {
+                        "q1": 1,
+                        "q2": 0,
+                        "q3": 0,
+                        "q4": 0
+                    }
+                },
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            "id": 0,
+            "method": 3,
+            "name": "",
+            "uuid": ""
+        },
+        "system_list": [
+            {
+                "calibrated": false,
+                "description": "system",
+                "frame": {
+                    "ori": {
+                        "euler": {
+                            "a": 0,
+                            "b": 0,
+                            "c": 0
+                        },
+                        "quaternion": {
+                            "q1": 1,
+                            "q2": 0,
+                            "q3": 0,
+                            "q4": 0
+                        }
+                    },
+                    "pos": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    }
+                },
+                "id": 0,
+                "method": 3,
+                "name": "userframe0",
+                "uuid": "-"
+            }
+        ]
+    },
+    "var": {
+        "built": true,
+        "cur_row": 0,
+        "default": {
+            "const": "false",
+            "d": [
+                0,
+                0,
+                0
+            ],
+            "description": "",
+            "id": 0,
+            "model": "",
+            "name": "",
+            "pers": "false",
+            "task": "",
+            "type": "",
+            "value": null
+        },
+        "force_built": true,
+        "hot_update": {
+            "operate": null,
+            "variables": null
+        },
+        "load": false,
+        "reset": null,
+        "system_list": [
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "5mm/s",
+                "id": 0,
+                "name": "v5",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{1,5,200,5,2}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "10mm/s",
+                "id": 1,
+                "name": "v10",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{3,10,200,10,5}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "25mm/s",
+                "id": 2,
+                "name": "v25",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{5,25,200,25,12}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "30mm/s",
+                "id": 3,
+                "name": "v30",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{5,30,200,30,15}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "40mm/s",
+                "id": 4,
+                "name": "v40",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{5,40,200,40,20}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "50mm/s",
+                "id": 5,
+                "name": "v50",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{8,50,200,50,25}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "60mm/s",
+                "id": 6,
+                "name": "v60",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{8,60,200,60,30}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "80mm/s",
+                "id": 7,
+                "name": "v80",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{8,80,200,80,40}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "100mm/s",
+                "id": 8,
+                "name": "v100",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{10,100,200,100,50}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "150mm/s",
+                "id": 9,
+                "name": "v150",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{15,150,200,150,75}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "200mm/s",
+                "id": 10,
+                "name": "v200",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{30,200,200,200,100}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "300mm/s",
+                "id": 11,
+                "name": "v300",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{30,300,200,300,150}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "400mm/s",
+                "id": 12,
+                "name": "v400",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{40,400,200,400,200}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "500mm/s",
+                "id": 13,
+                "name": "v500",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{50,500,200,500,250}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "600mm/s",
+                "id": 14,
+                "name": "v600",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{60,600,200,600,300}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "800mm/s",
+                "id": 15,
+                "name": "v800",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{80,800,200,800,400}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "1m/s",
+                "id": 16,
+                "name": "v1000",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{100,1000,200,1000,500}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "1.5m/s",
+                "id": 17,
+                "name": "v1500",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{100,1500,200,1500,750}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "2m/s",
+                "id": 18,
+                "name": "v2000",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{100,2000,200,2000,1000}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "3m/s",
+                "id": 19,
+                "name": "v3000",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{100,3000,200,3000,1000}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "4m/s",
+                "id": 20,
+                "name": "v4000",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{100,4000,200,4000,1000}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "",
+                "id": 21,
+                "name": "fine",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{0,0}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "0.005mm",
+                "id": 22,
+                "name": "z0",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{0.005,0.0005}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "1mm",
+                "id": 23,
+                "name": "z1",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{1,1}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "5mm",
+                "id": 24,
+                "name": "z5",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{5,3}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "10mm",
+                "id": 25,
+                "name": "z10",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{10,5}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "15mm",
+                "id": 26,
+                "name": "z15",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{15,8}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "20mm",
+                "id": 27,
+                "name": "z20",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{20,10}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "30mm",
+                "id": 28,
+                "name": "z30",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{30,15}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "40mm",
+                "id": 29,
+                "name": "z40",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{40,20}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "50mm",
+                "id": 30,
+                "name": "z50",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{50,25}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "60mm",
+                "id": 31,
+                "name": "z60",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{60,30}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "80mm",
+                "id": 32,
+                "name": "z80",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{80,40}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "100mm",
+                "id": 33,
+                "name": "z100",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{100,50}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "150mm",
+                "id": 34,
+                "name": "z150",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{150,75}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "200mm",
+                "id": 35,
+                "name": "z200",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{200,100}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "5m/s",
+                "id": 36,
+                "name": "v5000",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{100,5000,200,5000,1000}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "6m/s",
+                "id": 37,
+                "name": "v6000",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{100,6000,200,5000,1000}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "7m/s",
+                "id": 38,
+                "name": "v7000",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{100,7000,200,5000,1000}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "1000m/s",
+                "id": 39,
+                "name": "vmax",
+                "type": "speed",
+                "value": {
+                    "[0][0][0]": "v:{100,1000000,200,5000,1000}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "300mm",
+                "id": 40,
+                "name": "z300",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{300,100}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "400mm",
+                "id": 41,
+                "name": "z400",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{400,100}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "500mm",
+                "id": 42,
+                "name": "z500",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{500,100}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "600mm",
+                "id": 43,
+                "name": "z600",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{600,100}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "700mm",
+                "id": 44,
+                "name": "z700",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{700,100}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "800mm",
+                "id": 45,
+                "name": "z800",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{800,100}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "900mm",
+                "id": 46,
+                "name": "z900",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{900,100}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "1000mm",
+                "id": 47,
+                "name": "z1000",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{1000,100}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "1100mm",
+                "id": 48,
+                "name": "z1100",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{1100,100}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "1200mm",
+                "id": 49,
+                "name": "z1200",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{1200,100}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "1300mm",
+                "id": 50,
+                "name": "z1300",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{1300,100}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "1400mm",
+                "id": 51,
+                "name": "z1400",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{1400,100}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "1500mm",
+                "id": 52,
+                "name": "z1500",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{1500,100}"
+                }
+            },
+            {
+                "d": [
+                    0,
+                    0,
+                    0
+                ],
+                "description": "1000000mm",
+                "id": 53,
+                "name": "zmax",
+                "type": "zone",
+                "value": {
+                    "[0][0][0]": "s:{1000000,100}"
+                }
+            }
+        ]
+    },
+    "var_monitor": {
+        "default": {
+            "description": "",
+            "m_d": null,
+            "name": "",
+            "type": ""
+        },
+        "varchange": {
+            "description": "",
+            "dimension": "",
+            "name": "",
+            "remove": "",
+            "type": ""
+        }
+    },
+    "wobj": {
+        "built": true,
+        "cur_row": 0,
+        "default": {
+            "calibrated": false,
+            "description": "",
+            "frame": {
+                "ori": {
+                    "euler": {
+                        "a": 0,
+                        "b": 0,
+                        "c": 0
+                    },
+                    "quaternion": {
+                        "q1": 1,
+                        "q2": 0,
+                        "q3": 0,
+                        "q4": 0
+                    }
+                },
+                "pos": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                }
+            },
+            "id": 0,
+            "identified": false,
+            "load": {
+                "mass": 0,
+                "moment": [
+                    0,
+                    0,
+                    0
+                ],
+                "pose": {
+                    "ori": {
+                        "euler": {
+                            "a": 0,
+                            "b": 0,
+                            "c": 0
+                        },
+                        "quaternion": {
+                            "q1": 1,
+                            "q2": 0,
+                            "q3": 0,
+                            "q4": 0
+                        }
+                    },
+                    "pos": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    }
+                }
+            },
+            "mechanic": "robot",
+            "method": 3,
+            "movable": true,
+            "name": "",
+            "pers": false,
+            "related_frame": "-",
+            "robhold": false,
+            "uf_id": 0
+        },
+        "force_built": false,
+        "hot_update": {
+            "operate": null,
+            "wobjs": null
+        },
+        "reset": null,
+        "system_list": [
+            {
+                "calibrated": true,
+                "description": "system",
+                "frame": {
+                    "ori": {
+                        "euler": {
+                            "a": 0,
+                            "b": 0,
+                            "c": 0
+                        },
+                        "quaternion": {
+                            "q1": 1,
+                            "q2": 0,
+                            "q3": 0,
+                            "q4": 0
+                        }
+                    },
+                    "pos": {
+                        "x": 0,
+                        "y": 0,
+                        "z": 0
+                    }
+                },
+                "id": 0,
+                "identified": true,
+                "load": {
+                    "mass": 0,
+                    "moment": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "pose": {
+                        "ori": {
+                            "euler": {
+                                "a": 0,
+                                "b": 0,
+                                "c": 0
+                            },
+                            "quaternion": {
+                                "q1": 1,
+                                "q2": 0,
+                                "q3": 0,
+                                "q4": 0
+                            }
+                        },
+                        "pos": {
+                            "x": 0,
+                            "y": 0,
+                            "z": 0
+                        }
+                    }
+                },
+                "mechanic": "robot",
+                "method": 3,
+                "movable": true,
+                "name": "wobj0",
+                "related_frame": "-",
+                "robhold": false,
+                "uf_id": 0
+            }
+        ]
+    }
+}

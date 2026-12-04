@@ -1,0 +1,38 @@
+repos:
+  - repo: local
+    hooks:
+      - id: build
+        name: build
+        entry: pixi run build
+        language: system
+        require_serial: true
+
+      - id: ruff
+        name: ruff-check
+        entry: pixi run ruff check
+        args: ["--fix"]
+        language: system
+        types: [python]
+        require_serial: true
+
+      - id: ruff-format
+        name: ruff-format
+        entry: pixi run ruff format
+        language: system
+        types: [python]
+        require_serial: true
+
+      - id: dprint
+        name: dprint
+        entry: pixi run dprint fmt
+        language: system
+        types_or: [json, markdown, toml, yaml, xml, dockerfile]
+        require_serial: true
+        args: [--allow-no-files]
+
+      - id: clang-format
+        name: clang-format
+        entry: clang-format -i
+        language: system
+        types_or: [c++, c, cuda]
+        require_serial: true

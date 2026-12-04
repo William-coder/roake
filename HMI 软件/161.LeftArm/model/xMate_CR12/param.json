@@ -1,0 +1,169 @@
+{
+    "enable": true,
+    "joint_num": 6,
+    "state_set": {
+        "material": {
+            "ambient":[1.0, 1.0, 1.0, 1.0],
+            "diffuse":[1.0, 1.0, 1.0, 1.0],
+            "specular":[1.0, 1.0, 1.0, 1.0],
+            "shininess":30.0
+        }
+    },
+    "transform": {
+        "position": [0, 0, 0],
+        "attitude": [0, 0, 1, 0]
+    },
+    "child": {
+        "joint1": {
+            "turn": {
+                "axis": [0, 0, 1]
+            },
+            "transform": {
+                "position": [0, 0, 0]
+            },
+            "child": {
+                "link1": {
+                    "model": {
+                        "path": "./model/xMate_CR12/xMate_CR12-1.stl"
+                    },
+                    "state_set": {
+                        "color":[1.0, 1.0, 1.0]
+                    }
+                },
+                "joint2": {
+                    "turn": {
+                        "axis": [0, 1, 0]
+                    },
+                    "transform": {
+                        "position": [0, 0, 350]
+                    },
+                    "child": {
+                        "link2": {
+                            "model": {
+                                "path": "./model/xMate_CR12/xMate_CR12-2.stl"
+                            },
+                            "state_set": {
+                                "color":[1.0, 1.0, 1.0]
+                            }
+                        },
+                        "joint3": {
+                            "turn": {
+                                "axis": [0, -1, 0]
+                            },
+                            "transform": {
+                                "position": [0, 0, 760]
+                            },
+                            "child": {
+                                "link3": {
+                                    "model": {
+                                        "path": "./model/xMate_CR12/xMate_CR12-3.stl"
+                                    },
+                                    "state_set": {
+                                        "color":[1.0, 1.0, 1.0]
+                                    }
+                                },
+                                "joint4": {
+                                    "turn": {
+                                        "axis": [0, 0, 1]
+                                    },
+                                    "transform": {
+                                        "position": [0, 0, 540]
+                                    },
+                                    "child": {
+                                        "link4": {
+                                            "model": {
+                                                "path": "./model/xMate_CR12/xMate_CR12-4.stl"
+                                            },
+                                            "state_set": {
+                                                "color":[1.0, 1.0, 1.0]
+                                            }
+                                        },
+                                        "joint5": {
+                                            "turn": {
+                                                "axis": [0, -1, 0]
+                                            },
+                                            "transform": {
+                                                "position": [0, -150, 0]
+                                            },
+                                            "child": {
+                                                "link5": {
+                                                    "model": {
+                                                        "path": "./model/xMate_CR12/xMate_CR12-5.stl"
+                                                    },
+                                                    "state_set": {
+                                                        "color":[1.0, 1.0, 1.0]
+                                                    }
+                                                },
+                                                "joint6": {
+                                                    "turn": {
+                                                        "axis": [0, 0, 1]
+                                                    },
+                                                    "transform": {
+                                                        "position": [0, 0, 127]
+                                                    },
+                                                    "child": {
+                                                        "link6": {
+                                                            "model": {
+                                                                "path": "./model/xMate_CR12/xMate_CR12-6.stl"
+                                                            },
+                                                            "state_set": {
+                                                                "color":[1.0, 1.0, 1.0]
+                                                            }
+                                                        },
+                                                        "coord_trans": {
+                                                            "enable": true,
+                                                            "transform": {
+                                                                "attitude": [0, 0, 0, 1]
+                                                            },
+                                                            "child": {
+                                                                "coordinate": {
+                                                                    "enable": true,
+                                                                    "model": {
+                                                                        "type": "coordinate"
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "base": {
+            "transform": {
+                "position": [0, 0, 0]
+            },
+            "child": {
+                "p1": {
+                    "model": {
+                        "path": "./model/xMate_CR12/xMate_CR12-base.stl"
+                    },
+                    "state_set": {
+                        "color": [0.33, 0.33, 0.33]
+                    }
+                },
+                "coord_trans": {
+                    "enable": true,
+                    "transform": {
+                        "attitude": [180, 0, 0, 1]
+                    },
+                    "child": {
+                        "coordinate": {
+                            "enable": true,
+                            "model": {
+                                "type": "coordinate"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

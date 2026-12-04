@@ -1,0 +1,934 @@
+<?xml version="1.0"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Arinffy andStephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+
+<robot
+  name="robot_description">
+  <gazebo>
+    <plugin name="gazebo_ros_control" filename="libgazebo_ros_control.so">
+      <robotNamespace>/</robotNamespace>
+    </plugin>
+  </gazebo>
+  
+
+  <!-- 👇 新增这个 -->
+  <ros2_control name="RokaeSystem" type="system">
+    <hardware>
+      <plugin>rokae_hardware/RokaeSystem</plugin>
+    </hardware>
+
+    <!-- 举例：躯干 -->
+    <joint name="Calf_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <joint name="Thigh_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <joint name="Waist_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <joint name="Chest_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <joint name="Neck_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <joint name="Head_joint">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <!-- 左臂 -->
+    <joint name="AR5-5_07L_joint_1">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <joint name="AR5-5_07L_joint_2">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <joint name="AR5-5_07L_joint_3">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <joint name="AR5-5_07L_joint_4">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <joint name="AR5-5_07L_joint_5">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <joint name="AR5-5_07L_joint_6">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <joint name="AR5-5_07L_joint_7">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <!-- 右臂 -->
+    <joint name="AR5-5_07R_joint_1">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <joint name="AR5-5_07R_joint_2">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <joint name="AR5-5_07R_joint_3">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <joint name="AR5-5_07R_joint_4">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <joint name="AR5-5_07R_joint_5">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <joint name="AR5-5_07R_joint_6">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+    <joint name="AR5-5_07R_joint_7">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+    </joint>
+
+  </ros2_control>
+
+
+  <!-- Material definitions -->
+  <material name="orange">
+    <color rgba="0.5 0.0 0.5 1.0"/>
+  </material>
+  <material name="chassis_silver">
+    <color rgba="0.78 0.80 0.82 1.0"/> 
+  </material>
+  <material name="body_color">
+    <color rgba="0.50 0.60 0.10 1.0"/> 
+  </material>
+  <material name="metal_dark">
+    <color rgba="1 1 1 1"/> 
+  </material>
+  <material name="mat_black">
+    <color rgba="0.05 0.05 0.06 1.0"/> 
+  </material>
+  <material name="accent_blue">
+    <color rgba="0.06 0.24 0.80 1.0"/> 
+  </material>
+  <material name="white">
+    <color rgba="1.0 1.0 1.0 1.0"/>
+  </material>
+  <material name="red">
+    <color rgba="1 0.0 0.0 1.0"/>
+  </material>
+  <link name="world"/>
+  <joint name="fixed" type="fixed">
+    <parent link="world"/>
+    <child link="chassis_link"/>
+    <origin
+      xyz="0.0 -0 0.0"
+      rpy="0 0 0" />
+  </joint>
+  <link
+    name="chassis_link">
+    <inertial>
+      <origin
+        xyz="0.0 -0.0 0.0"
+        rpy="0 0 0" />
+      <mass
+        value="95.89211" />
+      <inertia
+        ixx="4.053262"
+        ixy="-0.00943858"
+        ixz="0.00873843"
+        iyy="3.97799150"
+        iyz="0.08870018"
+        izz="5.84347866" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0.0 -0 0.0"
+        rpy="1.5707 0 1.5707" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/meshes/Chassis.STL" />
+      </geometry>
+      <material name="metal_dark"/>
+    </visual>
+    <collision>
+      <origin
+        xyz="0.0 -0 0.0"
+        rpy="1.5707 0 1.5707" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/meshes/Chassis.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="Calf_joint" type="revolute">
+    <parent link="chassis_link"/>
+    <child link="Calf_link"/>
+    <origin
+      xyz="0.0 -0 0.0"
+      rpy="0 0 0" />
+    <axis xyz="0 1 0"/>
+    <limit effort="100" lower="-1.18682389" upper="0.05235988" velocity="1.88495559"/>
+  </joint>
+  <link
+    name="Calf_link">
+    <inertial>
+      <origin
+        xyz="-0.00482 -0.00232 0.19437"
+        rpy="0 0 0" />
+      <mass
+        value="22.687" />
+      <inertia
+        ixx="0.39927562"
+        ixy="-0.00005938"
+        ixz="0.01154258"
+        iyy="0.34053244"
+        iyz="0.000093"
+        izz="0.14771095" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="-0.0 0.0 0"
+        rpy="1.5707 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/meshes/Calf.STL" />
+      </geometry>
+      <material name="metal_dark"/>
+    </visual>
+    <collision>
+      <origin
+        xyz="-0.0 0.0 -0.0"
+        rpy="0.0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/meshes/Calf.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="Thigh_joint" type="revolute">
+    <parent link="Calf_link"/>
+    <child link="Thigh_link"/>
+    <origin
+      xyz="-0.0 0.000 0.410"
+      rpy="0 0 0" />
+    <axis xyz="0 1 0"/>
+    <limit effort="100" lower="-3.05432619" upper="0.85521133" velocity="1.88495559"/>
+  </joint>
+  <link
+    name="Thigh_link">
+    <inertial>
+      <origin
+        xyz="-0.0 -0.0 -0.0"
+        rpy="0 0 0" />
+      <mass
+        value="11.3150" />
+      <inertia
+        ixx="0.31740298"
+        ixy="-0.00000159"
+        ixz="-0.00251509"
+        iyy="0.31022871"
+        iyz="0.00088199"
+        izz="0.05201494" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="-0.0 0.0 0.48"
+        rpy="1.5707 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/meshes/Thigh.STL" />
+      </geometry>
+      <material name="metal_dark"/>
+    </visual>
+    <collision>
+      <origin
+        xyz="-0.0 0.0 0.48"
+        rpy="0.0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/meshes/Thigh.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="Waist_joint" type="revolute">
+    <parent link="Thigh_link"/>
+    <child link="Waist_link"/>
+    <origin
+      xyz="-0.000 0.0 0.480"
+      rpy="0 0 0" />
+    <axis xyz="0 1 0"/>
+    <limit effort="100" lower="-2.23402144" upper="1.53588974" velocity="1.88495559"/>
+  </joint>
+  <link
+    name="Waist_link">
+    <inertial>
+      <origin
+        xyz="0.00182 -0.00191 -0.04703"
+        rpy="0 0 0" />
+      <mass
+        value="4.0810" />
+      <inertia
+        ixx="0.03025474"
+        ixy="0.00"
+        ixz="0.00003578"
+        iyy="0.002931724"
+        iyz="-0.00023878"
+        izz="0.01106011" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="-0.0 0.0 -0.0"
+        rpy="1.5707 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/meshes/Waist.STL" />
+      </geometry>
+      <material name="metal_dark"/>
+    </visual>
+    <collision>
+      <origin
+        xyz="-0.0 0.0 -0.0"
+        rpy="1.5707 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/meshes/Waist.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="Chest_joint" type="revolute">
+    <parent link="Waist_link"/>
+    <child link="Chest_link"/>
+    <origin
+      xyz="-0.0 0.0 0.2112"
+      rpy="0 0 0" />
+    <axis xyz="0 0 1"/>
+    <limit effort="100" lower="-3.14159265" upper="1.57079633" velocity="2.40855437"/>
+  </joint>
+  <link
+    name="Chest_link">
+    <inertial>
+      <origin
+        xyz="-0.01823000 0.00000000 -0.00004400"
+        rpy="0 0 0" />
+      <mass
+        value="6.6170" />
+      <inertia
+        ixx="0.06221010"
+        ixy="-0.0004554"
+        ixz="-0.00038971"
+        iyy="0.04578598"
+        iyz="-0.00001806"
+        izz="0.05582511" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0.0 -0.0 0.2156"
+        rpy="1.5707 0 3.1415926" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/meshes/Chest.STL" />
+      </geometry>
+      <material name="metal_dark"/>
+    </visual>
+    <collision>
+      <origin
+        xyz="0.0 -0.0 0.2156"
+        rpy="1.5707 0 3.1415926" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/meshes/Chest.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="Neck_joint" type="revolute">
+    <parent link="Chest_link"/>
+    <child link="Neck_link"/>
+    <origin
+      xyz="-0.0 0.0 0.098"
+      rpy="0 0 0" />
+    <axis xyz="0 0 1"/>
+    <limit effort="100" lower="-3.22885912" upper="1.65806279" velocity="2.40855437"/>
+  </joint>
+  <link
+    name="Neck_link">
+    <inertial>
+      <origin
+        xyz="-0.01005 0.00242 0.15798"
+        rpy="0 0 0" />
+      <mass
+        value="0.8130" />
+      <inertia
+        ixx="0.00285752"
+        ixy="0.00005303"
+        ixz="0.00041693"
+        iyy="0.00290386"
+        iyz="-0.00015525"
+        izz="0.00042511" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0.0 -0.0 -0.0"
+        rpy="1.5707 0 3.14159" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/meshes/Neck.STL" />
+      </geometry>
+      <material name="metal_dark"/>
+    </visual>
+    <collision>
+      <origin
+        xyz="0.0 -0.0 -0.0"
+        rpy="1.5707 0 0.0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/meshes/Neck.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  
+  <joint name="Head_joint" type="revolute">
+    <parent link="Neck_link"/>
+    <child link="Head_link"/>
+    <origin
+      xyz="0.03 0.043 0.207"
+      rpy="0 0 0" />
+    <axis xyz="0 -1 0"/>
+    <limit effort="100" lower="-0.76794487" upper="0.45378561" velocity="2.40855437"/>
+  </joint>
+  <link
+    name="Head_link">
+    <inertial>
+      <origin
+        xyz="0.015142 -0.014282 0.0012873"
+        rpy="0 0 0" />
+      <mass
+        value="1.425" />
+      <inertia
+        ixx="0.00640332"
+        ixy="-0.00002489"
+        ixz="-0.00030574"
+        iyy="0.00483754"
+        iyz="0.00000400"
+        izz="0.00534238" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0.0 -0.043 -0.0"
+        rpy="1.5707 0 3.14159" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/meshes/Head.STL" />
+      </geometry>
+      <material name="metal_dark"/>
+    </visual>
+    <collision>
+      <origin
+        xyz="0.0 -0.0 -0.0"
+        rpy="1.5707 0 3.14159" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/meshes/Head.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="left_fixed" type="fixed">
+    <parent link="Chest_link"/>
+    <child link="AR5-5_07L_base"/>
+    <origin xyz="0.0 0.0775 0.1429" rpy="-1.57 1.57 0"/>
+  </joint>
+  <link name="AR5-5_07L_base">
+    <visual>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_L/AR5-5_07L_base.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0"/>
+      <material name="white"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_L/AR5-5_07L_base.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0"/>
+    </collision>
+  </link>
+  <joint name="AR5-5_07L_joint_1" type="revolute">
+    <parent link="AR5-5_07L_base"/>
+    <child link="AR5-5_07L_link1"/>
+    <limit effort="108" lower="-3.1067" upper="3.1067" velocity="3.490658503988659"/>
+    <axis xyz="0 0 1"/>
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.0"/>
+  </joint>
+  <!--link 1-->
+  <link name="AR5-5_07L_link1">
+    <visual>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_L/AR5-5_07L_link1.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <material name="white"/>
+    </visual>
+    <inertial>
+      <mass value="2.66"/>
+      <inertia ixx="0.00484214" ixy="0.00000117" ixz="-0.00000044" iyy="0.00444297" iyz="-0.00000074" izz="0.00427071"/>
+      <origin rpy="0 0 0" xyz="1.6e-05 -0.0006979999999999999 0.168185"/>
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_L/AR5-5_07L_link1.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+    </collision>
+  </link>
+  <joint name="AR5-5_07L_joint_2" type="revolute">
+    <parent link="AR5-5_07L_link1"/>
+    <child link="AR5-5_07L_link2"/>
+    <limit effort="108" lower="-2.0944" upper="2.0944" velocity="3.490658503988659"/>
+    <axis xyz="0 1 0"/>
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.1745"/>
+  </joint>
+  <!--link 2-->
+  <link name="AR5-5_07L_link2">
+    <visual>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_L/AR5-5_07L_link2.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0.0"/>
+      <material name="white"/>
+    </visual>
+    <inertial>
+      <mass value="2.3"/>
+      <inertia ixx="0.01155422" ixy="0.00000028" ixz="-0.00000103" iyy="0.00995119" iyz="0.00083831" izz="0.00437076"/>
+      <origin rpy="0 0 0" xyz="4.4999999999999996e-05 -0.002985 0.102801"/>
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_L/AR5-5_07L_link2.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0.0"/>
+    </collision>
+  </link>
+  <joint name="AR5-5_07L_joint_3" type="revolute">
+    <parent link="AR5-5_07L_link2"/>
+    <child link="AR5-5_07L_link3"/>
+    <limit effort="66" lower="-3.1067" upper="3.1067" velocity="4.71238898038469"/>
+    <axis xyz="0 0 1"/>
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.314"/>
+  </joint>
+  <!--link 3-->
+  <link name="AR5-5_07L_link3">
+    <visual>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_L/AR5-5_07L_link3.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <material name="white"/>
+    </visual>
+    <inertial>
+      <mass value="1.8"/>
+      <inertia ixx="0.00478231" ixy="0.00001317" ixz="0.00033105" iyy="0.00432575" iyz="0.00002132" izz="0.00254969"/>
+      <origin rpy="0 0 0" xyz="0.0073 -0.001371 -0.01502"/>
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_L/AR5-5_07L_link3.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+    </collision>
+  </link>
+  <joint name="AR5-5_07L_joint_4" type="revolute">
+    <parent link="AR5-5_07L_link3"/>
+    <child link="AR5-5_07L_link4"/>
+    <limit effort="66" lower="-1.0472" upper="2.5307" velocity="5.235987755982989"/>
+    <!--     lower="-1.0472" upper="1.0472" -->
+    <axis xyz="0 1 0"/>
+    <!--     <origin rpy="0 0 0" xyz=0.0105 0.0 0.0/> -->
+    <origin rpy="0 0 0" xyz="0.0105 0.0 0.0"/>
+  </joint>
+  <!--link 4-->
+  <link name="AR5-5_07L_link4">
+    <visual>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_L/AR5-5_07L_link4.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0"/>
+      <material name="white"/>
+    </visual>
+    <inertial>
+      <mass value="1.13"/>
+      <inertia ixx="0.00352152" ixy="-0.00002411" ixz="-0.00015046" iyy="0.00266275" iyz="0.00025447" izz="0.00186915"/>
+      <origin rpy="0 0 0" xyz="-0.007816 -0.002536 0.066782"/>
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_L/AR5-5_07L_link4.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0"/>
+    </collision>
+  </link>
+  <joint name="AR5-5_07L_joint_5" type="revolute">
+    <parent link="AR5-5_07L_link4"/>
+    <child link="AR5-5_07L_link5"/>
+    <limit effort="19" lower="-3.1067" upper="3.1067" velocity="4.1887902047863905"/>
+    <axis xyz="0 0 1"/>
+    <origin rpy="0 0 0" xyz="-0.0105 0.0 0.26"/>
+  </joint>
+  <!--link 5-->
+  <link name="AR5-5_07L_link5">
+    <visual>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_L/AR5-5_07L_link5.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <material name="white"/>
+    </visual>
+    <inertial>
+      <mass value="1.19"/>
+      <inertia ixx="0.00238316" ixy="0.00001280" ixz="0.00001311" iyy="0.00195453" iyz="0.00001458" izz="0.00149979"/>
+      <origin rpy="0 0 0" xyz="0.00023400000000000002 0.002477 -0.08120000000000001"/>
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_L/AR5-5_07L_link5.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+    </collision>
+  </link>
+  <joint name="AR5-5_07L_joint_6" type="revolute">
+    <parent link="AR5-5_07L_link5"/>
+    <child link="AR5-5_07L_link6"/>
+    <limit effort="19" lower="-0.95993109" upper="0.95993109" velocity="4.1887902047863905"/>
+    <axis xyz="0 1 0"/>
+    <origin rpy="0.0 0.0 0" xyz="0.0 0.0 0.0"/>
+  </joint>
+  <!--link 6-->
+  <link name="AR5-5_07L_link6">
+    <visual>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_L/AR5-5_07L_link6.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <material name="white"/>
+    </visual>
+    <inertial>
+      <mass value="0.82"/>
+      <inertia ixx="0.00060715" ixy="-0.00000829" ixz="0.00000078" iyy="0.00065671" iyz="0.00000017" izz="0.00066165"/>
+      <origin rpy="0 0 0" xyz="0.0072039999999999995 0.0007149999999999999 -4e-05"/>
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_L/AR5-5_07L_link6.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+    </collision>
+  </link>
+  <joint name="AR5-5_07L_joint_7" type="revolute">
+    <parent link="AR5-5_07L_link6"/>
+    <child link="AR5-5_07L_link7"/>
+    <limit effort="19" lower="-0.95993109" upper="0.95993109" velocity="4.1887902047863905"/>
+    <axis xyz="1 0 0"/>
+    <origin rpy="0.0 0.0 0" xyz="0.0 0.0 0.0"/>
+  </joint>
+  <!--link 7-->
+  <link name="AR5-5_07L_link7">
+    <visual>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_L/AR5-5_07L_link7.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0"/>
+      <material name="white"/>
+    </visual>
+    <inertial>
+      <mass value="0.32"/>
+      <inertia ixx="0.00043581" ixy="0.00000007" ixz="0.00001201" iyy="0.00067064" iyz="0.00000188" izz="0.00041740"/>
+      <origin rpy="0 0 0" xyz="-0.002337 0.000307 0.051645"/>
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_L/AR5-5_07L_link7.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0"/>
+    </collision>
+  </link>
+  <joint name="AR5-5_07L_tcp_joint" type="fixed">
+    <parent link="AR5-5_07L_link7"/>
+    <child link="AR5-5_07L_tcp"/>
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.092"/>
+  </joint>
+  <link name="AR5-5_07L_tcp">
+    <inertial>
+      <mass value="0.0"/>
+      <inertia ixx="1e-6" ixy="0" ixz="0" iyy="1e-6" iyz="0" izz="1e-6"/>
+    </inertial>
+  </link>
+
+  <joint name="right_fixed" type="fixed">
+    <parent link="Chest_link"/>
+    <child link="AR5-5_07R_base"/>
+    <origin xyz="0.0 -0.0775 0.1429" rpy="1.57 1.57 0"/>
+  </joint>
+  <link name="AR5-5_07R_base">
+    <visual>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_R/AR5-5_07R_base.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0"/>
+      <material name="white"/>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_R/AR5-5_07R_base.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0"/>
+    </collision>
+  </link>
+  <joint name="AR5-5_07R_joint_1" type="revolute">
+    <parent link="AR5-5_07R_base"/>
+    <child link="AR5-5_07R_link1"/>
+    <limit effort="108" lower="-3.1067" upper="3.1067" velocity="3.490658503988659"/>
+    <axis xyz="0 0 1"/>
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.0"/>
+  </joint>
+  <!--link 1-->
+  <link name="AR5-5_07R_link1">
+    <visual>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_R/AR5-5_07R_link1.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <material name="white"/>
+    </visual>
+    <inertial>
+      <mass value="2.66"/>
+      <inertia ixx="0.00484214" ixy="0.00000117" ixz="-0.00000044" iyy="0.00444297" iyz="-0.00000074" izz="0.00427071"/>
+      <origin rpy="0 0 0" xyz="1.6e-05 -0.0006979999999999999 0.168185"/>
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_R/AR5-5_07R_link1.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+    </collision>
+  </link>
+  <joint name="AR5-5_07R_joint_2" type="revolute">
+    <parent link="AR5-5_07R_link1"/>
+    <child link="AR5-5_07R_link2"/>
+    <limit effort="108" lower="-2.0944" upper="2.0944" velocity="3.490658503988659"/>
+    <axis xyz="0 1 0"/>
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.1745"/>
+  </joint>
+  <!--link 2-->
+  <link name="AR5-5_07R_link2">
+    <visual>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_R/AR5-5_07R_link2.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0.0"/>
+      <material name="white"/>
+    </visual>
+    <inertial>
+      <mass value="2.3"/>
+      <inertia ixx="0.01155422" ixy="0.00000028" ixz="-0.00000103" iyy="0.00995119" iyz="0.00083831" izz="0.00437076"/>
+      <origin rpy="0 0 0" xyz="4.4999999999999996e-05 -0.002985 0.102801"/>
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_R/AR5-5_07R_link2.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0.0"/>
+    </collision>
+  </link>
+  <joint name="AR5-5_07R_joint_3" type="revolute">
+    <parent link="AR5-5_07R_link2"/>
+    <child link="AR5-5_07R_link3"/>
+    <limit effort="66" lower="-3.1067" upper="3.1067" velocity="4.71238898038469"/>
+    <axis xyz="0 0 1"/>
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.314"/>
+  </joint>
+  <!--link 3-->
+  <link name="AR5-5_07R_link3">
+    <visual>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_R/AR5-5_07R_link3.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <material name="white"/>
+    </visual>
+    <inertial>
+      <mass value="1.8"/>
+      <inertia ixx="0.00478231" ixy="0.00001317" ixz="0.00033105" iyy="0.00432575" iyz="0.00002132" izz="0.00254969"/>
+      <origin rpy="0 0 0" xyz="0.0073 -0.001371 -0.01502"/>
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_R/AR5-5_07R_link3.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+    </collision>
+  </link>
+  <joint name="AR5-5_07R_joint_4" type="revolute">
+    <parent link="AR5-5_07R_link3"/>
+    <child link="AR5-5_07R_link4"/>
+    <limit effort="66" lower="-1.0472" upper="2.5307" velocity="5.235987755982989"/>
+    <!--     lower="-1.0472" upper="1.0472" -->
+    <axis xyz="0 1 0"/>
+    <!--     <origin rpy="0 0 0" xyz=0.0105 0.0 0.0/> -->
+    <origin rpy="0 0 0" xyz="0.0105 0.0 0.0"/>
+  </joint>
+  <!--link 4-->
+  <link name="AR5-5_07R_link4">
+    <visual>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_R/AR5-5_07R_link4.stl" scale=".001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0"/>
+      <material name="white"/>
+    </visual>
+    <inertial>
+      <mass value="1.13"/>
+      <inertia ixx="0.00352152" ixy="-0.00002411" ixz="-0.00015046" iyy="0.00266275" iyz="0.00025447" izz="0.00186915"/>
+      <origin rpy="0 0 0" xyz="-0.007816 -0.002536 0.066782"/>
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_R/AR5-5_07R_link4.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0"/>
+    </collision>
+  </link>
+  <joint name="AR5-5_07R_joint_5" type="revolute">
+    <parent link="AR5-5_07R_link4"/>
+    <child link="AR5-5_07R_link5"/>
+    <limit effort="19" lower="-3.1067" upper="3.1067" velocity="4.1887902047863905"/>
+    <axis xyz="0 0 1"/>
+    <origin rpy="0 0 0" xyz="-0.0105 0.0 0.26"/>
+  </joint>
+  <!--link 5-->
+  <link name="AR5-5_07R_link5">
+    <visual>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_R/AR5-5_07R_link5.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <material name="white"/>
+    </visual>
+    <inertial>
+      <mass value="1.19"/>
+      <inertia ixx="0.00239004" ixy="-0.00000866" ixz="0.00001606" iyy="0.00196096" iyz="-0.00001370" izz="0.00150238"/>
+      <origin rpy="0 0 0" xyz="0.00022600000000000002 -0.002462 -0.081161"/>
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_R/AR5-5_07R_link5.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+    </collision>
+  </link>
+  <joint name="AR5-5_07R_joint_6" type="revolute">
+    <parent link="AR5-5_07R_link5"/>
+    <child link="AR5-5_07R_link6"/>
+    <limit effort="19" lower="-0.95993109" upper="0.95993109" velocity="4.1887902047863905"/>
+    <axis xyz="0 1 0"/>
+    <origin rpy="0.0 0.0 0" xyz="0.0 0.0 0.0"/>
+  </joint>
+  <!--link 6-->
+  <link name="AR5-5_07R_link6">
+    <visual>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_R/AR5-5_07R_link6.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <material name="white"/>
+    </visual>
+    <inertial>
+      <mass value="0.82"/>
+      <inertia ixx="0.00060720" ixy="0.00000824" ixz="-0.00000087" iyy="0.00066149" iyz="0.00000017" izz="0.00066643"/>
+      <origin rpy="0 0 0" xyz="0.0070940000000000005 -0.000714 4.2000000000000004e-05"/>
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_R/AR5-5_07R_link6.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+    </collision>
+  </link>
+  <joint name="AR5-5_07R_joint_7" type="revolute">
+    <parent link="AR5-5_07R_link6"/>
+    <child link="AR5-5_07R_link7"/>
+    <limit effort="19" lower="-0.95993109" upper="0.95993109" velocity="4.1887902047863905"/>
+    <axis xyz="1 0 0"/>
+    <origin rpy="0.0 0.0 0" xyz="0.0 0.0 0.0"/>
+  </joint>
+  <!--link 7-->
+  <link name="AR5-5_07R_link7">
+    <visual>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_R/AR5-5_07R_link7.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0"/>
+      <material name="white"/>
+    </visual>
+    <inertial>
+      <mass value="0.32"/>
+      <inertia ixx="0.00043649" ixy="0.00000037" ixz="0.00001247" iyy="0.00067127" iyz="0.00000047" izz="0.00041742"/>
+      <origin rpy="0 0 0" xyz="-0.002337 6e-06 0.051713999999999996"/>
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="package://robot_description/meshes/AR5_P_R/AR5-5_07R_link7.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0"/>
+    </collision>
+  </link>
+  <joint name="AR5-5_07R_tcp_joint" type="fixed">
+    <parent link="AR5-5_07R_link7"/>
+    <child link="AR5-5_07R_tcp"/>
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.092"/>
+  </joint>
+  <link name="AR5-5_07R_tcp">
+    <inertial>
+      <mass value="0.0"/>
+      <inertia ixx="1e-6" ixy="0" ixz="0" iyy="1e-6" iyz="0" izz="1e-6"/>
+    </inertial>
+  </link>
+  
+</robot>

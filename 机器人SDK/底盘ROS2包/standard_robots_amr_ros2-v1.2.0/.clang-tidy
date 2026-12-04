@@ -1,0 +1,53 @@
+Checks: >
+  -*,
+  bugprone-*,
+  cert-*,
+  clang-analyzer-*,
+  cppcoreguidelines-*,
+  modernize-*,
+  performance-*,
+  readability-*,
+  ros-*,
+  google-*,
+  llvm-include-order,
+  llvm-header-guard,
+  misc-*
+WarningsAsErrors: >
+  *,
+  -cppcoreguidelines-avoid-magic-numbers,
+  -readability-magic-numbers,
+  -bugprone-easily-swappable-parameters,
+HeaderFilterRegex: "src/.*"
+
+CheckOptions:
+  # 命名规范增强
+  - key: readability-identifier-naming.ClassCase
+    value: CamelCase
+  - key: readability-identifier-naming.FunctionCase
+    value: lower_case
+  - key: readability-identifier-naming.VariableCase
+    value: lower_case
+  - key: readability-identifier-naming.MemberSuffix
+    value: "_"
+  - key: readability-identifier-naming.ConstexprVariableCase
+    value: CamelCase
+  - key: readability-identifier-naming.ConstexprVariablePrefix
+    value: "k"
+  - key: readability-identifier-naming.GlobalConstantCase
+    value: CamelCase
+  - key: readability-identifier-naming.GlobalConstantPrefix
+    value: "k"
+
+  # 限制函数复杂度
+  - key: readability-function-cognitive-complexity.Threshold
+    value: 20
+
+  # 复杂度校验跳过宏展开
+  - key: readability-function-cognitive-complexity.IgnoreMacros
+    value: true
+  - key: readability-function-size.IgnoreMacros
+    value: true
+
+  # 强制要求智能指针
+  - key: cppcoreguidelines-owning-memory.ExpectedOwnerTypes
+    value: "std::unique_ptr;std::shared_ptr"

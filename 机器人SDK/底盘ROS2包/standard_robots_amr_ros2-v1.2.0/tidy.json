@@ -1,0 +1,7 @@
+{
+  "buildRoot": "build",
+  "paths": [
+    "src/**/*.[ch]",
+    "src/**/*.[ch]pp"
+  ]
+}

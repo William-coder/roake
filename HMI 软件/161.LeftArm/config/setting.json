@@ -1,0 +1,39 @@
+{
+    "auto_logout": 10,
+    "function": {
+        "sdk": "activate"
+    },
+    "interval": 18,
+    "language": "cn",
+    "local": {
+        "ip": ""
+    },
+    "position_accuracy": "0.001745",
+    "reconnect": 20,
+    "reconnection": {
+        "enable_reconnect": 0,
+        "reconnect": 20,
+        "reconnect_num": 1
+    },
+    "robot": "AR5-5_0.8L-W4C1C5",
+    "server": {
+        "ip": "192.168.71.161",
+        "port": 5050
+    },
+    "template": "15",
+    "udp": {
+        "local_port": 5053,
+        "server_port": 5052
+    },
+    "upgrade_server": {
+        "ip": "192.168.71.161",
+        "port": 4567
+    },
+    "version": "3.2.1.C224.20260618",
+    "workspace": "./workspace",
+    "xvision": {
+        "operator": {
+            "path": "./operator"
+        }
+    }
+}

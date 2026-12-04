@@ -1,0 +1,64 @@
+{
+	"device_list" : 
+	[
+		{
+			"ai_num" : 0,
+			"ao_num" : 0,
+			"di_num" : 4,
+			"do_num" : 4,
+			"extend_attr" : 
+			{
+				"device_class" : "1"
+			},
+			"id" : 0,
+			"name" : "ROKAE_XMATE_IO_SLAVE",
+			"type" : 1
+		},
+		{
+			"ai_num" : 0,
+			"ao_num" : 0,
+			"di_num" : 2,
+			"do_num" : 2,
+			"extend_attr" : 
+			{
+				"device_class" : "3"
+			},
+			"id" : 1,
+			"name" : "ROKAE_XMATE_EOAT_IO_SLAVE",
+			"type" : 1
+		},
+		{
+			"ai_num" : 0,
+			"ao_num" : 0,
+			"di_num" : 2,
+			"do_num" : 1,
+			"extend_attr" : 
+			{
+				"device_class" : "MAC_IO",
+				"mac_no_safe_board_IO_type" : "0",
+				"mac_no_safe_board_dio_out_type" : "1",
+				"mac_no_safe_board_index" : "0"
+			},
+			"id" : 2,
+			"name" : "MAC_GPIO_IO",
+			"type" : 9
+		},
+		{
+			"ai_num" : 16,
+			"ao_num" : 16,
+			"default_values" : 
+			{
+				"ai_default_values" : {},
+				"ao_default_values" : {},
+				"di_default_values" : {},
+				"do_default_values" : {}
+			},
+			"di_num" : 32,
+			"do_num" : 32,
+			"extend_attr" : null,
+			"id" : -8,
+			"name" : "ROKAE_DEFAULT_VIRTUAL_IO",
+			"type" : 8
+		}
+	]
+}

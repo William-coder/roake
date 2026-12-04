@@ -1,0 +1,56 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    whole_body_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+whole_body_controller:
+  ros__parameters:
+    joints:
+      # ===== 躯干 =====
+      - Calf_joint
+      - Thigh_joint
+      - Waist_joint
+      - Chest_joint
+      - Neck_joint
+      - Head_joint
+
+      # ===== 左臂 =====
+      - AR5-5_07L_joint_1
+      - AR5-5_07L_joint_2
+      - AR5-5_07L_joint_3
+      - AR5-5_07L_joint_4
+      - AR5-5_07L_joint_5
+      - AR5-5_07L_joint_6
+      - AR5-5_07L_joint_7
+
+      # ===== 右臂 =====
+      - AR5-5_07R_joint_1
+      - AR5-5_07R_joint_2
+      - AR5-5_07R_joint_3
+      - AR5-5_07R_joint_4
+      - AR5-5_07R_joint_5
+      - AR5-5_07R_joint_6
+      - AR5-5_07R_joint_7
+
+    command_interfaces:
+      - position
+
+    state_interfaces:
+      - position
+
+
+    allow_partial_joints_goal: true
+    open_loop_control: true
+
+    # 防止轨迹卡死
+    state_publish_rate: 50.0
+    action_monitor_rate: 20.0
+
+    constraints:
+      goal_time: 2.0
+      stopped_velocity_tolerance: 0.01

@@ -1,0 +1,141 @@
+{
+    "enable": true,
+    "joint_num": 4,
+    "state_set": {
+        "material": {
+            "ambient":[1.0, 1.0, 1.0, 1.0],
+            "diffuse":[1.0, 1.0, 1.0, 1.0],
+            "specular":[1.0, 1.0, 1.0, 1.0],
+            "shininess":30.0
+        }
+    },
+    "transform": {
+        "position": [0, 0, 0],
+        "attitude": [0, 0, 1, 0]
+    },
+    "child": {
+        "joint1": {
+            "turn": {
+                "axis": [0, 0, 1]
+            },
+            "transform": {
+                "position": [0, 0, 226]
+            },
+            "child": {
+                "link1": {
+                    "model": {
+                        "path": "./model/SCR006-600/SCR006-600-1.stl"
+                    },
+                    "state_set": {
+                        "color":[1.0, 1.0, 1.0]
+                    }
+                },
+                "joint2": {
+                    "turn": {
+                        "axis": [0, 0, 1]
+                    },
+                    "transform": {
+                        "position": [325, 0, 0]
+                    },
+                    "child": {
+                        "link2": {
+                            "model": {
+                                "path": "./model/SCR006-600/SCR006-600-2.stl"
+                            },
+                            "state_set": {
+                                "color":[1.0, 1.0, 1.0]
+                            }
+                        },
+                        "joint3": {
+                            "turn": {
+                                "axis": [0, 0, 1]
+                            },
+							"slide": {
+								"axis": [0, 0, 1]
+							},
+                            "transform": {
+                                "position": [275, 0, 337]
+                            },
+                            "child": {
+                                "link3": {
+                                    "model": {
+                                        "path": "./model/SCR006-600/SCR006-600-3.stl"
+                                    },
+                                    "state_set": {
+                                        "color":[1.0, 1.0, 1.0]
+                                    }
+                                },
+								"coord_trans": {
+                                    "enable": true,
+                                    "transform": {
+										"attitude": [0, 0, 0, 1],
+										"position": [0, 0, -450]
+                                    },
+                                    "child": {
+                                    "coordinate": {
+                                        "enable": true,
+                                        "model": {
+                                            "type": "coordinate"
+                                            }
+                                        }
+                                    }                                               
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+		"joint4": {
+			        "sync_constraint": {
+						"link": "joint2",
+						"model_length": 440
+                    },
+                    "turn": {
+                        "axis": [0, 0, 1]
+                    },
+                    "transform": {
+                        "position": [-115, 0, 250]
+                    },
+                    "child": {
+                        "link4": {
+                            "model": {
+                                "path": "./model/SCR006-600/SCR006-600-4.stl"
+                            },
+                            "state_set": {
+                                "color":[1.0, 1.0, 1.0]
+                            }
+                        }
+					}
+				},
+        "base": {
+            "transform": {
+                "position": [0, 0, 0]
+            },
+            "child": {
+                "p1": {
+                    "model": {
+                        "path": "./model/SCR006-600/SCR006-600-base.stl"
+                    },
+                    "state_set": {
+                        "color": [0.33, 0.33, 0.33]
+                    }
+                },
+                "coord_trans": {
+                    "enable": true,
+                    "transform": {
+                        "attitude": [0, 0, 0, 1]
+                    },
+                    "child": {
+                        "coordinate": {
+                            "enable": true,
+                            "model": {
+                                "type": "coordinate"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
